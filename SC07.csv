@@ -1,0 +1,23 @@
+series_id,series_name,variant,frequency,period,value,unit,source,release_date,retrieval_date,good_direction
+SC07,People aged 65+ at risk of poverty or social exclusion,main,A,2015,18.4,% of age group,Eurostat ilc_peps01n,2026-10-20,2026-11-24,down
+SC07,People aged 65+ at risk of poverty or social exclusion,main,A,2016,21,% of age group,Eurostat ilc_peps01n,2026-10-20,2026-11-24,down
+SC07,People aged 65+ at risk of poverty or social exclusion,main,A,2017,23.1,% of age group,Eurostat ilc_peps01n,2026-10-20,2026-11-24,down
+SC07,People aged 65+ at risk of poverty or social exclusion,main,A,2018,21.7,% of age group,Eurostat ilc_peps01n,2026-10-20,2026-11-24,down
+SC07,People aged 65+ at risk of poverty or social exclusion,main,A,2019,26,% of age group,Eurostat ilc_peps01n,2026-10-20,2026-11-24,down
+SC07,People aged 65+ at risk of poverty or social exclusion,main,A,2020,24.7,% of age group,Eurostat ilc_peps01n,2026-10-20,2026-11-24,down
+SC07,People aged 65+ at risk of poverty or social exclusion,main,A,2021,21.1,% of age group,Eurostat ilc_peps01n,2026-10-20,2026-11-24,down
+SC07,People aged 65+ at risk of poverty or social exclusion,main,A,2022,22.4,% of age group,Eurostat ilc_peps01n,2026-10-20,2026-11-24,down
+SC07,People aged 65+ at risk of poverty or social exclusion,main,A,2023,27.9,% of age group,Eurostat ilc_peps01n,2026-10-20,2026-11-24,down
+SC07,People aged 65+ at risk of poverty or social exclusion,main,A,2024,31.5,% of age group,Eurostat ilc_peps01n,2026-10-20,2026-11-24,down
+SC07,People aged 65+ at risk of poverty or social exclusion,main,A,2025,33.7,% of age group,Eurostat ilc_peps01n,2026-10-20,2026-11-24,down
+SC07,People aged 65+ at risk of poverty or social exclusion,eu27_average,A,2015,18,% of age group,Eurostat ilc_peps01n,2026-10-20,2026-11-24,down
+SC07,People aged 65+ at risk of poverty or social exclusion,eu27_average,A,2016,18.5,% of age group,Eurostat ilc_peps01n,2026-10-20,2026-11-24,down
+SC07,People aged 65+ at risk of poverty or social exclusion,eu27_average,A,2017,18.5,% of age group,Eurostat ilc_peps01n,2026-10-20,2026-11-24,down
+SC07,People aged 65+ at risk of poverty or social exclusion,eu27_average,A,2018,19.1,% of age group,Eurostat ilc_peps01n,2026-10-20,2026-11-24,down
+SC07,People aged 65+ at risk of poverty or social exclusion,eu27_average,A,2019,19.3,% of age group,Eurostat ilc_peps01n,2026-10-20,2026-11-24,down
+SC07,People aged 65+ at risk of poverty or social exclusion,eu27_average,A,2020,20,% of age group,Eurostat ilc_peps01n,2026-10-20,2026-11-24,down
+SC07,People aged 65+ at risk of poverty or social exclusion,eu27_average,A,2021,19.5,% of age group,Eurostat ilc_peps01n,2026-10-20,2026-11-24,down
+SC07,People aged 65+ at risk of poverty or social exclusion,eu27_average,A,2022,20.1,% of age group,Eurostat ilc_peps01n,2026-10-20,2026-11-24,down
+SC07,People aged 65+ at risk of poverty or social exclusion,eu27_average,A,2023,19.7,% of age group,Eurostat ilc_peps01n,2026-10-20,2026-11-24,down
+SC07,People aged 65+ at risk of poverty or social exclusion,eu27_average,A,2024,19.2,% of age group,Eurostat ilc_peps01n,2026-10-20,2026-11-24,down
+SC07,People aged 65+ at risk of poverty or social exclusion,eu27_average,A,2025,18.8,% of age group,Eurostat ilc_peps01n,2026-10-20,2026-11-24,down

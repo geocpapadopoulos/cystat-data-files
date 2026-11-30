@@ -1,0 +1,17 @@
+series_id,series_name,variant,frequency,period,value,unit,source,release_date,retrieval_date,good_direction
+C03,"Third-country nationals returned following an order to leave (count, deportations and returns)",main,A,2010,4065,persons,Eurostat migr_eirtn,2026-11-24,2026-11-29,up
+C03,"Third-country nationals returned following an order to leave (count, deportations and returns)",main,A,2011,4605,persons,Eurostat migr_eirtn,2026-11-24,2026-11-29,up
+C03,"Third-country nationals returned following an order to leave (count, deportations and returns)",main,A,2012,4370,persons,Eurostat migr_eirtn,2026-11-24,2026-11-29,up
+C03,"Third-country nationals returned following an order to leave (count, deportations and returns)",main,A,2013,4025,persons,Eurostat migr_eirtn,2026-11-24,2026-11-29,up
+C03,"Third-country nationals returned following an order to leave (count, deportations and returns)",main,A,2014,2990,persons,Eurostat migr_eirtn,2026-11-24,2026-11-29,up
+C03,"Third-country nationals returned following an order to leave (count, deportations and returns)",main,A,2015,1840,persons,Eurostat migr_eirtn,2026-11-24,2026-11-29,up
+C03,"Third-country nationals returned following an order to leave (count, deportations and returns)",main,A,2016,1035,persons,Eurostat migr_eirtn,2026-11-24,2026-11-29,up
+C03,"Third-country nationals returned following an order to leave (count, deportations and returns)",main,A,2017,770,persons,Eurostat migr_eirtn,2026-11-24,2026-11-29,up
+C03,"Third-country nationals returned following an order to leave (count, deportations and returns)",main,A,2018,730,persons,Eurostat migr_eirtn,2026-11-24,2026-11-29,up
+C03,"Third-country nationals returned following an order to leave (count, deportations and returns)",main,A,2019,455,persons,Eurostat migr_eirtn,2026-11-24,2026-11-29,up
+C03,"Third-country nationals returned following an order to leave (count, deportations and returns)",main,A,2020,1070,persons,Eurostat migr_eirtn,2026-11-24,2026-11-29,up
+C03,"Third-country nationals returned following an order to leave (count, deportations and returns)",main,A,2021,2165,persons,Eurostat migr_eirtn,2026-11-24,2026-11-29,up
+C03,"Third-country nationals returned following an order to leave (count, deportations and returns)",main,A,2022,4210,persons,Eurostat migr_eirtn,2026-11-24,2026-11-29,up
+C03,"Third-country nationals returned following an order to leave (count, deportations and returns)",main,A,2023,7775,persons,Eurostat migr_eirtn,2026-11-24,2026-11-29,up
+C03,"Third-country nationals returned following an order to leave (count, deportations and returns)",main,A,2024,8910,persons,Eurostat migr_eirtn,2026-11-24,2026-11-29,up
+C03,"Third-country nationals returned following an order to leave (count, deportations and returns)",main,A,2025,10630,persons,Eurostat migr_eirtn,2026-11-24,2026-11-29,up

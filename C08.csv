@@ -1,0 +1,22 @@
+series_id,series_name,variant,frequency,period,value,unit,source,release_date,retrieval_date,good_direction
+C08,"Current health expenditure, % of Gross Domestic Product (GDP)",main,A,2015,6.79,% of Gross Domestic Product,Eurostat hlth_sha11_hf,2026-11-24,2026-11-29,none
+C08,"Current health expenditure, % of Gross Domestic Product (GDP)",main,A,2016,6.65,% of Gross Domestic Product,Eurostat hlth_sha11_hf,2026-11-24,2026-11-29,none
+C08,"Current health expenditure, % of Gross Domestic Product (GDP)",main,A,2017,6.62,% of Gross Domestic Product,Eurostat hlth_sha11_hf,2026-11-24,2026-11-29,none
+C08,"Current health expenditure, % of Gross Domestic Product (GDP)",main,A,2018,6.78,% of Gross Domestic Product,Eurostat hlth_sha11_hf,2026-11-24,2026-11-29,none
+C08,"Current health expenditure, % of Gross Domestic Product (GDP)",main,A,2019,7,% of Gross Domestic Product,Eurostat hlth_sha11_hf,2026-11-24,2026-11-29,none
+C08,"Current health expenditure, % of Gross Domestic Product (GDP)",main,A,2020,8.65,% of Gross Domestic Product,Eurostat hlth_sha11_hf,2026-11-24,2026-11-29,none
+C08,"Current health expenditure, % of Gross Domestic Product (GDP)",main,A,2021,8.87,% of Gross Domestic Product,Eurostat hlth_sha11_hf,2026-11-24,2026-11-29,none
+C08,"Current health expenditure, % of Gross Domestic Product (GDP)",main,A,2022,8.08,% of Gross Domestic Product,Eurostat hlth_sha11_hf,2026-11-24,2026-11-29,none
+C08,"Current health expenditure, % of Gross Domestic Product (GDP)",main,A,2023,7.77,% of Gross Domestic Product,Eurostat hlth_sha11_hf,2026-11-24,2026-11-29,none
+C08,"Current health expenditure, % of Gross Domestic Product (GDP)",main,A,2024,8,% of Gross Domestic Product,Eurostat hlth_sha11_hf,2026-11-24,2026-11-29,none
+C08,"Current health expenditure, % of Gross Domestic Product (GDP)",eu27_average,A,2014,9.91,% of Gross Domestic Product,Eurostat hlth_sha11_hf,2026-11-24,2026-11-29,none
+C08,"Current health expenditure, % of Gross Domestic Product (GDP)",eu27_average,A,2015,9.86,% of Gross Domestic Product,Eurostat hlth_sha11_hf,2026-11-24,2026-11-29,none
+C08,"Current health expenditure, % of Gross Domestic Product (GDP)",eu27_average,A,2016,9.87,% of Gross Domestic Product,Eurostat hlth_sha11_hf,2026-11-24,2026-11-29,none
+C08,"Current health expenditure, % of Gross Domestic Product (GDP)",eu27_average,A,2017,9.81,% of Gross Domestic Product,Eurostat hlth_sha11_hf,2026-11-24,2026-11-29,none
+C08,"Current health expenditure, % of Gross Domestic Product (GDP)",eu27_average,A,2018,9.79,% of Gross Domestic Product,Eurostat hlth_sha11_hf,2026-11-24,2026-11-29,none
+C08,"Current health expenditure, % of Gross Domestic Product (GDP)",eu27_average,A,2019,9.84,% of Gross Domestic Product,Eurostat hlth_sha11_hf,2026-11-24,2026-11-29,none
+C08,"Current health expenditure, % of Gross Domestic Product (GDP)",eu27_average,A,2020,10.76,% of Gross Domestic Product,Eurostat hlth_sha11_hf,2026-11-24,2026-11-29,none
+C08,"Current health expenditure, % of Gross Domestic Product (GDP)",eu27_average,A,2021,10.79,% of Gross Domestic Product,Eurostat hlth_sha11_hf,2026-11-24,2026-11-29,none
+C08,"Current health expenditure, % of Gross Domestic Product (GDP)",eu27_average,A,2022,10.26,% of Gross Domestic Product,Eurostat hlth_sha11_hf,2026-11-24,2026-11-29,none
+C08,"Current health expenditure, % of Gross Domestic Product (GDP)",eu27_average,A,2023,9.94,% of Gross Domestic Product,Eurostat hlth_sha11_hf,2026-11-24,2026-11-29,none
+C08,"Current health expenditure, % of Gross Domestic Product (GDP)",eu27_average,A,2024,10.16,% of Gross Domestic Product,Eurostat hlth_sha11_hf,2026-11-24,2026-11-29,none

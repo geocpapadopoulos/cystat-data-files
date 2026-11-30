@@ -1,0 +1,27 @@
+series_id,series_name,variant,frequency,period,value,unit,source,release_date,retrieval_date,good_direction
+HE14,Hospital beds,main,A,2010,356.62,"per 100,000 inhabitants",Eurostat hlth_rs_bds1,2026-07-13,2026-11-24,up
+HE14,Hospital beds,main,A,2011,351.17,"per 100,000 inhabitants",Eurostat hlth_rs_bds1,2026-07-13,2026-11-24,up
+HE14,Hospital beds,main,A,2012,346.69,"per 100,000 inhabitants",Eurostat hlth_rs_bds1,2026-07-13,2026-11-24,up
+HE14,Hospital beds,main,A,2013,341.06,"per 100,000 inhabitants",Eurostat hlth_rs_bds1,2026-07-13,2026-11-24,up
+HE14,Hospital beds,main,A,2014,338.43,"per 100,000 inhabitants",Eurostat hlth_rs_bds1,2026-07-13,2026-11-24,up
+HE14,Hospital beds,main,A,2015,335.73,"per 100,000 inhabitants",Eurostat hlth_rs_bds1,2026-07-13,2026-11-24,up
+HE14,Hospital beds,main,A,2016,336.63,"per 100,000 inhabitants",Eurostat hlth_rs_bds1,2026-07-13,2026-11-24,up
+HE14,Hospital beds,main,A,2017,324.05,"per 100,000 inhabitants",Eurostat hlth_rs_bds1,2026-07-13,2026-11-24,up
+HE14,Hospital beds,main,A,2018,313.09,"per 100,000 inhabitants",Eurostat hlth_rs_bds1,2026-07-13,2026-11-24,up
+HE14,Hospital beds,main,A,2019,306.48,"per 100,000 inhabitants",Eurostat hlth_rs_bds1,2026-07-13,2026-11-24,up
+HE14,Hospital beds,main,A,2020,311.08,"per 100,000 inhabitants",Eurostat hlth_rs_bds1,2026-07-13,2026-11-24,up
+HE14,Hospital beds,main,A,2021,303.87,"per 100,000 inhabitants",Eurostat hlth_rs_bds1,2026-07-13,2026-11-24,up
+HE14,Hospital beds,main,A,2022,304.12,"per 100,000 inhabitants",Eurostat hlth_rs_bds1,2026-07-13,2026-11-24,up
+HE14,Hospital beds,main,A,2023,319.72,"per 100,000 inhabitants",Eurostat hlth_rs_bds1,2026-07-13,2026-11-24,up
+HE14,Hospital beds,main,A,2024,329.45,"per 100,000 inhabitants",Eurostat hlth_rs_bds1,2026-07-13,2026-11-24,up
+HE14,Hospital beds,eu27_average,A,2014,553.21,"per 100,000 inhabitants",Eurostat hlth_rs_bds1,2026-07-13,2026-11-24,up
+HE14,Hospital beds,eu27_average,A,2015,550.44,"per 100,000 inhabitants",Eurostat hlth_rs_bds1,2026-07-13,2026-11-24,up
+HE14,Hospital beds,eu27_average,A,2016,546.15,"per 100,000 inhabitants",Eurostat hlth_rs_bds1,2026-07-13,2026-11-24,up
+HE14,Hospital beds,eu27_average,A,2017,542.74,"per 100,000 inhabitants",Eurostat hlth_rs_bds1,2026-07-13,2026-11-24,up
+HE14,Hospital beds,eu27_average,A,2018,538.88,"per 100,000 inhabitants",Eurostat hlth_rs_bds1,2026-07-13,2026-11-24,up
+HE14,Hospital beds,eu27_average,A,2019,531.77,"per 100,000 inhabitants",Eurostat hlth_rs_bds1,2026-07-13,2026-11-24,up
+HE14,Hospital beds,eu27_average,A,2020,527.52,"per 100,000 inhabitants",Eurostat hlth_rs_bds1,2026-07-13,2026-11-24,up
+HE14,Hospital beds,eu27_average,A,2021,524.74,"per 100,000 inhabitants",Eurostat hlth_rs_bds1,2026-07-13,2026-11-24,up
+HE14,Hospital beds,eu27_average,A,2022,516.75,"per 100,000 inhabitants",Eurostat hlth_rs_bds1,2026-07-13,2026-11-24,up
+HE14,Hospital beds,eu27_average,A,2023,510.65,"per 100,000 inhabitants",Eurostat hlth_rs_bds1,2026-07-13,2026-11-24,up
+HE14,Hospital beds,eu27_average,A,2024,507.35,"per 100,000 inhabitants",Eurostat hlth_rs_bds1,2026-07-13,2026-11-24,up

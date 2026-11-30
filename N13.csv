@@ -1,0 +1,17 @@
+series_id,series_name,variant,frequency,period,value,unit,source,release_date,retrieval_date,good_direction
+N13,Live births,main,A,2010,9801,births,Eurostat demo_gind,2026-10-27,2026-11-25,up
+N13,Live births,main,A,2011,9622,births,Eurostat demo_gind,2026-10-27,2026-11-25,up
+N13,Live births,main,A,2012,10161,births,Eurostat demo_gind,2026-10-27,2026-11-25,up
+N13,Live births,main,A,2013,9341,births,Eurostat demo_gind,2026-10-27,2026-11-25,up
+N13,Live births,main,A,2014,9258,births,Eurostat demo_gind,2026-10-27,2026-11-25,up
+N13,Live births,main,A,2015,9170,births,Eurostat demo_gind,2026-10-27,2026-11-25,up
+N13,Live births,main,A,2016,9455,births,Eurostat demo_gind,2026-10-27,2026-11-25,up
+N13,Live births,main,A,2017,9229,births,Eurostat demo_gind,2026-10-27,2026-11-25,up
+N13,Live births,main,A,2018,9329,births,Eurostat demo_gind,2026-10-27,2026-11-25,up
+N13,Live births,main,A,2019,9548,births,Eurostat demo_gind,2026-10-27,2026-11-25,up
+N13,Live births,main,A,2020,9930,births,Eurostat demo_gind,2026-10-27,2026-11-25,up
+N13,Live births,main,A,2021,10309,births,Eurostat demo_gind,2026-10-27,2026-11-25,up
+N13,Live births,main,A,2022,10197,births,Eurostat demo_gind,2026-10-27,2026-11-25,up
+N13,Live births,main,A,2023,10241,births,Eurostat demo_gind,2026-10-27,2026-11-25,up
+N13,Live births,main,A,2024,9766,births,Eurostat demo_gind,2026-10-27,2026-11-25,up
+N13,Live births,main,A,2025,9230,births,Eurostat demo_gind,2026-10-27,2026-11-25,up

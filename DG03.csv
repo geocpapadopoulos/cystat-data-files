@@ -1,0 +1,4 @@
+series_id,series_name,variant,frequency,period,value,unit,source,release_date,retrieval_date,good_direction
+DG03,European Parliament election turnout,main,A,2014,43.97,% of registered voters,https://results.elections.moi.gov.cy/,2024-06-09,,up
+DG03,European Parliament election turnout,main,A,2019,44.99,% of registered voters,https://results.elections.moi.gov.cy/,2024-06-09,,up
+DG03,European Parliament election turnout,main,A,2024,58.86,% of registered voters,https://results.elections.moi.gov.cy/,2024-06-09,,up

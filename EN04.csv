@@ -1,0 +1,27 @@
+series_id,series_name,variant,frequency,period,value,unit,source,release_date,retrieval_date,good_direction
+EN04,Energy import dependency,main,A,2010,100.636,% of gross available energy,Eurostat nrg_ind_id,2026-07-16,2026-11-24,down
+EN04,Energy import dependency,main,A,2011,92.263,% of gross available energy,Eurostat nrg_ind_id,2026-07-16,2026-11-24,down
+EN04,Energy import dependency,main,A,2012,96.748,% of gross available energy,Eurostat nrg_ind_id,2026-07-16,2026-11-24,down
+EN04,Energy import dependency,main,A,2013,96.071,% of gross available energy,Eurostat nrg_ind_id,2026-07-16,2026-11-24,down
+EN04,Energy import dependency,main,A,2014,93.086,% of gross available energy,Eurostat nrg_ind_id,2026-07-16,2026-11-24,down
+EN04,Energy import dependency,main,A,2015,97.319,% of gross available energy,Eurostat nrg_ind_id,2026-07-16,2026-11-24,down
+EN04,Energy import dependency,main,A,2016,95.841,% of gross available energy,Eurostat nrg_ind_id,2026-07-16,2026-11-24,down
+EN04,Energy import dependency,main,A,2017,95.927,% of gross available energy,Eurostat nrg_ind_id,2026-07-16,2026-11-24,down
+EN04,Energy import dependency,main,A,2018,92.491,% of gross available energy,Eurostat nrg_ind_id,2026-07-16,2026-11-24,down
+EN04,Energy import dependency,main,A,2019,92.792,% of gross available energy,Eurostat nrg_ind_id,2026-07-16,2026-11-24,down
+EN04,Energy import dependency,main,A,2020,93.179,% of gross available energy,Eurostat nrg_ind_id,2026-07-16,2026-11-24,down
+EN04,Energy import dependency,main,A,2021,89.524,% of gross available energy,Eurostat nrg_ind_id,2026-07-16,2026-11-24,down
+EN04,Energy import dependency,main,A,2022,92.018,% of gross available energy,Eurostat nrg_ind_id,2026-07-16,2026-11-24,down
+EN04,Energy import dependency,main,A,2023,92.205,% of gross available energy,Eurostat nrg_ind_id,2026-07-16,2026-11-24,down
+EN04,Energy import dependency,main,A,2024,87.706,% of gross available energy,Eurostat nrg_ind_id,2026-07-16,2026-11-24,down
+EN04,Energy import dependency,eu27_average,A,2014,54.4,% of gross available energy,Eurostat nrg_ind_id,2026-07-16,2026-11-24,down
+EN04,Energy import dependency,eu27_average,A,2015,55.999,% of gross available energy,Eurostat nrg_ind_id,2026-07-16,2026-11-24,down
+EN04,Energy import dependency,eu27_average,A,2016,56.12,% of gross available energy,Eurostat nrg_ind_id,2026-07-16,2026-11-24,down
+EN04,Energy import dependency,eu27_average,A,2017,57.494,% of gross available energy,Eurostat nrg_ind_id,2026-07-16,2026-11-24,down
+EN04,Energy import dependency,eu27_average,A,2018,58.112,% of gross available energy,Eurostat nrg_ind_id,2026-07-16,2026-11-24,down
+EN04,Energy import dependency,eu27_average,A,2019,60.49,% of gross available energy,Eurostat nrg_ind_id,2026-07-16,2026-11-24,down
+EN04,Energy import dependency,eu27_average,A,2020,57.459,% of gross available energy,Eurostat nrg_ind_id,2026-07-16,2026-11-24,down
+EN04,Energy import dependency,eu27_average,A,2021,55.501,% of gross available energy,Eurostat nrg_ind_id,2026-07-16,2026-11-24,down
+EN04,Energy import dependency,eu27_average,A,2022,62.513,% of gross available energy,Eurostat nrg_ind_id,2026-07-16,2026-11-24,down
+EN04,Energy import dependency,eu27_average,A,2023,58.342,% of gross available energy,Eurostat nrg_ind_id,2026-07-16,2026-11-24,down
+EN04,Energy import dependency,eu27_average,A,2024,57.286,% of gross available energy,Eurostat nrg_ind_id,2026-07-16,2026-11-24,down

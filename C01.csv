@@ -1,0 +1,17 @@
+series_id,series_name,variant,frequency,period,value,unit,source,release_date,retrieval_date,good_direction
+C01,Third-country nationals ordered to leave (count),main,A,2010,2845,persons,Eurostat migr_eiord,2026-11-24,2026-11-29,none
+C01,Third-country nationals ordered to leave (count),main,A,2011,3205,persons,Eurostat migr_eiord,2026-11-24,2026-11-29,none
+C01,Third-country nationals ordered to leave (count),main,A,2012,3110,persons,Eurostat migr_eiord,2026-11-24,2026-11-29,none
+C01,Third-country nationals ordered to leave (count),main,A,2013,4130,persons,Eurostat migr_eiord,2026-11-24,2026-11-29,none
+C01,Third-country nationals ordered to leave (count),main,A,2014,3525,persons,Eurostat migr_eiord,2026-11-24,2026-11-29,none
+C01,Third-country nationals ordered to leave (count),main,A,2015,2250,persons,Eurostat migr_eiord,2026-11-24,2026-11-29,none
+C01,Third-country nationals ordered to leave (count),main,A,2016,1575,persons,Eurostat migr_eiord,2026-11-24,2026-11-29,none
+C01,Third-country nationals ordered to leave (count),main,A,2017,1850,persons,Eurostat migr_eiord,2026-11-24,2026-11-29,none
+C01,Third-country nationals ordered to leave (count),main,A,2018,1595,persons,Eurostat migr_eiord,2026-11-24,2026-11-29,none
+C01,Third-country nationals ordered to leave (count),main,A,2019,1300,persons,Eurostat migr_eiord,2026-11-24,2026-11-29,none
+C01,Third-country nationals ordered to leave (count),main,A,2020,3030,persons,Eurostat migr_eiord,2026-11-24,2026-11-29,none
+C01,Third-country nationals ordered to leave (count),main,A,2021,15895,persons,Eurostat migr_eiord,2026-11-24,2026-11-29,none
+C01,Third-country nationals ordered to leave (count),main,A,2022,16965,persons,Eurostat migr_eiord,2026-11-24,2026-11-29,none
+C01,Third-country nationals ordered to leave (count),main,A,2023,18460,persons,Eurostat migr_eiord,2026-11-24,2026-11-29,none
+C01,Third-country nationals ordered to leave (count),main,A,2024,15340,persons,Eurostat migr_eiord,2026-11-24,2026-11-29,none
+C01,Third-country nationals ordered to leave (count),main,A,2025,15185,persons,Eurostat migr_eiord,2026-11-24,2026-11-29,none

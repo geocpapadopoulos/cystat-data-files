@@ -1,0 +1,13 @@
+series_id,series_name,variant,frequency,period,value,unit,source,release_date,retrieval_date,good_direction
+ST06,Individuals who bought online in the last 12 months,main,A,2020,47.19,% of individuals,Eurostat isoc_ec_ib20,2026-04-17,2026-11-24,up
+ST06,Individuals who bought online in the last 12 months,main,A,2021,54.01,% of individuals,Eurostat isoc_ec_ib20,2026-04-17,2026-11-24,up
+ST06,Individuals who bought online in the last 12 months,main,A,2022,50.06,% of individuals,Eurostat isoc_ec_ib20,2026-04-17,2026-11-24,up
+ST06,Individuals who bought online in the last 12 months,main,A,2023,56.83,% of individuals,Eurostat isoc_ec_ib20,2026-04-17,2026-11-24,up
+ST06,Individuals who bought online in the last 12 months,main,A,2024,64.57,% of individuals,Eurostat isoc_ec_ib20,2026-04-17,2026-11-24,up
+ST06,Individuals who bought online in the last 12 months,main,A,2025,63.41,% of individuals,Eurostat isoc_ec_ib20,2026-04-17,2026-11-24,up
+ST06,Individuals who bought online in the last 12 months,eu27_average,A,2020,64.74,% of individuals,Eurostat isoc_ec_ib20,2026-04-17,2026-11-24,up
+ST06,Individuals who bought online in the last 12 months,eu27_average,A,2021,67.11,% of individuals,Eurostat isoc_ec_ib20,2026-04-17,2026-11-24,up
+ST06,Individuals who bought online in the last 12 months,eu27_average,A,2022,67.95,% of individuals,Eurostat isoc_ec_ib20,2026-04-17,2026-11-24,up
+ST06,Individuals who bought online in the last 12 months,eu27_average,A,2023,69.6,% of individuals,Eurostat isoc_ec_ib20,2026-04-17,2026-11-24,up
+ST06,Individuals who bought online in the last 12 months,eu27_average,A,2024,71.76,% of individuals,Eurostat isoc_ec_ib20,2026-04-17,2026-11-24,up
+ST06,Individuals who bought online in the last 12 months,eu27_average,A,2025,73.56,% of individuals,Eurostat isoc_ec_ib20,2026-04-17,2026-11-24,up

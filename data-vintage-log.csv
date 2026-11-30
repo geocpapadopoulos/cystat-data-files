@@ -1,0 +1,224 @@
+series_id,series_name,source,release_date,retrieval_date
+NA01,"Real Gross Domestic Product (GDP), chain-linked volumes",Eurostat namq_10_gdp,2026-11-20,2026-11-24
+NA02,Real Gross Domestic Product (GDP) per capita,Eurostat nama_10_pc,2026-11-11,2026-11-24
+NA03,"Gross Domestic Product (GDP) per capita in Purchasing Power Standards (PPS), European Union of 27 = 100",Eurostat tec00114,2026-07-09,2026-11-24
+NA04,Real household consumption per capita,Eurostat nama_10_pc,2026-11-11,2026-11-24
+NA05,"Gross fixed capital formation (investment), % of Gross Domestic Product (GDP)",Eurostat nama_10_gdp,2026-11-11,2026-11-24
+NA06,Real labour productivity per person employed,Eurostat nama_10_lp_ulc,2026-11-11,2026-11-24
+NA07,Real Gross Domestic Product (GDP) growth rate,Eurostat nama_10_gdp,2026-11-11,2026-11-24
+NA08,"Exports of goods and services, real volume",Eurostat nama_10_gdp,2026-11-11,2026-11-24
+NA09,"Current account balance, % of Gross Domestic Product (GDP)",Eurostat tipsbp20,2026-10-28,2026-11-24
+NA10,"Net international investment position, % of Gross Domestic Product (GDP)",Eurostat tipsii10,2026-10-28,2026-11-24
+PF01,"General government gross debt, % of Gross Domestic Product (GDP)",Eurostat gov_10q_ggdebt,2026-11-12,2026-11-24
+PF02,"General government balance (deficit or surplus), % of Gross Domestic Product (GDP)",Eurostat gov_10dd_edpt1,2026-10-21,2026-11-24
+PF03,"Government interest payable, % of Gross Domestic Product (GDP)",Eurostat gov_10a_main,2026-10-21,2026-11-24
+PF04,"General government primary balance, % of Gross Domestic Product (GDP)",Eurostat gov_10dd_edpt1,2026-10-21,2026-11-24
+LM01,"Unemployment rate, 15-74",Eurostat une_rt_m,2026-11-24,2026-11-24
+LM02,"Youth unemployment rate, 15-24",Eurostat une_rt_m,2026-11-24,2026-11-24
+LM03,Long-term unemployment rate,Eurostat une_ltu_a,2026-11-06,2026-11-24
+LM04,"Employment rate, 20-64",Eurostat lfsi_emp_q,2026-11-06,2026-11-24
+LM05,"Employment rate of women, 20-64",Eurostat lfsi_emp_q,2026-11-06,2026-11-24
+LM06,"Employment rate of older workers, 55-64",Eurostat lfsi_emp_a,2026-11-06,2026-11-24
+LM07,"Young people neither in employment nor in education or training (NEET), 15-29",Eurostat lfsi_neet_q,2026-11-06,2026-11-24
+LM08,"Activity rate, 15-64",Eurostat lfsi_emp_a,2026-11-06,2026-11-24
+LM09,"Gender employment gap, 20-64",Eurostat lfsi_emp_q,2026-11-06,2026-11-24
+LM10,"Labour market slack, 15-74",Eurostat lfsi_sla_a,2026-11-06,2026-11-24
+LM11,"In-work at-risk-of-poverty rate, 18+",Eurostat ilc_iw01,2026-10-20,2026-11-24
+LM12,"Real average gross monthly earnings, deflated by the Consumer Price Index (CPI)",CYSTAT-DB Labour Cost and Earnings/Earnings/1110020E.px,2026-10-19,2026-11-24
+LM13,"Real median gross monthly earnings, deflated by the Consumer Price Index (CPI)",CYSTAT-DB Labour Cost and Earnings/Earnings/1110020E.px,2026-10-19,2026-11-24
+LM14,Registered unemployed (annual average of seasonally adjusted monthly data),CYSTAT-DB Labour Market/Registered Unemployment/Registered Unemployment/0121001E.px,2026-11-04,2026-11-24
+PR01,"Inflation, Harmonised Index of Consumer Prices (HICP), annual average",CYSTAT-DB Price Indices/Harmonised Index of Consumer Prices/0420034E.px,2026-11-18,2026-11-29
+PR02,"Food and non-alcoholic beverages inflation, Harmonised Index of Consumer Prices (HICP), annual average",Eurostat prc_hicp_ainr,2026-09-17,2026-11-29
+PR03,Housing cost overburden rate,Eurostat ilc_lvho07a,2026-10-29,2026-11-24
+PR04,"Household electricity price, 2,500-4,999 kWh band, all taxes (semi-annual)",Eurostat nrg_pc_204,2026-10-19,2026-11-24
+SC01,At risk of poverty or social exclusion (AROPE),Eurostat ilc_peps01n,2026-10-20,2026-11-24
+SC02,At-risk-of-poverty rate (60% of median),Eurostat ilc_li02,2026-10-20,2026-11-24
+SC03,Severe material and social deprivation rate,Eurostat ilc_mdsd11,2026-10-20,2026-11-24
+SC04,Gini coefficient of equivalised disposable income,Eurostat ilc_di12,2026-11-12,2026-11-24
+SC05,Income quintile share ratio S80/S20,Eurostat ilc_di11,2026-10-20,2026-11-24
+SC06,Children (<18) at risk of poverty or social exclusion,Eurostat ilc_peps01n,2026-10-20,2026-11-24
+SC07,People aged 65+ at risk of poverty or social exclusion,Eurostat ilc_peps01n,2026-10-20,2026-11-24
+SC08,People living in households with very low work intensity,Eurostat ilc_lvhl11n,2026-10-20,2026-11-24
+SC09,Inability to keep home adequately warm,Eurostat ilc_mdes01,2026-10-20,2026-11-24
+SC10,Overcrowding rate,Eurostat ilc_lvho05a,2026-10-20,2026-11-24
+SC11,Arrears on utility bills,Eurostat ilc_mdes07,2026-10-20,2026-11-24
+SC12,"Median equivalised net income, Purchasing Power Standards (PPS)",Eurostat ilc_di03,2026-10-20,2026-11-24
+ED01,"Early leavers from education and training, 18-24",Eurostat edat_lfse_14,2026-10-30,2026-11-24
+ED02,"Tertiary educational attainment, 25-34",Eurostat edat_lfse_03,2026-10-30,2026-11-24
+ED03,"Adult participation in learning (last 4 weeks), 25-64",Eurostat trng_lfse_01,2026-10-30,2026-11-24
+ED04,"Upper secondary or higher attainment, 20-24",Eurostat edat_lfse_03,2026-10-30,2026-11-24
+ED05,"Employment rate of recent graduates, 20-34",Eurostat edat_lfse_24,2026-10-30,2026-11-24
+ED06,Participation in early childhood education (age 3 to compulsory school age),Eurostat sdg_04_31,2026-11-23,2026-11-24
+HE01,Life expectancy at birth,Eurostat demo_mlexpec,2026-11-13,2026-11-24
+HE02,Infant mortality rate,Eurostat demo_minfind,2026-11-13,2026-11-24
+HE03,Healthy life years at birth,Eurostat hlth_hlye,2026-07-17,2026-11-24
+HE04,"Self-reported unmet need for medical care (too expensive, too far, waiting list)",Eurostat hlth_silc_08,2026-10-20,2026-11-24
+HE05,Self-perceived health good or very good,Eurostat hlth_silc_01,2026-10-20,2026-11-24
+HE06,Road traffic deaths,Eurostat sdg_11_40,2026-10-27,2026-11-24
+HE07,"Standardised death rate, all causes",Eurostat hlth_cd_asdr2,2026-06-08,2026-11-24
+DE01,Total fertility rate,Eurostat demo_find,2026-11-13,2026-11-24
+DE02,Crude rate of total population change (natural change plus net migration),Eurostat demo_gind,2026-10-27,2026-11-24
+TO01,Nights spent by non-residents in tourist accommodation,Eurostat tour_occ_nim,2026-11-16,2026-11-24
+TO02,Tourist arrivals (frontier survey),CYSTAT-DB Tourism/Tourists/Monthly/2021012E.px,2026-11-17,2026-11-24
+TO03,Real revenue from tourism,CYSTAT-DB Tourism/Revenue from Tourism/Annual/2032011E.px,2026-03-02,2026-11-24
+BS01,"Industrial production index (mining, manufacturing, energy)",Eurostat sts_inpr_m,2026-11-19,2026-11-24
+BS02,Construction production index,Eurostat sts_copr_q,2026-11-21,2026-11-24
+BS03,Retail trade volume,Eurostat sts_trtu_m,2026-11-24,2026-11-24
+ST01,"Gross domestic expenditure on research and development (GERD), % of Gross Domestic Product (GDP)",Eurostat rd_e_gerdtot,2026-11-03,2026-11-24
+ST02,"Research and development personnel, % of active population",Eurostat rd_p_perslf,2026-09-29,2026-11-24
+ST03,Households with internet access,Eurostat isoc_ci_in_h,2026-06-25,2026-11-24
+ST04,Individuals who used the internet in the last 3 months,Eurostat isoc_ci_ifp_iu,2026-04-17,2026-11-24
+ST05,"Information and communication technology (ICT) specialists, % of employment",Eurostat isoc_sks_itspt,2026-04-17,2026-11-24
+ST06,Individuals who bought online in the last 12 months,Eurostat isoc_ec_ib20,2026-04-17,2026-11-24
+ST07,Individuals with at least basic digital skills,Eurostat isoc_sk_dskl_i21,2026-04-17,2026-11-24
+ST08,Enterprises using artificial intelligence technologies,Eurostat isoc_eb_ai,2026-06-15,2026-11-24
+EN01,Share of renewable energy in gross final energy consumption,Eurostat nrg_ind_ren,2026-09-15,2026-11-24
+EN02,"Greenhouse gas emissions (total, excluding land use and forestry)",Eurostat env_air_gge,2026-06-02,2026-11-24
+EN03,Final energy consumption per capita,Eurostat sdg_07_11,2026-10-27,2026-11-24
+EN04,Energy import dependency,Eurostat nrg_ind_id,2026-07-16,2026-11-24
+EN05,Municipal waste generated per capita,Eurostat env_wasmun,2026-10-15,2026-11-24
+EN06,Recycling rate of municipal waste,Eurostat sdg_11_60,2026-10-15,2026-11-24
+EN07,Energy productivity,Eurostat sdg_07_30,2026-04-21,2026-11-24
+EN08,Resource productivity,Eurostat env_ac_rp,2026-07-02,2026-11-24
+EN09,Greenhouse gas emissions per capita,Eurostat sdg_13_10,2026-04-22,2026-11-24
+EN10,"Municipal solid waste used for recycling, % of waste generated",CYSTAT-DB Environment/1700010E.px,2026-11-24,2026-11-24
+EN11,"Municipal solid waste disposed to landfill, % of waste generated",CYSTAT-DB Environment/1700010E.px,2026-11-24,2026-11-24
+NA12,Real labour productivity per hour worked,Eurostat nama_10_lp_ulc,2026-11-11,2026-11-24
+PR05,"Core inflation, Harmonised Index of Consumer Prices (HICP) excluding energy, food, alcohol and tobacco, annual average",Eurostat prc_hicp_ainr,2026-09-17,2026-11-29
+PR06,House price to earnings ratio,Eurostat prc_hpi_a,2026-10-19,2026-11-24
+LM15,"Change in real earnings, % per year",CYSTAT-DB Labour Cost and Earnings/Earnings/1110030E.px,2026-10-19,2026-11-24
+LM16,"Gender earnings ratio, women to men, mean gross monthly earnings",CYSTAT-DB Labour Cost and Earnings/Earnings/1110010E.px,2026-10-26,2026-11-24
+EN12,Energy intensity of Gross Domestic Product (GDP),Eurostat nrg_ind_ei,2026-04-21,2026-11-24
+ST09,Individuals interacting online with public authorities (last 12 months),Eurostat isoc_ciegi_ac,2026-04-17,2026-11-29
+BS04,"Building permits, useful floor area of residential buildings",Eurostat sts_cobp_a,2026-11-21,2026-11-24
+CR01,Intentional homicide offences recorded by police,Eurostat crim_off_cat,2026-04-29,2026-11-24
+AS01,"Average (mean) gross monthly earnings, nominal",CYSTAT-DB Labour Cost and Earnings/Earnings/1110010E.px,2026-10-26,2026-11-24
+AS02,"Median gross monthly earnings, nominal",CYSTAT-DB Labour Cost and Earnings/Earnings/1110020E.px,2026-10-19,2026-11-24
+AS03,"Real average gross monthly earnings, deflated by the Harmonised Index of Consumer Prices (HICP)",CYSTAT-DB Labour Cost and Earnings/Earnings/1110010E.px,2026-10-26,2026-11-24
+GE01,"Gender pay gap, unadjusted (mean hourly earnings)",Eurostat sdg_05_20,2026-10-27,2026-11-24
+GE02,"Gender gap in unemployment, |women - men|, 15-74",Eurostat une_rt_m,2026-11-24,2026-11-24
+GE03,"Women as a share of managers, 15-74",Eurostat tqoe1c2,2026-10-30,2026-11-24
+GE04,Women among board members of the largest listed companies (European Institute for Gender Equality (EIGE) data),Eurostat sdg_05_61,2026-03-25,2026-11-24
+GE05,"Gender earnings ratio, women to men, median gross monthly earnings",CYSTAT-DB Labour Cost and Earnings/Earnings/1110020E.px,2026-10-19,2026-11-24
+HE08,Life expectancy at 65,Eurostat demo_mlexpec,2026-11-13,2026-11-24
+HE10,"Current health expenditure per inhabitant, Purchasing Power Standards (PPS)",Eurostat hlth_sha11_hf,2026-11-04,2026-11-24
+HE11,"Household out-of-pocket payments, % of current health expenditure",Eurostat hlth_sha11_hf,2026-11-04,2026-11-24
+HE12,Preventable mortality (standardised),Eurostat hlth_cd_apr,2026-03-17,2026-11-24
+HE13,Treatable mortality (standardised),Eurostat hlth_cd_apr,2026-03-17,2026-11-24
+HE14,Hospital beds,Eurostat hlth_rs_bds1,2026-07-13,2026-11-24
+HE15,Practising physicians,Eurostat hlth_rs_prs2,2026-07-13,2026-11-24
+MI01,"Third-country nationals found to be illegally present, per 1,000 population",Eurostat migr_eipre,2026-05-12,2026-11-24
+MI02,"Third-country nationals returned following an order to leave, per 1,000 population",Eurostat migr_eirtn,2026-09-25,2026-11-24
+MI03,Effective return rate (returned / ordered to leave),Eurostat migr_eirtn,2026-09-25,2026-11-24
+MI04,"First-time asylum applicants per 1,000 population",Eurostat migr_asyappctza,2026-09-03,2026-11-24
+MI05,"Pending asylum applications at year end (backlog), per 1,000 population",Eurostat migr_asypenctzm,2026-11-23,2026-11-24
+MI06,"First-instance asylum decisions per 1,000 population (processing)",Eurostat migr_asydcfsta,2026-10-28,2026-11-24
+NA13,Real Gross Domestic Product (GDP) growth lead over the euro area of 20 (Cyprus minus euro area),Eurostat nama_10_gdp,2026-11-11,2026-11-24
+N02,"Core inflation, Harmonised Index of Consumer Prices (HICP) excluding energy and food, annual rate (monthly)",Eurostat prc_hicp_minr,2026-11-18,2026-11-25
+N03,"Food and non-alcoholic beverages inflation, Harmonised Index of Consumer Prices (HICP), annual rate (monthly)",Eurostat prc_hicp_minr,2026-11-18,2026-11-25
+N04,"Energy inflation, Harmonised Index of Consumer Prices (HICP), annual rate (monthly)",Eurostat prc_hicp_minr,2026-11-18,2026-11-25
+N05,"Rent inflation, actual rentals for housing, Harmonised Index of Consumer Prices (HICP), annual rate (monthly)",Eurostat prc_hicp_minr,2026-11-18,2026-11-25
+N06,"Services inflation, Harmonised Index of Consumer Prices (HICP), annual rate (monthly)",Eurostat prc_hicp_minr,2026-11-18,2026-11-25
+N07,"Employed persons, 15-74 (quarterly Labour Force Survey)",Eurostat lfsq_egan,2026-09-11,2026-11-25
+N08,"Real Gross Domestic Product (GDP) growth, change on the same quarter a year earlier",Eurostat namq_10_gdp,2026-11-24,2026-11-25
+N09,"House price index (all dwellings, quarterly)",Eurostat prc_hpi_q,2026-10-01,2026-11-25
+N10,First-time asylum applicants (monthly count),Eurostat migr_asyappctzm,2026-11-23,2026-11-25
+N11,"General government gross debt, € million",Eurostat gov_10dd_edpt1,2026-10-21,2026-11-29
+N12,"Nominal Gross Domestic Product (GDP), € million",Eurostat nama_10_gdp,2026-11-11,2026-11-29
+N13,Live births,Eurostat demo_gind,2026-10-27,2026-11-25
+N14,Crude rate of net migration (including statistical adjustment),Eurostat demo_gind,2026-10-27,2026-11-25
+N21,Crude rate of natural population change (births minus deaths),Eurostat demo_gind,2026-10-27,2026-11-25
+N15,"Building permits, residential floor area (monthly index)",Eurostat sts_cobp_m,2026-11-21,2026-11-25
+N19,Population on 1 January,Eurostat demo_gind,2026-10-27,2026-11-29
+N20,"Consumer Price Index (CPI) inflation, annual average (Statistical Service of Cyprus table)",CYSTAT-DB Price Indices/Consumer Price Index/0410070E.px,2026-11-05,2026-11-29
+C01,Third-country nationals ordered to leave (count),Eurostat migr_eiord,2026-11-24,2026-11-29
+C02,Third-country nationals found to be illegally present (count),Eurostat migr_eipre,2026-11-24,2026-11-29
+C03,"Third-country nationals returned following an order to leave (count, deportations and returns)",Eurostat migr_eirtn,2026-11-24,2026-11-29
+C04,First-time asylum applicants (annual count),Eurostat migr_asyappctza,2026-11-24,2026-11-29
+C05,First-instance asylum decisions (count),Eurostat migr_asydcfsta,2026-11-24,2026-11-29
+C06,National minimum wage (introduced 1 January 2023),Eurostat earn_mw_cur,2026-11-24,2026-11-29
+C07,General Healthcare System (GeSY) registered beneficiaries,https://observatory.cypriothealth.com/en/documents?doc_type=report,2026-11-24,2026-11-29
+C08,"Current health expenditure, % of Gross Domestic Product (GDP)",Eurostat hlth_sha11_hf,2026-11-24,2026-11-29
+C09,"Gender Equality Index, European Institute for Gender Equality (EIGE)",https://eige.europa.eu/gender-equality-index/2025/country/CY,2026-11-24,2026-11-29
+N22,"Revenue from tourism (monthly, nominal)",CYSTAT-DB Tourism/Revenue from Tourism/Monthly/2031010E.px,2026-10-30,2026-11-29
+N23,Average gross monthly earnings in construction,CYSTAT-DB Labour Cost and Earnings/Earnings/1110050E.px,2026-10-19,2026-11-29
+N24,Average gross monthly earnings in accommodation and food service activities,CYSTAT-DB Labour Cost and Earnings/Earnings/1110050E.px,2026-10-19,2026-11-29
+N25,Long-term immigrants,CYSTAT-DB Population/Migration/1840010E.px,2025-12-19,2026-11-29
+N26,Emigrants,CYSTAT-DB Population/Migration/1840010E.px,2025-12-19,2026-11-29
+N27,Serious offences reported to the police (total),"CYSTAT-DB Living Conditions, Social Protection/Crime/Police Statistics/1941007E.px",2025-12-18,2026-11-29
+N28,"General government expenditure on education, % of Gross Domestic Product (GDP)",Eurostat gov_10a_exp,2026-10-21,2026-11-29
+N29,"General government total revenue, % of Gross Domestic Product (GDP)",Eurostat gov_10a_main,2026-10-21,2026-11-29
+N30,"General government total expenditure, % of Gross Domestic Product (GDP)",Eurostat gov_10a_main,2026-10-21,2026-11-29
+N31,"Taxes and compulsory social contributions, % of Gross Domestic Product (GDP)",Eurostat gov_10a_taxag,2026-11-05,2026-11-29
+N32,"Industrial electricity price, consumption from 500 to 1,999 megawatt hours, all taxes (semi-annual)",Eurostat nrg_pc_205,2026-10-19,2026-11-29
+N33,Net occupancy rate of tourist accommodation bed-places,Eurostat tour_occ_anor,2026-10-20,2026-11-29
+N34,"Bank non-performing loan (NPL) ratio, domestic banks",B:CBD2/CBD2.Q.CY.W0.11._Z._Z.A.F.I3632._Z._Z._Z._Z._Z._Z.PC,2026-11-06,2026-11-29
+N35,"Housing loans to domestic households, outstanding amounts",B:BSI/BSI.M.CY.N.A.A22.A.1.U6.2250.Z01.E,2026-11-26,2026-11-29
+N36,"Deposits of domestic households, outstanding amounts",B:BSI/BSI.M.CY.N.A.L20.A.1.U6.2250.Z01.E,2026-11-26,2026-11-29
+N37,"Cost of borrowing for households for house purchase (annualised agreed rate, new business)",B:MIR/MIR.M.CY.B.A2C.AM.R.A.2250.EUR.N,2026-11-02,2026-11-29
+N38,Price index of construction materials (2021=100),CYSTAT-DB Construction/Price Index of Construction Materials/1420014E.px,2026-01-19,2026-11-29
+N39,New passenger car registrations,Eurostat road_eqr_carpda,2026-10-06,2026-11-29
+N40,Final electricity consumption,Eurostat nrg_cb_e,2026-10-22,2026-11-29
+DG01,Parliamentary election turnout,https://results.elections.moi.gov.cy/,2026-05-24,
+DG02,"Presidential election turnout, first round",https://results.elections.moi.gov.cy/,2023-02-05,
+DG03,European Parliament election turnout,https://results.elections.moi.gov.cy/,2024-06-09,
+DG04,Women as a share of seats in the House of Representatives,Eurostat sdg_05_50,2026-10-29,2026-11-29
+DG05,Varieties of Democracy (V-Dem) liberal democracy index,https://www.v-dem.net/data/the-v-dem-dataset/,2026-03-17,
+DG06,Varieties of Democracy (V-Dem) electoral democracy index,https://www.v-dem.net/data/the-v-dem-dataset/,2026-03-17,
+DG07,Freedom House Freedom in the World aggregate score,https://freedomhouse.org/country/cyprus/freedom-world/2026,2026-03-01,2026-11-29
+DG08,Worldwide Governance Indicators (WGI) voice and accountability score,https://www.worldbank.org/en/publication/worldwide-governance-indicators,2026-09-20,
+DG09,Worldwide Governance Indicators (WGI) rule of law score,https://www.worldbank.org/en/publication/worldwide-governance-indicators,2026-09-20,
+DG10,Worldwide Governance Indicators (WGI) control of corruption score,https://www.worldbank.org/en/publication/worldwide-governance-indicators,2026-09-20,
+DG11,Worldwide Governance Indicators (WGI) government effectiveness score,https://www.worldbank.org/en/publication/worldwide-governance-indicators,2026-09-20,
+DG12,Transparency International Corruption Perceptions Index (CPI),https://www.transparency.org/en/cpi/2025,2026-02-10,
+DG13,Reporters Without Borders (RSF) World Press Freedom Index,https://rsf.org/en/index,2026-04-30,
+DG14,"Perceived independence of the justice system, very good or fairly good",Eurostat sdg_16_40,2026-10-29,2026-11-29
+DF01,"General government expenditure on defence (COFOG GF02), % of Gross Domestic Product (GDP)",Eurostat gov_10a_exp,2026-10-21,2026-11-26
+ED07,Cypriot degree-mobile tertiary students enrolled in other European Union (EU) countries,Eurostat educ_uoe_mobs02,2026-11-23,2026-11-26
+RP01,"Residential property price index, Nicosia district (Central Bank of Cyprus)",https://www.centralbank.cy/en/publications/residential-property-price-indices,2026-09-24,2026-11-26
+RP02,"Residential property price index, Limassol district (Central Bank of Cyprus)",https://www.centralbank.cy/en/publications/residential-property-price-indices,2026-09-24,2026-11-26
+RP03,"Residential property price index, Larnaca district (Central Bank of Cyprus)",https://www.centralbank.cy/en/publications/residential-property-price-indices,2026-09-24,2026-11-26
+RP04,"Residential property price index, Paphos district (Central Bank of Cyprus)",https://www.centralbank.cy/en/publications/residential-property-price-indices,2026-09-24,2026-11-26
+RP05,"Residential property price index, Famagusta district (Central Bank of Cyprus)",https://www.centralbank.cy/en/publications/residential-property-price-indices,2026-09-24,2026-11-26
+WA01,"Inflow into the main reservoirs, per hydrological year (October to September)",https://www.gov.cy/moa-wdd/en/documents/dams-and-off-stream-ponds/reservoir-storage/,2026-11-25,2026-11-26
+WA02,"Water stored in the reservoirs on 25 November, % of capacity",https://www.gov.cy/moa-wdd/en/documents/dams-and-off-stream-ponds/reservoir-storage/,2026-11-25,2026-11-26
+PS01,"Contracts of sale of property deposited at the Department of Lands and Surveys (DLS), all districts (monthly)",https://portal.dls.moi.gov.cy/en/statistics/pagkypria-statistika-stoicheia-politirion-engrafon-2025-kai-2026/,2026-11-03,2026-11-26
+PS02,Contracts of sale of property deposited at the Nicosia District Lands Office (monthly),https://portal.dls.moi.gov.cy/en/statistics/pagkypria-statistika-stoicheia-politirion-engrafon-2025-kai-2026/,2026-11-03,2026-11-26
+PS03,Contracts of sale of property deposited at the Limassol District Lands Office (monthly),https://portal.dls.moi.gov.cy/en/statistics/pagkypria-statistika-stoicheia-politirion-engrafon-2025-kai-2026/,2026-11-03,2026-11-26
+PS04,Contracts of sale of property deposited at the Larnaca District Lands Office (monthly),https://portal.dls.moi.gov.cy/en/statistics/pagkypria-statistika-stoicheia-politirion-engrafon-2025-kai-2026/,2026-11-03,2026-11-26
+PS05,Contracts of sale of property deposited at the Paphos District Lands Office (monthly),https://portal.dls.moi.gov.cy/en/statistics/pagkypria-statistika-stoicheia-politirion-engrafon-2025-kai-2026/,2026-11-03,2026-11-26
+PS06,Contracts of sale of property deposited at the Famagusta District Lands Office (monthly),https://portal.dls.moi.gov.cy/en/statistics/pagkypria-statistika-stoicheia-politirion-engrafon-2025-kai-2026/,2026-11-03,2026-11-26
+TG01,Trust in the national government: share who tend to trust (Standard Eurobarometer),https://data.europa.eu/data/datasets/s3613_105_2_std105_eng?locale=en,2026-05-07,2026-11-26
+TG02,"Trust in the national parliament, the House of Representatives: share who tend to trust (Standard Eurobarometer)",https://data.europa.eu/data/datasets/s3613_105_2_std105_eng?locale=en,2026-05-07,2026-11-26
+TG03,Trust in the European Union (EU): share who tend to trust (Standard Eurobarometer),https://data.europa.eu/data/datasets/s3613_105_2_std105_eng?locale=en,2026-05-07,2026-11-26
+AV01,"Air passengers carried at the airports of Cyprus, arrivals and departures (monthly)",Eurostat avia_paoc,2026-11-23,2026-11-26
+SP01,"Expenditure on social protection, % of Gross Domestic Product (GDP)",Eurostat tps00098,2026-10-26,2026-11-26
+EN13,Share of renewable energy in gross electricity consumption,Eurostat nrg_ind_ren,2026-09-15,2026-11-26
+PR07,"Price level index of actual individual consumption, European Union of 27 (EU27) = 100",Eurostat prc_ppp_ind_1,2026-07-09,2026-11-29
+BS05,"Registrations of new businesses, quarterly index (2021=100, seasonally adjusted)",Eurostat sts_rb_q,2026-11-16,2026-11-26
+BS06,"Declarations of bankruptcy, quarterly index (2021=100, seasonally adjusted)",Eurostat sts_rb_q,2026-11-16,2026-11-26
+EN14,Oil and petroleum products share of net electricity generation (monthly),Eurostat nrg_cb_pem,2026-11-26,2026-11-29
+DE03,Old-age dependency ratio (population aged 65 and over as a percentage of population aged 15-64),Eurostat demo_pjanind,2026-11-26,2026-11-29
+FU01,"Pump price of unleaded 95 petrol, monthly average, all taxes included",https://energy.ec.europa.eu/data-and-analysis/weekly-oil-bulletin_en,2026-11-26,2026-11-29
+FU02,"Pump price of road diesel, monthly average, all taxes included",https://energy.ec.europa.eu/data-and-analysis/weekly-oil-bulletin_en,2026-11-26,2026-11-29
+N41,"Household debt, % of Gross Domestic Product (GDP)",Eurostat tipspd22,2026-11-27,2026-11-29
+LM17,"Job vacancy rate, all enterprises, NACE Rev. 2 sections B to S (quarterly)",CYSTAT-DB Labour Market/Job Vacancies/0140010E.px,2026-09-14,2026-11-29
+LM18,"Number of job vacancies, all enterprises, NACE Rev. 2 sections B to S (quarterly)",CYSTAT-DB Labour Market/Job Vacancies/0140010E.px,2026-09-14,2026-11-29
+WA03,"Desalinated water, annual volume",Eurostat env_wat_use,2026-07-03,2026-11-29
+ED08,"Programme for International Student Assessment (PISA) mathematics mean score, 15-year-olds",https://doi.org/10.1787/73451bc5-en,2026-09-08,2026-11-30
+ED09,"Programme for International Student Assessment (PISA) reading mean score, 15-year-olds",https://doi.org/10.1787/73451bc5-en,2026-09-08,2026-11-30
+ED10,"Programme for International Student Assessment (PISA) science mean score, 15-year-olds",https://doi.org/10.1787/73451bc5-en,2026-09-08,2026-11-30
+ED11,"Programme for International Student Assessment (PISA) computational problem solving mean score, 15-year-olds",https://doi.org/10.1787/73451bc5-en,2026-09-08,2026-11-30
+ED12,"Low-achieving 15-year-olds in mathematics (below Level 2), Programme for International Student Assessment (PISA)",Eurostat educ_outc_pisa,2026-11-06,2026-11-30
+ED13,"Low-achieving 15-year-olds in reading (below Level 2), Programme for International Student Assessment (PISA)",Eurostat educ_outc_pisa,2026-11-06,2026-11-30
+ED14,"Low-achieving 15-year-olds in science (below Level 2), Programme for International Student Assessment (PISA)",Eurostat educ_outc_pisa,2026-11-06,2026-11-30
+ED15,Trends in International Mathematics and Science Study (TIMSS) Grade 4 mathematics mean score,https://timss2023.org/results/,2024-09-05,2026-11-30
+ED16,Trends in International Mathematics and Science Study (TIMSS) Grade 4 science mean score,https://timss2023.org/results/,2024-09-05,2026-11-30
+ED17,Trends in International Mathematics and Science Study (TIMSS) Grade 8 mathematics mean score,https://timss2023.org/results/,2024-09-05,2026-11-30
+ED18,Trends in International Mathematics and Science Study (TIMSS) Grade 8 science mean score,https://timss2023.org/results/,2024-09-05,2026-11-30
+ED19,Progress in International Reading Literacy Study (PIRLS) Grade 4 reading mean score,https://pirls2021.org/results,2023-05-02,2026-11-30
+ED20,International Computer and Information Literacy Study (ICILS) Grade 8 computer and information literacy mean score,https://www.iea.nl/studies/iea/icils/2023,2024-11-01,2026-11-30
+ED21,"Students aged 11, 13 and 15 who were bullied at school at least twice a month, Health Behaviour in School-aged Children (HBSC)",https://hbsc.pi.ac.cy/data/uploads/apotelesmata/hbsc_2021_summarycy_-mainnationalreporten.pdf,2023-10-31,2026-11-30
+ED22,"Students aged 11, 13 and 15 subjected to cyberbullying at least once in the last two months, Health Behaviour in School-aged Children (HBSC)",https://hbsc.pi.ac.cy/data/uploads/apotelesmata/hbsc_2021_summarycy_-mainnationalreporten.pdf,2023-10-31,2026-11-30
+ED23,"Students aged 11, 13 and 15 involved in a physical fight at least once in the last year, Health Behaviour in School-aged Children (HBSC)",https://hbsc.pi.ac.cy/data/uploads/apotelesmata/hbsc_2021_summarycy_-mainnationalreporten.pdf,2023-10-31,2026-11-30
+CR02,"Convicted juvenile persons per 100,000 inhabitants",Eurostat crim_just_age,2026-04-29,2026-11-30

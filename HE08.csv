@@ -1,0 +1,27 @@
+series_id,series_name,variant,frequency,period,value,unit,source,release_date,retrieval_date,good_direction
+HE08,Life expectancy at 65,main,A,2010,19.7,years,Eurostat demo_mlexpec,2026-11-13,2026-11-24,up
+HE08,Life expectancy at 65,main,A,2011,19.3,years,Eurostat demo_mlexpec,2026-11-13,2026-11-24,up
+HE08,Life expectancy at 65,main,A,2012,19.2,years,Eurostat demo_mlexpec,2026-11-13,2026-11-24,up
+HE08,Life expectancy at 65,main,A,2013,20.1,years,Eurostat demo_mlexpec,2026-11-13,2026-11-24,up
+HE08,Life expectancy at 65,main,A,2014,19.9,years,Eurostat demo_mlexpec,2026-11-13,2026-11-24,up
+HE08,Life expectancy at 65,main,A,2015,19.7,years,Eurostat demo_mlexpec,2026-11-13,2026-11-24,up
+HE08,Life expectancy at 65,main,A,2016,20.4,years,Eurostat demo_mlexpec,2026-11-13,2026-11-24,up
+HE08,Life expectancy at 65,main,A,2017,20.1,years,Eurostat demo_mlexpec,2026-11-13,2026-11-24,up
+HE08,Life expectancy at 65,main,A,2018,20.6,years,Eurostat demo_mlexpec,2026-11-13,2026-11-24,up
+HE08,Life expectancy at 65,main,A,2019,20.4,years,Eurostat demo_mlexpec,2026-11-13,2026-11-24,up
+HE08,Life expectancy at 65,main,A,2020,20.5,years,Eurostat demo_mlexpec,2026-11-13,2026-11-24,up
+HE08,Life expectancy at 65,main,A,2021,19.9,years,Eurostat demo_mlexpec,2026-11-13,2026-11-24,up
+HE08,Life expectancy at 65,main,A,2022,20,years,Eurostat demo_mlexpec,2026-11-13,2026-11-24,up
+HE08,Life expectancy at 65,main,A,2023,20.9,years,Eurostat demo_mlexpec,2026-11-13,2026-11-24,up
+HE08,Life expectancy at 65,main,A,2024,21.2,years,Eurostat demo_mlexpec,2026-11-13,2026-11-24,up
+HE08,Life expectancy at 65,eu27_average,A,2014,19.7,years,Eurostat demo_mlexpec,2026-11-13,2026-11-24,up
+HE08,Life expectancy at 65,eu27_average,A,2015,19.7,years,Eurostat demo_mlexpec,2026-11-13,2026-11-24,up
+HE08,Life expectancy at 65,eu27_average,A,2016,19.8,years,Eurostat demo_mlexpec,2026-11-13,2026-11-24,up
+HE08,Life expectancy at 65,eu27_average,A,2017,19.7,years,Eurostat demo_mlexpec,2026-11-13,2026-11-24,up
+HE08,Life expectancy at 65,eu27_average,A,2018,19.8,years,Eurostat demo_mlexpec,2026-11-13,2026-11-24,up
+HE08,Life expectancy at 65,eu27_average,A,2019,20,years,Eurostat demo_mlexpec,2026-11-13,2026-11-24,up
+HE08,Life expectancy at 65,eu27_average,A,2020,19.2,years,Eurostat demo_mlexpec,2026-11-13,2026-11-24,up
+HE08,Life expectancy at 65,eu27_average,A,2021,19.1,years,Eurostat demo_mlexpec,2026-11-13,2026-11-24,up
+HE08,Life expectancy at 65,eu27_average,A,2022,19.4,years,Eurostat demo_mlexpec,2026-11-13,2026-11-24,up
+HE08,Life expectancy at 65,eu27_average,A,2023,20,years,Eurostat demo_mlexpec,2026-11-13,2026-11-24,up
+HE08,Life expectancy at 65,eu27_average,A,2024,20.2,years,Eurostat demo_mlexpec,2026-11-13,2026-11-24,up

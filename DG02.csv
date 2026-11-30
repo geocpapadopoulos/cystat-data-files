@@ -1,0 +1,4 @@
+series_id,series_name,variant,frequency,period,value,unit,source,release_date,retrieval_date,good_direction
+DG02,"Presidential election turnout, first round",main,A,2013,83.14,% of registered voters,https://results.elections.moi.gov.cy/,2023-02-05,,up
+DG02,"Presidential election turnout, first round",main,A,2018,71.88,% of registered voters,https://results.elections.moi.gov.cy/,2023-02-05,,up
+DG02,"Presidential election turnout, first round",main,A,2023,72.04,% of registered voters,https://results.elections.moi.gov.cy/,2023-02-05,,up

@@ -1,0 +1,23 @@
+series_id,series_name,variant,frequency,period,value,unit,source,release_date,retrieval_date,good_direction
+SC06,Children (<18) at risk of poverty or social exclusion,main,A,2015,22.9,% of children,Eurostat ilc_peps01n,2026-10-20,2026-11-24,down
+SC06,Children (<18) at risk of poverty or social exclusion,main,A,2016,23.2,% of children,Eurostat ilc_peps01n,2026-10-20,2026-11-24,down
+SC06,Children (<18) at risk of poverty or social exclusion,main,A,2017,21.7,% of children,Eurostat ilc_peps01n,2026-10-20,2026-11-24,down
+SC06,Children (<18) at risk of poverty or social exclusion,main,A,2018,20.5,% of children,Eurostat ilc_peps01n,2026-10-20,2026-11-24,down
+SC06,Children (<18) at risk of poverty or social exclusion,main,A,2019,22.1,% of children,Eurostat ilc_peps01n,2026-10-20,2026-11-24,down
+SC06,Children (<18) at risk of poverty or social exclusion,main,A,2020,19.9,% of children,Eurostat ilc_peps01n,2026-10-20,2026-11-24,down
+SC06,Children (<18) at risk of poverty or social exclusion,main,A,2021,19.7,% of children,Eurostat ilc_peps01n,2026-10-20,2026-11-24,down
+SC06,Children (<18) at risk of poverty or social exclusion,main,A,2022,19.4,% of children,Eurostat ilc_peps01n,2026-10-20,2026-11-24,down
+SC06,Children (<18) at risk of poverty or social exclusion,main,A,2023,17.1,% of children,Eurostat ilc_peps01n,2026-10-20,2026-11-24,down
+SC06,Children (<18) at risk of poverty or social exclusion,main,A,2024,14.8,% of children,Eurostat ilc_peps01n,2026-10-20,2026-11-24,down
+SC06,Children (<18) at risk of poverty or social exclusion,main,A,2025,14,% of children,Eurostat ilc_peps01n,2026-10-20,2026-11-24,down
+SC06,Children (<18) at risk of poverty or social exclusion,eu27_average,A,2015,27.4,% of children,Eurostat ilc_peps01n,2026-10-20,2026-11-24,down
+SC06,Children (<18) at risk of poverty or social exclusion,eu27_average,A,2016,27.1,% of children,Eurostat ilc_peps01n,2026-10-20,2026-11-24,down
+SC06,Children (<18) at risk of poverty or social exclusion,eu27_average,A,2017,25.1,% of children,Eurostat ilc_peps01n,2026-10-20,2026-11-24,down
+SC06,Children (<18) at risk of poverty or social exclusion,eu27_average,A,2018,23.9,% of children,Eurostat ilc_peps01n,2026-10-20,2026-11-24,down
+SC06,Children (<18) at risk of poverty or social exclusion,eu27_average,A,2019,22.8,% of children,Eurostat ilc_peps01n,2026-10-20,2026-11-24,down
+SC06,Children (<18) at risk of poverty or social exclusion,eu27_average,A,2020,24.1,% of children,Eurostat ilc_peps01n,2026-10-20,2026-11-24,down
+SC06,Children (<18) at risk of poverty or social exclusion,eu27_average,A,2021,24.5,% of children,Eurostat ilc_peps01n,2026-10-20,2026-11-24,down
+SC06,Children (<18) at risk of poverty or social exclusion,eu27_average,A,2022,24.8,% of children,Eurostat ilc_peps01n,2026-10-20,2026-11-24,down
+SC06,Children (<18) at risk of poverty or social exclusion,eu27_average,A,2023,24.9,% of children,Eurostat ilc_peps01n,2026-10-20,2026-11-24,down
+SC06,Children (<18) at risk of poverty or social exclusion,eu27_average,A,2024,24.2,% of children,Eurostat ilc_peps01n,2026-10-20,2026-11-24,down
+SC06,Children (<18) at risk of poverty or social exclusion,eu27_average,A,2025,24.3,% of children,Eurostat ilc_peps01n,2026-10-20,2026-11-24,down

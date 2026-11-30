@@ -1,0 +1,27 @@
+series_id,series_name,variant,frequency,period,value,unit,source,release_date,retrieval_date,good_direction
+HE06,Road traffic deaths,main,A,2010,7.2,"per 100,000 inhabitants",Eurostat sdg_11_40,2026-10-27,2026-11-24,down
+HE06,Road traffic deaths,main,A,2011,8.3,"per 100,000 inhabitants",Eurostat sdg_11_40,2026-10-27,2026-11-24,down
+HE06,Road traffic deaths,main,A,2012,5.9,"per 100,000 inhabitants",Eurostat sdg_11_40,2026-10-27,2026-11-24,down
+HE06,Road traffic deaths,main,A,2013,5.1,"per 100,000 inhabitants",Eurostat sdg_11_40,2026-10-27,2026-11-24,down
+HE06,Road traffic deaths,main,A,2014,5.2,"per 100,000 inhabitants",Eurostat sdg_11_40,2026-10-27,2026-11-24,down
+HE06,Road traffic deaths,main,A,2015,6.6,"per 100,000 inhabitants",Eurostat sdg_11_40,2026-10-27,2026-11-24,down
+HE06,Road traffic deaths,main,A,2016,5.3,"per 100,000 inhabitants",Eurostat sdg_11_40,2026-10-27,2026-11-24,down
+HE06,Road traffic deaths,main,A,2017,6.1,"per 100,000 inhabitants",Eurostat sdg_11_40,2026-10-27,2026-11-24,down
+HE06,Road traffic deaths,main,A,2018,5.5,"per 100,000 inhabitants",Eurostat sdg_11_40,2026-10-27,2026-11-24,down
+HE06,Road traffic deaths,main,A,2019,5.8,"per 100,000 inhabitants",Eurostat sdg_11_40,2026-10-27,2026-11-24,down
+HE06,Road traffic deaths,main,A,2020,5.3,"per 100,000 inhabitants",Eurostat sdg_11_40,2026-10-27,2026-11-24,down
+HE06,Road traffic deaths,main,A,2021,4.9,"per 100,000 inhabitants",Eurostat sdg_11_40,2026-10-27,2026-11-24,down
+HE06,Road traffic deaths,main,A,2022,3.9,"per 100,000 inhabitants",Eurostat sdg_11_40,2026-10-27,2026-11-24,down
+HE06,Road traffic deaths,main,A,2023,3.6,"per 100,000 inhabitants",Eurostat sdg_11_40,2026-10-27,2026-11-24,down
+HE06,Road traffic deaths,main,A,2024,4.2,"per 100,000 inhabitants",Eurostat sdg_11_40,2026-10-27,2026-11-24,down
+HE06,Road traffic deaths,eu27_average,A,2014,5.5,"per 100,000 inhabitants",Eurostat sdg_11_40,2026-10-27,2026-11-24,down
+HE06,Road traffic deaths,eu27_average,A,2015,5.5,"per 100,000 inhabitants",Eurostat sdg_11_40,2026-10-27,2026-11-24,down
+HE06,Road traffic deaths,eu27_average,A,2016,5.4,"per 100,000 inhabitants",Eurostat sdg_11_40,2026-10-27,2026-11-24,down
+HE06,Road traffic deaths,eu27_average,A,2017,5.3,"per 100,000 inhabitants",Eurostat sdg_11_40,2026-10-27,2026-11-24,down
+HE06,Road traffic deaths,eu27_average,A,2018,5.2,"per 100,000 inhabitants",Eurostat sdg_11_40,2026-10-27,2026-11-24,down
+HE06,Road traffic deaths,eu27_average,A,2019,5.1,"per 100,000 inhabitants",Eurostat sdg_11_40,2026-10-27,2026-11-24,down
+HE06,Road traffic deaths,eu27_average,A,2020,4.2,"per 100,000 inhabitants",Eurostat sdg_11_40,2026-10-27,2026-11-24,down
+HE06,Road traffic deaths,eu27_average,A,2021,4.5,"per 100,000 inhabitants",Eurostat sdg_11_40,2026-10-27,2026-11-24,down
+HE06,Road traffic deaths,eu27_average,A,2022,4.6,"per 100,000 inhabitants",Eurostat sdg_11_40,2026-10-27,2026-11-24,down
+HE06,Road traffic deaths,eu27_average,A,2023,4.5,"per 100,000 inhabitants",Eurostat sdg_11_40,2026-10-27,2026-11-24,down
+HE06,Road traffic deaths,eu27_average,A,2024,4.4,"per 100,000 inhabitants",Eurostat sdg_11_40,2026-10-27,2026-11-24,down

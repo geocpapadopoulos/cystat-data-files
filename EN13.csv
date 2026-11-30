@@ -1,0 +1,25 @@
+series_id,series_name,variant,frequency,period,value,unit,source,release_date,retrieval_date,good_direction
+EN13,Share of renewable energy in gross electricity consumption,main,A,2014,7.399,% of gross electricity consumption,Eurostat nrg_ind_ren,2026-09-15,2026-11-26,up
+EN13,Share of renewable energy in gross electricity consumption,main,A,2015,8.445,% of gross electricity consumption,Eurostat nrg_ind_ren,2026-09-15,2026-11-26,up
+EN13,Share of renewable energy in gross electricity consumption,main,A,2016,8.587,% of gross electricity consumption,Eurostat nrg_ind_ren,2026-09-15,2026-11-26,up
+EN13,Share of renewable energy in gross electricity consumption,main,A,2017,8.911,% of gross electricity consumption,Eurostat nrg_ind_ren,2026-09-15,2026-11-26,up
+EN13,Share of renewable energy in gross electricity consumption,main,A,2018,9.357,% of gross electricity consumption,Eurostat nrg_ind_ren,2026-09-15,2026-11-26,up
+EN13,Share of renewable energy in gross electricity consumption,main,A,2019,9.756,% of gross electricity consumption,Eurostat nrg_ind_ren,2026-09-15,2026-11-26,up
+EN13,Share of renewable energy in gross electricity consumption,main,A,2020,12.041,% of gross electricity consumption,Eurostat nrg_ind_ren,2026-09-15,2026-11-26,up
+EN13,Share of renewable energy in gross electricity consumption,main,A,2021,14.84,% of gross electricity consumption,Eurostat nrg_ind_ren,2026-09-15,2026-11-26,up
+EN13,Share of renewable energy in gross electricity consumption,main,A,2022,16.963,% of gross electricity consumption,Eurostat nrg_ind_ren,2026-09-15,2026-11-26,up
+EN13,Share of renewable energy in gross electricity consumption,main,A,2023,20.939,% of gross electricity consumption,Eurostat nrg_ind_ren,2026-09-15,2026-11-26,up
+EN13,Share of renewable energy in gross electricity consumption,main,A,2024,24.086,% of gross electricity consumption,Eurostat nrg_ind_ren,2026-09-15,2026-11-26,up
+EN13,Share of renewable energy in gross electricity consumption,main,A,2025,27.5,% of gross electricity consumption,Eurostat nrg_ind_ren,2026-09-15,2026-11-26,up
+EN13,Share of renewable energy in gross electricity consumption,eu27_average,A,2014,28.601,% of gross electricity consumption,Eurostat nrg_ind_ren,2026-09-15,2026-11-26,up
+EN13,Share of renewable energy in gross electricity consumption,eu27_average,A,2015,29.655,% of gross electricity consumption,Eurostat nrg_ind_ren,2026-09-15,2026-11-26,up
+EN13,Share of renewable energy in gross electricity consumption,eu27_average,A,2016,30.172,% of gross electricity consumption,Eurostat nrg_ind_ren,2026-09-15,2026-11-26,up
+EN13,Share of renewable energy in gross electricity consumption,eu27_average,A,2017,31.104,% of gross electricity consumption,Eurostat nrg_ind_ren,2026-09-15,2026-11-26,up
+EN13,Share of renewable energy in gross electricity consumption,eu27_average,A,2018,32.134,% of gross electricity consumption,Eurostat nrg_ind_ren,2026-09-15,2026-11-26,up
+EN13,Share of renewable energy in gross electricity consumption,eu27_average,A,2019,34.086,% of gross electricity consumption,Eurostat nrg_ind_ren,2026-09-15,2026-11-26,up
+EN13,Share of renewable energy in gross electricity consumption,eu27_average,A,2020,37.408,% of gross electricity consumption,Eurostat nrg_ind_ren,2026-09-15,2026-11-26,up
+EN13,Share of renewable energy in gross electricity consumption,eu27_average,A,2021,37.793,% of gross electricity consumption,Eurostat nrg_ind_ren,2026-09-15,2026-11-26,up
+EN13,Share of renewable energy in gross electricity consumption,eu27_average,A,2022,41.239,% of gross electricity consumption,Eurostat nrg_ind_ren,2026-09-15,2026-11-26,up
+EN13,Share of renewable energy in gross electricity consumption,eu27_average,A,2023,45.397,% of gross electricity consumption,Eurostat nrg_ind_ren,2026-09-15,2026-11-26,up
+EN13,Share of renewable energy in gross electricity consumption,eu27_average,A,2024,47.503,% of gross electricity consumption,Eurostat nrg_ind_ren,2026-09-15,2026-11-26,up
+EN13,Share of renewable energy in gross electricity consumption,eu27_average,A,2025,49.9,% of gross electricity consumption,Eurostat nrg_ind_ren,2026-09-15,2026-11-26,up

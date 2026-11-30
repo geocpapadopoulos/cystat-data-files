@@ -1,0 +1,11 @@
+series_id,series_name,variant,frequency,period,value,unit,source,release_date,retrieval_date,good_direction
+ED14,"Low-achieving 15-year-olds in science (below Level 2), Programme for International Student Assessment (PISA)",main,A,2012,38,% of 15-year-old students,Eurostat educ_outc_pisa,2026-11-06,2026-11-30,down
+ED14,"Low-achieving 15-year-olds in science (below Level 2), Programme for International Student Assessment (PISA)",main,A,2015,42.1,% of 15-year-old students,Eurostat educ_outc_pisa,2026-11-06,2026-11-30,down
+ED14,"Low-achieving 15-year-olds in science (below Level 2), Programme for International Student Assessment (PISA)",main,A,2018,39,% of 15-year-old students,Eurostat educ_outc_pisa,2026-11-06,2026-11-30,down
+ED14,"Low-achieving 15-year-olds in science (below Level 2), Programme for International Student Assessment (PISA)",main,A,2022,51.8,% of 15-year-old students,Eurostat educ_outc_pisa,2026-11-06,2026-11-30,down
+ED14,"Low-achieving 15-year-olds in science (below Level 2), Programme for International Student Assessment (PISA)",main,A,2025,51.9,% of 15-year-old students,Eurostat educ_outc_pisa,2026-11-06,2026-11-30,down
+ED14,"Low-achieving 15-year-olds in science (below Level 2), Programme for International Student Assessment (PISA)",eu27_average,A,2012,16.8,% of 15-year-old students,Eurostat educ_outc_pisa,2026-11-06,2026-11-30,down
+ED14,"Low-achieving 15-year-olds in science (below Level 2), Programme for International Student Assessment (PISA)",eu27_average,A,2015,21.1,% of 15-year-old students,Eurostat educ_outc_pisa,2026-11-06,2026-11-30,down
+ED14,"Low-achieving 15-year-olds in science (below Level 2), Programme for International Student Assessment (PISA)",eu27_average,A,2018,22.3,% of 15-year-old students,Eurostat educ_outc_pisa,2026-11-06,2026-11-30,down
+ED14,"Low-achieving 15-year-olds in science (below Level 2), Programme for International Student Assessment (PISA)",eu27_average,A,2022,24.2,% of 15-year-old students,Eurostat educ_outc_pisa,2026-11-06,2026-11-30,down
+ED14,"Low-achieving 15-year-olds in science (below Level 2), Programme for International Student Assessment (PISA)",eu27_average,A,2025,25.9,% of 15-year-old students,Eurostat educ_outc_pisa,2026-11-06,2026-11-30,down

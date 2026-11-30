@@ -1,0 +1,5 @@
+series_id,series_name,variant,frequency,period,value,unit,source,release_date,retrieval_date,good_direction
+C09,"Gender Equality Index, European Institute for Gender Equality (EIGE)",main,A,2010,39.7,score 0-100,https://eige.europa.eu/gender-equality-index/2025/country/CY,2026-11-24,2026-11-29,up
+C09,"Gender Equality Index, European Institute for Gender Equality (EIGE)",main,A,2015,42.5,score 0-100,https://eige.europa.eu/gender-equality-index/2025/country/CY,2026-11-24,2026-11-29,up
+C09,"Gender Equality Index, European Institute for Gender Equality (EIGE)",main,A,2020,45.8,score 0-100,https://eige.europa.eu/gender-equality-index/2025/country/CY,2026-11-24,2026-11-29,up
+C09,"Gender Equality Index, European Institute for Gender Equality (EIGE)",main,A,2025,47.6,score 0-100,https://eige.europa.eu/gender-equality-index/2025/country/CY,2026-11-24,2026-11-29,up

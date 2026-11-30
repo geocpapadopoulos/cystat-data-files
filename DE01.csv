@@ -1,0 +1,24 @@
+series_id,series_name,variant,frequency,period,value,unit,source,release_date,retrieval_date,good_direction
+DE01,Total fertility rate,main,A,2010,1.44,live births per woman,Eurostat demo_find,2026-11-13,2026-11-24,up
+DE01,Total fertility rate,main,A,2011,1.35,live births per woman,Eurostat demo_find,2026-11-13,2026-11-24,up
+DE01,Total fertility rate,main,A,2012,1.39,live births per woman,Eurostat demo_find,2026-11-13,2026-11-24,up
+DE01,Total fertility rate,main,A,2013,1.31,live births per woman,Eurostat demo_find,2026-11-13,2026-11-24,up
+DE01,Total fertility rate,main,A,2014,1.31,live births per woman,Eurostat demo_find,2026-11-13,2026-11-24,up
+DE01,Total fertility rate,main,A,2015,1.31,live births per woman,Eurostat demo_find,2026-11-13,2026-11-24,up
+DE01,Total fertility rate,main,A,2016,1.36,live births per woman,Eurostat demo_find,2026-11-13,2026-11-24,up
+DE01,Total fertility rate,main,A,2017,1.34,live births per woman,Eurostat demo_find,2026-11-13,2026-11-24,up
+DE01,Total fertility rate,main,A,2018,1.36,live births per woman,Eurostat demo_find,2026-11-13,2026-11-24,up
+DE01,Total fertility rate,main,A,2019,1.4,live births per woman,Eurostat demo_find,2026-11-13,2026-11-24,up
+DE01,Total fertility rate,main,A,2020,1.45,live births per woman,Eurostat demo_find,2026-11-13,2026-11-24,up
+DE01,Total fertility rate,main,A,2021,1.46,live births per woman,Eurostat demo_find,2026-11-13,2026-11-24,up
+DE01,Total fertility rate,main,A,2022,1.44,live births per woman,Eurostat demo_find,2026-11-13,2026-11-24,up
+DE01,Total fertility rate,main,A,2023,1.45,live births per woman,Eurostat demo_find,2026-11-13,2026-11-24,up
+DE01,Total fertility rate,main,A,2024,1.38,live births per woman,Eurostat demo_find,2026-11-13,2026-11-24,up
+DE01,Total fertility rate,eu27_average,A,2014,1.54,live births per woman,Eurostat demo_find,2026-11-13,2026-11-24,up
+DE01,Total fertility rate,eu27_average,A,2015,1.54,live births per woman,Eurostat demo_find,2026-11-13,2026-11-24,up
+DE01,Total fertility rate,eu27_average,A,2016,1.57,live births per woman,Eurostat demo_find,2026-11-13,2026-11-24,up
+DE01,Total fertility rate,eu27_average,A,2017,1.56,live births per woman,Eurostat demo_find,2026-11-13,2026-11-24,up
+DE01,Total fertility rate,eu27_average,A,2018,1.54,live births per woman,Eurostat demo_find,2026-11-13,2026-11-24,up
+DE01,Total fertility rate,eu27_average,A,2019,1.53,live births per woman,Eurostat demo_find,2026-11-13,2026-11-24,up
+DE01,Total fertility rate,eu27_average,A,2020,1.51,live births per woman,Eurostat demo_find,2026-11-13,2026-11-24,up
+DE01,Total fertility rate,eu27_average,A,2021,1.53,live births per woman,Eurostat demo_find,2026-11-13,2026-11-24,up

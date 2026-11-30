@@ -1,0 +1,17 @@
+series_id,series_name,variant,frequency,period,value,unit,source,release_date,retrieval_date,good_direction
+N40,Final electricity consumption,main,A,2010,4889,gigawatt hours,Eurostat nrg_cb_e,2026-10-22,2026-11-29,none
+N40,Final electricity consumption,main,A,2011,4729,gigawatt hours,Eurostat nrg_cb_e,2026-10-22,2026-11-29,none
+N40,Final electricity consumption,main,A,2012,4417,gigawatt hours,Eurostat nrg_cb_e,2026-10-22,2026-11-29,none
+N40,Final electricity consumption,main,A,2013,3935,gigawatt hours,Eurostat nrg_cb_e,2026-10-22,2026-11-29,none
+N40,Final electricity consumption,main,A,2014,3972,gigawatt hours,Eurostat nrg_cb_e,2026-10-22,2026-11-29,none
+N40,Final electricity consumption,main,A,2015,4098,gigawatt hours,Eurostat nrg_cb_e,2026-10-22,2026-11-29,none
+N40,Final electricity consumption,main,A,2016,4404,gigawatt hours,Eurostat nrg_cb_e,2026-10-22,2026-11-29,none
+N40,Final electricity consumption,main,A,2017,4547,gigawatt hours,Eurostat nrg_cb_e,2026-10-22,2026-11-29,none
+N40,Final electricity consumption,main,A,2018,4670,gigawatt hours,Eurostat nrg_cb_e,2026-10-22,2026-11-29,none
+N40,Final electricity consumption,main,A,2019,4730,gigawatt hours,Eurostat nrg_cb_e,2026-10-22,2026-11-29,none
+N40,Final electricity consumption,main,A,2020,4384,gigawatt hours,Eurostat nrg_cb_e,2026-10-22,2026-11-29,none
+N40,Final electricity consumption,main,A,2021,4656,gigawatt hours,Eurostat nrg_cb_e,2026-10-22,2026-11-29,none
+N40,Final electricity consumption,main,A,2022,4865,gigawatt hours,Eurostat nrg_cb_e,2026-10-22,2026-11-29,none
+N40,Final electricity consumption,main,A,2023,4907,gigawatt hours,Eurostat nrg_cb_e,2026-10-22,2026-11-29,none
+N40,Final electricity consumption,main,A,2024,5289,gigawatt hours,Eurostat nrg_cb_e,2026-10-22,2026-11-29,none
+N40,Final electricity consumption,main,A,2025,5654,gigawatt hours,Eurostat nrg_cb_e,2026-10-22,2026-11-29,none

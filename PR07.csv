@@ -1,0 +1,25 @@
+series_id,series_name,variant,frequency,period,value,unit,source,release_date,retrieval_date,good_direction
+PR07,"Price level index of actual individual consumption, European Union of 27 (EU27) = 100",main,A,2014,95.8,"index, European Union of 27 = 100",Eurostat prc_ppp_ind_1,2026-07-09,2026-11-29,none
+PR07,"Price level index of actual individual consumption, European Union of 27 (EU27) = 100",main,A,2015,94.1,"index, European Union of 27 = 100",Eurostat prc_ppp_ind_1,2026-07-09,2026-11-29,none
+PR07,"Price level index of actual individual consumption, European Union of 27 (EU27) = 100",main,A,2016,91.7,"index, European Union of 27 = 100",Eurostat prc_ppp_ind_1,2026-07-09,2026-11-29,none
+PR07,"Price level index of actual individual consumption, European Union of 27 (EU27) = 100",main,A,2017,92,"index, European Union of 27 = 100",Eurostat prc_ppp_ind_1,2026-07-09,2026-11-29,none
+PR07,"Price level index of actual individual consumption, European Union of 27 (EU27) = 100",main,A,2018,93.2,"index, European Union of 27 = 100",Eurostat prc_ppp_ind_1,2026-07-09,2026-11-29,none
+PR07,"Price level index of actual individual consumption, European Union of 27 (EU27) = 100",main,A,2019,93.8,"index, European Union of 27 = 100",Eurostat prc_ppp_ind_1,2026-07-09,2026-11-29,none
+PR07,"Price level index of actual individual consumption, European Union of 27 (EU27) = 100",main,A,2020,93.8,"index, European Union of 27 = 100",Eurostat prc_ppp_ind_1,2026-07-09,2026-11-29,none
+PR07,"Price level index of actual individual consumption, European Union of 27 (EU27) = 100",main,A,2021,95.3,"index, European Union of 27 = 100",Eurostat prc_ppp_ind_1,2026-07-09,2026-11-29,none
+PR07,"Price level index of actual individual consumption, European Union of 27 (EU27) = 100",main,A,2022,95.5,"index, European Union of 27 = 100",Eurostat prc_ppp_ind_1,2026-07-09,2026-11-29,none
+PR07,"Price level index of actual individual consumption, European Union of 27 (EU27) = 100",main,A,2023,94.2,"index, European Union of 27 = 100",Eurostat prc_ppp_ind_1,2026-07-09,2026-11-29,none
+PR07,"Price level index of actual individual consumption, European Union of 27 (EU27) = 100",main,A,2024,93.8,"index, European Union of 27 = 100",Eurostat prc_ppp_ind_1,2026-07-09,2026-11-29,none
+PR07,"Price level index of actual individual consumption, European Union of 27 (EU27) = 100",main,A,2025,91.6,"index, European Union of 27 = 100",Eurostat prc_ppp_ind_1,2026-07-09,2026-11-29,none
+PR07,"Price level index of actual individual consumption, European Union of 27 (EU27) = 100",eu27_average,A,2014,100,"index, European Union of 27 = 100",Eurostat prc_ppp_ind_1,2026-07-09,2026-11-29,none
+PR07,"Price level index of actual individual consumption, European Union of 27 (EU27) = 100",eu27_average,A,2015,100,"index, European Union of 27 = 100",Eurostat prc_ppp_ind_1,2026-07-09,2026-11-29,none
+PR07,"Price level index of actual individual consumption, European Union of 27 (EU27) = 100",eu27_average,A,2016,100,"index, European Union of 27 = 100",Eurostat prc_ppp_ind_1,2026-07-09,2026-11-29,none
+PR07,"Price level index of actual individual consumption, European Union of 27 (EU27) = 100",eu27_average,A,2017,100,"index, European Union of 27 = 100",Eurostat prc_ppp_ind_1,2026-07-09,2026-11-29,none
+PR07,"Price level index of actual individual consumption, European Union of 27 (EU27) = 100",eu27_average,A,2018,100,"index, European Union of 27 = 100",Eurostat prc_ppp_ind_1,2026-07-09,2026-11-29,none
+PR07,"Price level index of actual individual consumption, European Union of 27 (EU27) = 100",eu27_average,A,2019,100,"index, European Union of 27 = 100",Eurostat prc_ppp_ind_1,2026-07-09,2026-11-29,none
+PR07,"Price level index of actual individual consumption, European Union of 27 (EU27) = 100",eu27_average,A,2020,100,"index, European Union of 27 = 100",Eurostat prc_ppp_ind_1,2026-07-09,2026-11-29,none
+PR07,"Price level index of actual individual consumption, European Union of 27 (EU27) = 100",eu27_average,A,2021,100,"index, European Union of 27 = 100",Eurostat prc_ppp_ind_1,2026-07-09,2026-11-29,none
+PR07,"Price level index of actual individual consumption, European Union of 27 (EU27) = 100",eu27_average,A,2022,100,"index, European Union of 27 = 100",Eurostat prc_ppp_ind_1,2026-07-09,2026-11-29,none
+PR07,"Price level index of actual individual consumption, European Union of 27 (EU27) = 100",eu27_average,A,2023,100,"index, European Union of 27 = 100",Eurostat prc_ppp_ind_1,2026-07-09,2026-11-29,none
+PR07,"Price level index of actual individual consumption, European Union of 27 (EU27) = 100",eu27_average,A,2024,100,"index, European Union of 27 = 100",Eurostat prc_ppp_ind_1,2026-07-09,2026-11-29,none
+PR07,"Price level index of actual individual consumption, European Union of 27 (EU27) = 100",eu27_average,A,2025,100,"index, European Union of 27 = 100",Eurostat prc_ppp_ind_1,2026-07-09,2026-11-29,none

@@ -1,0 +1,9 @@
+series_id,series_name,variant,frequency,period,value,unit,source,release_date,retrieval_date,good_direction
+ST09,Individuals interacting online with public authorities (last 12 months),main,A,2022,58.43,% of individuals,Eurostat isoc_ciegi_ac,2026-04-17,2026-11-29,up
+ST09,Individuals interacting online with public authorities (last 12 months),main,A,2023,57.39,% of individuals,Eurostat isoc_ciegi_ac,2026-04-17,2026-11-29,up
+ST09,Individuals interacting online with public authorities (last 12 months),main,A,2024,73.64,% of individuals,Eurostat isoc_ciegi_ac,2026-04-17,2026-11-29,up
+ST09,Individuals interacting online with public authorities (last 12 months),main,A,2025,66.02,% of individuals,Eurostat isoc_ciegi_ac,2026-04-17,2026-11-29,up
+ST09,Individuals interacting online with public authorities (last 12 months),eu27_average,A,2022,50.62,% of individuals,Eurostat isoc_ciegi_ac,2026-04-17,2026-11-29,up
+ST09,Individuals interacting online with public authorities (last 12 months),eu27_average,A,2023,54.3,% of individuals,Eurostat isoc_ciegi_ac,2026-04-17,2026-11-29,up
+ST09,Individuals interacting online with public authorities (last 12 months),eu27_average,A,2024,56.19,% of individuals,Eurostat isoc_ciegi_ac,2026-04-17,2026-11-29,up
+ST09,Individuals interacting online with public authorities (last 12 months),eu27_average,A,2025,57.65,% of individuals,Eurostat isoc_ciegi_ac,2026-04-17,2026-11-29,up

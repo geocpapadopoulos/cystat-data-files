@@ -1,0 +1,27 @@
+series_id,series_name,variant,frequency,period,value,unit,source,release_date,retrieval_date,good_direction
+GE01,"Gender pay gap, unadjusted (mean hourly earnings)",main,A,2010,16.8,% of male earnings,Eurostat sdg_05_20,2026-10-27,2026-11-24,down
+GE01,"Gender pay gap, unadjusted (mean hourly earnings)",main,A,2011,16.1,% of male earnings,Eurostat sdg_05_20,2026-10-27,2026-11-24,down
+GE01,"Gender pay gap, unadjusted (mean hourly earnings)",main,A,2012,15.6,% of male earnings,Eurostat sdg_05_20,2026-10-27,2026-11-24,down
+GE01,"Gender pay gap, unadjusted (mean hourly earnings)",main,A,2013,14.9,% of male earnings,Eurostat sdg_05_20,2026-10-27,2026-11-24,down
+GE01,"Gender pay gap, unadjusted (mean hourly earnings)",main,A,2014,14.2,% of male earnings,Eurostat sdg_05_20,2026-10-27,2026-11-24,down
+GE01,"Gender pay gap, unadjusted (mean hourly earnings)",main,A,2015,13.2,% of male earnings,Eurostat sdg_05_20,2026-10-27,2026-11-24,down
+GE01,"Gender pay gap, unadjusted (mean hourly earnings)",main,A,2016,12.3,% of male earnings,Eurostat sdg_05_20,2026-10-27,2026-11-24,down
+GE01,"Gender pay gap, unadjusted (mean hourly earnings)",main,A,2017,11.2,% of male earnings,Eurostat sdg_05_20,2026-10-27,2026-11-24,down
+GE01,"Gender pay gap, unadjusted (mean hourly earnings)",main,A,2018,10.4,% of male earnings,Eurostat sdg_05_20,2026-10-27,2026-11-24,down
+GE01,"Gender pay gap, unadjusted (mean hourly earnings)",main,A,2019,10.5,% of male earnings,Eurostat sdg_05_20,2026-10-27,2026-11-24,down
+GE01,"Gender pay gap, unadjusted (mean hourly earnings)",main,A,2020,9.9,% of male earnings,Eurostat sdg_05_20,2026-10-27,2026-11-24,down
+GE01,"Gender pay gap, unadjusted (mean hourly earnings)",main,A,2021,11,% of male earnings,Eurostat sdg_05_20,2026-10-27,2026-11-24,down
+GE01,"Gender pay gap, unadjusted (mean hourly earnings)",main,A,2022,11.9,% of male earnings,Eurostat sdg_05_20,2026-10-27,2026-11-24,down
+GE01,"Gender pay gap, unadjusted (mean hourly earnings)",main,A,2023,12,% of male earnings,Eurostat sdg_05_20,2026-10-27,2026-11-24,down
+GE01,"Gender pay gap, unadjusted (mean hourly earnings)",main,A,2024,11.8,% of male earnings,Eurostat sdg_05_20,2026-10-27,2026-11-24,down
+GE01,"Gender pay gap, unadjusted (mean hourly earnings)",eu27_average,A,2014,15.7,% of male earnings,Eurostat sdg_05_20,2026-10-27,2026-11-24,down
+GE01,"Gender pay gap, unadjusted (mean hourly earnings)",eu27_average,A,2015,15.5,% of male earnings,Eurostat sdg_05_20,2026-10-27,2026-11-24,down
+GE01,"Gender pay gap, unadjusted (mean hourly earnings)",eu27_average,A,2016,15.1,% of male earnings,Eurostat sdg_05_20,2026-10-27,2026-11-24,down
+GE01,"Gender pay gap, unadjusted (mean hourly earnings)",eu27_average,A,2017,14.6,% of male earnings,Eurostat sdg_05_20,2026-10-27,2026-11-24,down
+GE01,"Gender pay gap, unadjusted (mean hourly earnings)",eu27_average,A,2018,14.4,% of male earnings,Eurostat sdg_05_20,2026-10-27,2026-11-24,down
+GE01,"Gender pay gap, unadjusted (mean hourly earnings)",eu27_average,A,2019,13.7,% of male earnings,Eurostat sdg_05_20,2026-10-27,2026-11-24,down
+GE01,"Gender pay gap, unadjusted (mean hourly earnings)",eu27_average,A,2020,12.7,% of male earnings,Eurostat sdg_05_20,2026-10-27,2026-11-24,down
+GE01,"Gender pay gap, unadjusted (mean hourly earnings)",eu27_average,A,2021,12.3,% of male earnings,Eurostat sdg_05_20,2026-10-27,2026-11-24,down
+GE01,"Gender pay gap, unadjusted (mean hourly earnings)",eu27_average,A,2022,12.2,% of male earnings,Eurostat sdg_05_20,2026-10-27,2026-11-24,down
+GE01,"Gender pay gap, unadjusted (mean hourly earnings)",eu27_average,A,2023,11.7,% of male earnings,Eurostat sdg_05_20,2026-10-27,2026-11-24,down
+GE01,"Gender pay gap, unadjusted (mean hourly earnings)",eu27_average,A,2024,11.1,% of male earnings,Eurostat sdg_05_20,2026-10-27,2026-11-24,down

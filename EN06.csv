@@ -1,0 +1,27 @@
+series_id,series_name,variant,frequency,period,value,unit,source,release_date,retrieval_date,good_direction
+EN06,Recycling rate of municipal waste,main,A,2010,11.2,%,Eurostat sdg_11_60,2026-10-15,2026-11-24,up
+EN06,Recycling rate of municipal waste,main,A,2011,11.2,%,Eurostat sdg_11_60,2026-10-15,2026-11-24,up
+EN06,Recycling rate of municipal waste,main,A,2012,12.8,%,Eurostat sdg_11_60,2026-10-15,2026-11-24,up
+EN06,Recycling rate of municipal waste,main,A,2013,13.9,%,Eurostat sdg_11_60,2026-10-15,2026-11-24,up
+EN06,Recycling rate of municipal waste,main,A,2014,14.8,%,Eurostat sdg_11_60,2026-10-15,2026-11-24,up
+EN06,Recycling rate of municipal waste,main,A,2015,16.7,%,Eurostat sdg_11_60,2026-10-15,2026-11-24,up
+EN06,Recycling rate of municipal waste,main,A,2016,16.3,%,Eurostat sdg_11_60,2026-10-15,2026-11-24,up
+EN06,Recycling rate of municipal waste,main,A,2017,16.5,%,Eurostat sdg_11_60,2026-10-15,2026-11-24,up
+EN06,Recycling rate of municipal waste,main,A,2018,16.8,%,Eurostat sdg_11_60,2026-10-15,2026-11-24,up
+EN06,Recycling rate of municipal waste,main,A,2019,16.9,%,Eurostat sdg_11_60,2026-10-15,2026-11-24,up
+EN06,Recycling rate of municipal waste,main,A,2020,17,%,Eurostat sdg_11_60,2026-10-15,2026-11-24,up
+EN06,Recycling rate of municipal waste,main,A,2021,14,%,Eurostat sdg_11_60,2026-10-15,2026-11-24,up
+EN06,Recycling rate of municipal waste,main,A,2022,14.8,%,Eurostat sdg_11_60,2026-10-15,2026-11-24,up
+EN06,Recycling rate of municipal waste,main,A,2023,15.8,%,Eurostat sdg_11_60,2026-10-15,2026-11-24,up
+EN06,Recycling rate of municipal waste,main,A,2024,15.8,%,Eurostat sdg_11_60,2026-10-15,2026-11-24,up
+EN06,Recycling rate of municipal waste,eu27_average,A,2014,43.4,%,Eurostat sdg_11_60,2026-10-15,2026-11-24,up
+EN06,Recycling rate of municipal waste,eu27_average,A,2015,44.9,%,Eurostat sdg_11_60,2026-10-15,2026-11-24,up
+EN06,Recycling rate of municipal waste,eu27_average,A,2016,45.9,%,Eurostat sdg_11_60,2026-10-15,2026-11-24,up
+EN06,Recycling rate of municipal waste,eu27_average,A,2017,46.3,%,Eurostat sdg_11_60,2026-10-15,2026-11-24,up
+EN06,Recycling rate of municipal waste,eu27_average,A,2018,46.4,%,Eurostat sdg_11_60,2026-10-15,2026-11-24,up
+EN06,Recycling rate of municipal waste,eu27_average,A,2019,47.2,%,Eurostat sdg_11_60,2026-10-15,2026-11-24,up
+EN06,Recycling rate of municipal waste,eu27_average,A,2020,48.5,%,Eurostat sdg_11_60,2026-10-15,2026-11-24,up
+EN06,Recycling rate of municipal waste,eu27_average,A,2021,49.7,%,Eurostat sdg_11_60,2026-10-15,2026-11-24,up
+EN06,Recycling rate of municipal waste,eu27_average,A,2022,49.1,%,Eurostat sdg_11_60,2026-10-15,2026-11-24,up
+EN06,Recycling rate of municipal waste,eu27_average,A,2023,47.9,%,Eurostat sdg_11_60,2026-10-15,2026-11-24,up
+EN06,Recycling rate of municipal waste,eu27_average,A,2024,49.4,%,Eurostat sdg_11_60,2026-10-15,2026-11-24,up

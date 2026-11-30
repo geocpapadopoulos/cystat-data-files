@@ -1,0 +1,4 @@
+series_id,series_name,variant,frequency,period,value,unit,source,release_date,retrieval_date,good_direction
+C07,General Healthcare System (GeSY) registered beneficiaries,main,A,2023,953000,persons,https://observatory.cypriothealth.com/en/documents?doc_type=report,2026-11-24,2026-11-29,none
+C07,General Healthcare System (GeSY) registered beneficiaries,main,A,2024,969722,persons,https://observatory.cypriothealth.com/en/documents?doc_type=report,2026-11-24,2026-11-29,none
+C07,General Healthcare System (GeSY) registered beneficiaries,main,A,2025,991637,persons,https://observatory.cypriothealth.com/en/documents?doc_type=report,2026-11-24,2026-11-29,none

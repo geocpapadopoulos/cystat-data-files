@@ -1,0 +1,9 @@
+series_id,series_name,variant,frequency,period,value,unit,source,release_date,retrieval_date,good_direction
+ST08,Enterprises using artificial intelligence technologies,main,A,2021,2.59,% of enterprises,Eurostat isoc_eb_ai,2026-06-15,2026-11-24,up
+ST08,Enterprises using artificial intelligence technologies,main,A,2023,4.67,% of enterprises,Eurostat isoc_eb_ai,2026-06-15,2026-11-24,up
+ST08,Enterprises using artificial intelligence technologies,main,A,2024,7.9,% of enterprises,Eurostat isoc_eb_ai,2026-06-15,2026-11-24,up
+ST08,Enterprises using artificial intelligence technologies,main,A,2025,9.27,% of enterprises,Eurostat isoc_eb_ai,2026-06-15,2026-11-24,up
+ST08,Enterprises using artificial intelligence technologies,eu27_average,A,2021,7.65,% of enterprises,Eurostat isoc_eb_ai,2026-06-15,2026-11-24,up
+ST08,Enterprises using artificial intelligence technologies,eu27_average,A,2023,8.06,% of enterprises,Eurostat isoc_eb_ai,2026-06-15,2026-11-24,up
+ST08,Enterprises using artificial intelligence technologies,eu27_average,A,2024,13.48,% of enterprises,Eurostat isoc_eb_ai,2026-06-15,2026-11-24,up
+ST08,Enterprises using artificial intelligence technologies,eu27_average,A,2025,19.95,% of enterprises,Eurostat isoc_eb_ai,2026-06-15,2026-11-24,up

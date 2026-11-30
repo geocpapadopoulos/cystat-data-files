@@ -1,0 +1,16 @@
+series_id,series_name,variant,frequency,period,value,unit,source,release_date,retrieval_date,good_direction
+CR01,Intentional homicide offences recorded by police,main,A,2010,0.85,"per 100,000",Eurostat crim_off_cat,2026-04-29,2026-11-24,down
+CR01,Intentional homicide offences recorded by police,main,A,2011,0.95,"per 100,000",Eurostat crim_off_cat,2026-04-29,2026-11-24,down
+CR01,Intentional homicide offences recorded by police,main,A,2012,2.2,"per 100,000",Eurostat crim_off_cat,2026-04-29,2026-11-24,down
+CR01,Intentional homicide offences recorded by police,main,A,2013,1.27,"per 100,000",Eurostat crim_off_cat,2026-04-29,2026-11-24,down
+CR01,Intentional homicide offences recorded by police,main,A,2014,1.17,"per 100,000",Eurostat crim_off_cat,2026-04-29,2026-11-24,down
+CR01,Intentional homicide offences recorded by police,main,A,2015,1.42,"per 100,000",Eurostat crim_off_cat,2026-04-29,2026-11-24,down
+CR01,Intentional homicide offences recorded by police,main,A,2016,1.3,"per 100,000",Eurostat crim_off_cat,2026-04-29,2026-11-24,down
+CR01,Intentional homicide offences recorded by police,main,A,2017,0.82,"per 100,000",Eurostat crim_off_cat,2026-04-29,2026-11-24,down
+CR01,Intentional homicide offences recorded by police,main,A,2018,1.62,"per 100,000",Eurostat crim_off_cat,2026-04-29,2026-11-24,down
+CR01,Intentional homicide offences recorded by police,main,A,2019,1.48,"per 100,000",Eurostat crim_off_cat,2026-04-29,2026-11-24,down
+CR01,Intentional homicide offences recorded by police,main,A,2020,1.69,"per 100,000",Eurostat crim_off_cat,2026-04-29,2026-11-24,down
+CR01,Intentional homicide offences recorded by police,main,A,2021,1.56,"per 100,000",Eurostat crim_off_cat,2026-04-29,2026-11-24,down
+CR01,Intentional homicide offences recorded by police,main,A,2022,0.77,"per 100,000",Eurostat crim_off_cat,2026-04-29,2026-11-24,down
+CR01,Intentional homicide offences recorded by police,main,A,2023,1.05,"per 100,000",Eurostat crim_off_cat,2026-04-29,2026-11-24,down
+CR01,Intentional homicide offences recorded by police,main,A,2024,0.93,"per 100,000",Eurostat crim_off_cat,2026-04-29,2026-11-24,down

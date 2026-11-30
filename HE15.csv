@@ -1,0 +1,16 @@
+series_id,series_name,variant,frequency,period,value,unit,source,release_date,retrieval_date,good_direction
+HE15,Practising physicians,main,A,2010,289.23,"per 100,000 inhabitants",Eurostat hlth_rs_prs2,2026-07-13,2026-11-24,up
+HE15,Practising physicians,main,A,2011,297.22,"per 100,000 inhabitants",Eurostat hlth_rs_prs2,2026-07-13,2026-11-24,up
+HE15,Practising physicians,main,A,2012,302.17,"per 100,000 inhabitants",Eurostat hlth_rs_prs2,2026-07-13,2026-11-24,up
+HE15,Practising physicians,main,A,2013,319.7,"per 100,000 inhabitants",Eurostat hlth_rs_prs2,2026-07-13,2026-11-24,up
+HE15,Practising physicians,main,A,2014,334.71,"per 100,000 inhabitants",Eurostat hlth_rs_prs2,2026-07-13,2026-11-24,up
+HE15,Practising physicians,main,A,2015,353.24,"per 100,000 inhabitants",Eurostat hlth_rs_prs2,2026-07-13,2026-11-24,up
+HE15,Practising physicians,main,A,2016,370.2,"per 100,000 inhabitants",Eurostat hlth_rs_prs2,2026-07-13,2026-11-24,up
+HE15,Practising physicians,main,A,2017,380.33,"per 100,000 inhabitants",Eurostat hlth_rs_prs2,2026-07-13,2026-11-24,up
+HE15,Practising physicians,main,A,2018,400.72,"per 100,000 inhabitants",Eurostat hlth_rs_prs2,2026-07-13,2026-11-24,up
+HE15,Practising physicians,main,A,2019,420.39,"per 100,000 inhabitants",Eurostat hlth_rs_prs2,2026-07-13,2026-11-24,up
+HE15,Practising physicians,main,A,2020,458.25,"per 100,000 inhabitants",Eurostat hlth_rs_prs2,2026-07-13,2026-11-24,up
+HE15,Practising physicians,main,A,2021,479.22,"per 100,000 inhabitants",Eurostat hlth_rs_prs2,2026-07-13,2026-11-24,up
+HE15,Practising physicians,main,A,2022,504.03,"per 100,000 inhabitants",Eurostat hlth_rs_prs2,2026-07-13,2026-11-24,up
+HE15,Practising physicians,main,A,2023,534.5,"per 100,000 inhabitants",Eurostat hlth_rs_prs2,2026-07-13,2026-11-24,up
+HE15,Practising physicians,main,A,2024,549.62,"per 100,000 inhabitants",Eurostat hlth_rs_prs2,2026-07-13,2026-11-24,up

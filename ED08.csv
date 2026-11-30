@@ -1,0 +1,10 @@
+series_id,series_name,variant,frequency,period,value,unit,source,release_date,retrieval_date,good_direction
+ED08,"Programme for International Student Assessment (PISA) mathematics mean score, 15-year-olds",main,A,2012,440,PISA mean score,https://doi.org/10.1787/73451bc5-en,2026-09-08,2026-11-30,up
+ED08,"Programme for International Student Assessment (PISA) mathematics mean score, 15-year-olds",main,A,2015,437,PISA mean score,https://doi.org/10.1787/73451bc5-en,2026-09-08,2026-11-30,up
+ED08,"Programme for International Student Assessment (PISA) mathematics mean score, 15-year-olds",main,A,2018,451,PISA mean score,https://doi.org/10.1787/73451bc5-en,2026-09-08,2026-11-30,up
+ED08,"Programme for International Student Assessment (PISA) mathematics mean score, 15-year-olds",main,A,2022,418,PISA mean score,https://doi.org/10.1787/73451bc5-en,2026-09-08,2026-11-30,up
+ED08,"Programme for International Student Assessment (PISA) mathematics mean score, 15-year-olds",main,A,2025,412,PISA mean score,https://doi.org/10.1787/73451bc5-en,2026-09-08,2026-11-30,up
+ED08,"Programme for International Student Assessment (PISA) mathematics mean score, 15-year-olds",eu27_average,A,2012,488,PISA mean score,https://doi.org/10.1787/73451bc5-en,2026-09-08,2026-11-30,up
+ED08,"Programme for International Student Assessment (PISA) mathematics mean score, 15-year-olds",eu27_average,A,2015,485,PISA mean score,https://doi.org/10.1787/73451bc5-en,2026-09-08,2026-11-30,up
+ED08,"Programme for International Student Assessment (PISA) mathematics mean score, 15-year-olds",eu27_average,A,2022,472,PISA mean score,https://doi.org/10.1787/73451bc5-en,2026-09-08,2026-11-30,up
+ED08,"Programme for International Student Assessment (PISA) mathematics mean score, 15-year-olds",eu27_average,A,2025,463,PISA mean score,https://doi.org/10.1787/73451bc5-en,2026-09-08,2026-11-30,up

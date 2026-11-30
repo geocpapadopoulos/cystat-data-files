@@ -1,0 +1,27 @@
+series_id,series_name,variant,frequency,period,value,unit,source,release_date,retrieval_date,good_direction
+EN03,Final energy consumption per capita,main,A,2010,2.33,tonnes of oil equivalent per capita,Eurostat sdg_07_11,2026-10-27,2026-11-24,down
+EN03,Final energy consumption per capita,main,A,2011,2.26,tonnes of oil equivalent per capita,Eurostat sdg_07_11,2026-10-27,2026-11-24,down
+EN03,Final energy consumption per capita,main,A,2012,2.05,tonnes of oil equivalent per capita,Eurostat sdg_07_11,2026-10-27,2026-11-24,down
+EN03,Final energy consumption per capita,main,A,2013,1.88,tonnes of oil equivalent per capita,Eurostat sdg_07_11,2026-10-27,2026-11-24,down
+EN03,Final energy consumption per capita,main,A,2014,1.88,tonnes of oil equivalent per capita,Eurostat sdg_07_11,2026-10-27,2026-11-24,down
+EN03,Final energy consumption per capita,main,A,2015,1.94,tonnes of oil equivalent per capita,Eurostat sdg_07_11,2026-10-27,2026-11-24,down
+EN03,Final energy consumption per capita,main,A,2016,2.04,tonnes of oil equivalent per capita,Eurostat sdg_07_11,2026-10-27,2026-11-24,down
+EN03,Final energy consumption per capita,main,A,2017,2.13,tonnes of oil equivalent per capita,Eurostat sdg_07_11,2026-10-27,2026-11-24,down
+EN03,Final energy consumption per capita,main,A,2018,2.1,tonnes of oil equivalent per capita,Eurostat sdg_07_11,2026-10-27,2026-11-24,down
+EN03,Final energy consumption per capita,main,A,2019,2.11,tonnes of oil equivalent per capita,Eurostat sdg_07_11,2026-10-27,2026-11-24,down
+EN03,Final energy consumption per capita,main,A,2020,1.73,tonnes of oil equivalent per capita,Eurostat sdg_07_11,2026-10-27,2026-11-24,down
+EN03,Final energy consumption per capita,main,A,2021,1.83,tonnes of oil equivalent per capita,Eurostat sdg_07_11,2026-10-27,2026-11-24,down
+EN03,Final energy consumption per capita,main,A,2022,1.94,tonnes of oil equivalent per capita,Eurostat sdg_07_11,2026-10-27,2026-11-24,down
+EN03,Final energy consumption per capita,main,A,2023,1.95,tonnes of oil equivalent per capita,Eurostat sdg_07_11,2026-10-27,2026-11-24,down
+EN03,Final energy consumption per capita,main,A,2024,1.97,tonnes of oil equivalent per capita,Eurostat sdg_07_11,2026-10-27,2026-11-24,down
+EN03,Final energy consumption per capita,eu27_average,A,2014,2.08,tonnes of oil equivalent per capita,Eurostat sdg_07_11,2026-10-27,2026-11-24,down
+EN03,Final energy consumption per capita,eu27_average,A,2015,2.12,tonnes of oil equivalent per capita,Eurostat sdg_07_11,2026-10-27,2026-11-24,down
+EN03,Final energy consumption per capita,eu27_average,A,2016,2.16,tonnes of oil equivalent per capita,Eurostat sdg_07_11,2026-10-27,2026-11-24,down
+EN03,Final energy consumption per capita,eu27_average,A,2017,2.18,tonnes of oil equivalent per capita,Eurostat sdg_07_11,2026-10-27,2026-11-24,down
+EN03,Final energy consumption per capita,eu27_average,A,2018,2.19,tonnes of oil equivalent per capita,Eurostat sdg_07_11,2026-10-27,2026-11-24,down
+EN03,Final energy consumption per capita,eu27_average,A,2019,2.17,tonnes of oil equivalent per capita,Eurostat sdg_07_11,2026-10-27,2026-11-24,down
+EN03,Final energy consumption per capita,eu27_average,A,2020,2,tonnes of oil equivalent per capita,Eurostat sdg_07_11,2026-10-27,2026-11-24,down
+EN03,Final energy consumption per capita,eu27_average,A,2021,2.13,tonnes of oil equivalent per capita,Eurostat sdg_07_11,2026-10-27,2026-11-24,down
+EN03,Final energy consumption per capita,eu27_average,A,2022,2.06,tonnes of oil equivalent per capita,Eurostat sdg_07_11,2026-10-27,2026-11-24,down
+EN03,Final energy consumption per capita,eu27_average,A,2023,1.99,tonnes of oil equivalent per capita,Eurostat sdg_07_11,2026-10-27,2026-11-24,down
+EN03,Final energy consumption per capita,eu27_average,A,2024,2,tonnes of oil equivalent per capita,Eurostat sdg_07_11,2026-10-27,2026-11-24,down

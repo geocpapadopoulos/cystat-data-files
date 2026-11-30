@@ -1,0 +1,24 @@
+series_id,series_name,variant,frequency,period,value,unit,source,release_date,retrieval_date,good_direction
+HE13,Treatable mortality (standardised),main,A,2011,79.15,"per 100,000",Eurostat hlth_cd_apr,2026-03-17,2026-11-24,down
+HE13,Treatable mortality (standardised),main,A,2012,84.24,"per 100,000",Eurostat hlth_cd_apr,2026-03-17,2026-11-24,down
+HE13,Treatable mortality (standardised),main,A,2013,74.06,"per 100,000",Eurostat hlth_cd_apr,2026-03-17,2026-11-24,down
+HE13,Treatable mortality (standardised),main,A,2014,73.46,"per 100,000",Eurostat hlth_cd_apr,2026-03-17,2026-11-24,down
+HE13,Treatable mortality (standardised),main,A,2015,79.6,"per 100,000",Eurostat hlth_cd_apr,2026-03-17,2026-11-24,down
+HE13,Treatable mortality (standardised),main,A,2016,71.21,"per 100,000",Eurostat hlth_cd_apr,2026-03-17,2026-11-24,down
+HE13,Treatable mortality (standardised),main,A,2017,73.93,"per 100,000",Eurostat hlth_cd_apr,2026-03-17,2026-11-24,down
+HE13,Treatable mortality (standardised),main,A,2018,78.93,"per 100,000",Eurostat hlth_cd_apr,2026-03-17,2026-11-24,down
+HE13,Treatable mortality (standardised),main,A,2019,77.09,"per 100,000",Eurostat hlth_cd_apr,2026-03-17,2026-11-24,down
+HE13,Treatable mortality (standardised),main,A,2020,70.84,"per 100,000",Eurostat hlth_cd_apr,2026-03-17,2026-11-24,down
+HE13,Treatable mortality (standardised),main,A,2021,78.41,"per 100,000",Eurostat hlth_cd_apr,2026-03-17,2026-11-24,down
+HE13,Treatable mortality (standardised),main,A,2022,70.92,"per 100,000",Eurostat hlth_cd_apr,2026-03-17,2026-11-24,down
+HE13,Treatable mortality (standardised),main,A,2023,62.94,"per 100,000",Eurostat hlth_cd_apr,2026-03-17,2026-11-24,down
+HE13,Treatable mortality (standardised),eu27_average,A,2014,94.83,"per 100,000",Eurostat hlth_cd_apr,2026-03-17,2026-11-24,down
+HE13,Treatable mortality (standardised),eu27_average,A,2015,95.85,"per 100,000",Eurostat hlth_cd_apr,2026-03-17,2026-11-24,down
+HE13,Treatable mortality (standardised),eu27_average,A,2016,93.16,"per 100,000",Eurostat hlth_cd_apr,2026-03-17,2026-11-24,down
+HE13,Treatable mortality (standardised),eu27_average,A,2017,92.09,"per 100,000",Eurostat hlth_cd_apr,2026-03-17,2026-11-24,down
+HE13,Treatable mortality (standardised),eu27_average,A,2018,91.3,"per 100,000",Eurostat hlth_cd_apr,2026-03-17,2026-11-24,down
+HE13,Treatable mortality (standardised),eu27_average,A,2019,89.16,"per 100,000",Eurostat hlth_cd_apr,2026-03-17,2026-11-24,down
+HE13,Treatable mortality (standardised),eu27_average,A,2020,91.71,"per 100,000",Eurostat hlth_cd_apr,2026-03-17,2026-11-24,down
+HE13,Treatable mortality (standardised),eu27_average,A,2021,93.27,"per 100,000",Eurostat hlth_cd_apr,2026-03-17,2026-11-24,down
+HE13,Treatable mortality (standardised),eu27_average,A,2022,89.7,"per 100,000",Eurostat hlth_cd_apr,2026-03-17,2026-11-24,down
+HE13,Treatable mortality (standardised),eu27_average,A,2023,86.81,"per 100,000",Eurostat hlth_cd_apr,2026-03-17,2026-11-24,down

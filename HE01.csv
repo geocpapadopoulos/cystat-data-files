@@ -1,0 +1,27 @@
+series_id,series_name,variant,frequency,period,value,unit,source,release_date,retrieval_date,good_direction
+HE01,Life expectancy at birth,main,A,2010,81.5,years,Eurostat demo_mlexpec,2026-11-13,2026-11-24,up
+HE01,Life expectancy at birth,main,A,2011,81.2,years,Eurostat demo_mlexpec,2026-11-13,2026-11-24,up
+HE01,Life expectancy at birth,main,A,2012,81.1,years,Eurostat demo_mlexpec,2026-11-13,2026-11-24,up
+HE01,Life expectancy at birth,main,A,2013,82.5,years,Eurostat demo_mlexpec,2026-11-13,2026-11-24,up
+HE01,Life expectancy at birth,main,A,2014,82.3,years,Eurostat demo_mlexpec,2026-11-13,2026-11-24,up
+HE01,Life expectancy at birth,main,A,2015,81.9,years,Eurostat demo_mlexpec,2026-11-13,2026-11-24,up
+HE01,Life expectancy at birth,main,A,2016,82.8,years,Eurostat demo_mlexpec,2026-11-13,2026-11-24,up
+HE01,Life expectancy at birth,main,A,2017,82.4,years,Eurostat demo_mlexpec,2026-11-13,2026-11-24,up
+HE01,Life expectancy at birth,main,A,2018,83,years,Eurostat demo_mlexpec,2026-11-13,2026-11-24,up
+HE01,Life expectancy at birth,main,A,2019,82.6,years,Eurostat demo_mlexpec,2026-11-13,2026-11-24,up
+HE01,Life expectancy at birth,main,A,2020,82.7,years,Eurostat demo_mlexpec,2026-11-13,2026-11-24,up
+HE01,Life expectancy at birth,main,A,2021,81.8,years,Eurostat demo_mlexpec,2026-11-13,2026-11-24,up
+HE01,Life expectancy at birth,main,A,2022,82.2,years,Eurostat demo_mlexpec,2026-11-13,2026-11-24,up
+HE01,Life expectancy at birth,main,A,2023,83,years,Eurostat demo_mlexpec,2026-11-13,2026-11-24,up
+HE01,Life expectancy at birth,main,A,2024,83.5,years,Eurostat demo_mlexpec,2026-11-13,2026-11-24,up
+HE01,Life expectancy at birth,eu27_average,A,2014,80.6,years,Eurostat demo_mlexpec,2026-11-13,2026-11-24,up
+HE01,Life expectancy at birth,eu27_average,A,2015,80.5,years,Eurostat demo_mlexpec,2026-11-13,2026-11-24,up
+HE01,Life expectancy at birth,eu27_average,A,2016,80.7,years,Eurostat demo_mlexpec,2026-11-13,2026-11-24,up
+HE01,Life expectancy at birth,eu27_average,A,2017,80.7,years,Eurostat demo_mlexpec,2026-11-13,2026-11-24,up
+HE01,Life expectancy at birth,eu27_average,A,2018,80.8,years,Eurostat demo_mlexpec,2026-11-13,2026-11-24,up
+HE01,Life expectancy at birth,eu27_average,A,2019,81.1,years,Eurostat demo_mlexpec,2026-11-13,2026-11-24,up
+HE01,Life expectancy at birth,eu27_average,A,2020,80.3,years,Eurostat demo_mlexpec,2026-11-13,2026-11-24,up
+HE01,Life expectancy at birth,eu27_average,A,2021,80,years,Eurostat demo_mlexpec,2026-11-13,2026-11-24,up
+HE01,Life expectancy at birth,eu27_average,A,2022,80.6,years,Eurostat demo_mlexpec,2026-11-13,2026-11-24,up
+HE01,Life expectancy at birth,eu27_average,A,2023,81.2,years,Eurostat demo_mlexpec,2026-11-13,2026-11-24,up
+HE01,Life expectancy at birth,eu27_average,A,2024,81.5,years,Eurostat demo_mlexpec,2026-11-13,2026-11-24,up

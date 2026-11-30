@@ -1,0 +1,17 @@
+series_id,series_name,variant,frequency,period,value,unit,source,release_date,retrieval_date,good_direction
+PR06,House price to earnings ratio,main,A,2010,110.954,"ratio, 2015=100",Eurostat prc_hpi_a,2026-10-19,2026-11-24,down
+PR06,House price to earnings ratio,main,A,2011,106.289,"ratio, 2015=100",Eurostat prc_hpi_a,2026-10-19,2026-11-24,down
+PR06,House price to earnings ratio,main,A,2012,101.957,"ratio, 2015=100",Eurostat prc_hpi_a,2026-10-19,2026-11-24,down
+PR06,House price to earnings ratio,main,A,2013,99.944,"ratio, 2015=100",Eurostat prc_hpi_a,2026-10-19,2026-11-24,down
+PR06,House price to earnings ratio,main,A,2014,100.934,"ratio, 2015=100",Eurostat prc_hpi_a,2026-10-19,2026-11-24,down
+PR06,House price to earnings ratio,main,A,2015,100,"ratio, 2015=100",Eurostat prc_hpi_a,2026-10-19,2026-11-24,down
+PR06,House price to earnings ratio,main,A,2016,99.979,"ratio, 2015=100",Eurostat prc_hpi_a,2026-10-19,2026-11-24,down
+PR06,House price to earnings ratio,main,A,2017,103.928,"ratio, 2015=100",Eurostat prc_hpi_a,2026-10-19,2026-11-24,down
+PR06,House price to earnings ratio,main,A,2018,100.05,"ratio, 2015=100",Eurostat prc_hpi_a,2026-10-19,2026-11-24,down
+PR06,House price to earnings ratio,main,A,2019,106.225,"ratio, 2015=100",Eurostat prc_hpi_a,2026-10-19,2026-11-24,down
+PR06,House price to earnings ratio,main,A,2020,110.393,"ratio, 2015=100",Eurostat prc_hpi_a,2026-10-19,2026-11-24,down
+PR06,House price to earnings ratio,main,A,2021,105.908,"ratio, 2015=100",Eurostat prc_hpi_a,2026-10-19,2026-11-24,down
+PR06,House price to earnings ratio,main,A,2022,105.313,"ratio, 2015=100",Eurostat prc_hpi_a,2026-10-19,2026-11-24,down
+PR06,House price to earnings ratio,main,A,2023,107.202,"ratio, 2015=100",Eurostat prc_hpi_a,2026-10-19,2026-11-24,down
+PR06,House price to earnings ratio,main,A,2024,109.494,"ratio, 2015=100",Eurostat prc_hpi_a,2026-10-19,2026-11-24,down
+PR06,House price to earnings ratio,main,A,2025,109.601,"ratio, 2015=100",Eurostat prc_hpi_a,2026-10-19,2026-11-24,down

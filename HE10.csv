@@ -1,0 +1,27 @@
+series_id,series_name,variant,frequency,period,value,unit,source,release_date,retrieval_date,good_direction
+HE10,"Current health expenditure per inhabitant, Purchasing Power Standards (PPS)",main,A,2010,1582,Purchasing Power Standards per inhabitant,Eurostat hlth_sha11_hf,2026-11-04,2026-11-24,up
+HE10,"Current health expenditure per inhabitant, Purchasing Power Standards (PPS)",main,A,2011,1537,Purchasing Power Standards per inhabitant,Eurostat hlth_sha11_hf,2026-11-04,2026-11-24,up
+HE10,"Current health expenditure per inhabitant, Purchasing Power Standards (PPS)",main,A,2012,1487,Purchasing Power Standards per inhabitant,Eurostat hlth_sha11_hf,2026-11-04,2026-11-24,up
+HE10,"Current health expenditure per inhabitant, Purchasing Power Standards (PPS)",main,A,2013,1481,Purchasing Power Standards per inhabitant,Eurostat hlth_sha11_hf,2026-11-04,2026-11-24,up
+HE10,"Current health expenditure per inhabitant, Purchasing Power Standards (PPS)",main,A,2014,1471,Purchasing Power Standards per inhabitant,Eurostat hlth_sha11_hf,2026-11-04,2026-11-24,up
+HE10,"Current health expenditure per inhabitant, Purchasing Power Standards (PPS)",main,A,2015,1502,Purchasing Power Standards per inhabitant,Eurostat hlth_sha11_hf,2026-11-04,2026-11-24,up
+HE10,"Current health expenditure per inhabitant, Purchasing Power Standards (PPS)",main,A,2016,1591,Purchasing Power Standards per inhabitant,Eurostat hlth_sha11_hf,2026-11-04,2026-11-24,up
+HE10,"Current health expenditure per inhabitant, Purchasing Power Standards (PPS)",main,A,2017,1673,Purchasing Power Standards per inhabitant,Eurostat hlth_sha11_hf,2026-11-04,2026-11-24,up
+HE10,"Current health expenditure per inhabitant, Purchasing Power Standards (PPS)",main,A,2018,1795,Purchasing Power Standards per inhabitant,Eurostat hlth_sha11_hf,2026-11-04,2026-11-24,up
+HE10,"Current health expenditure per inhabitant, Purchasing Power Standards (PPS)",main,A,2019,1947,Purchasing Power Standards per inhabitant,Eurostat hlth_sha11_hf,2026-11-04,2026-11-24,up
+HE10,"Current health expenditure per inhabitant, Purchasing Power Standards (PPS)",main,A,2020,2270,Purchasing Power Standards per inhabitant,Eurostat hlth_sha11_hf,2026-11-04,2026-11-24,up
+HE10,"Current health expenditure per inhabitant, Purchasing Power Standards (PPS)",main,A,2021,2594,Purchasing Power Standards per inhabitant,Eurostat hlth_sha11_hf,2026-11-04,2026-11-24,up
+HE10,"Current health expenditure per inhabitant, Purchasing Power Standards (PPS)",main,A,2022,2669,Purchasing Power Standards per inhabitant,Eurostat hlth_sha11_hf,2026-11-04,2026-11-24,up
+HE10,"Current health expenditure per inhabitant, Purchasing Power Standards (PPS)",main,A,2023,2793,Purchasing Power Standards per inhabitant,Eurostat hlth_sha11_hf,2026-11-04,2026-11-24,up
+HE10,"Current health expenditure per inhabitant, Purchasing Power Standards (PPS)",main,A,2024,3042,Purchasing Power Standards per inhabitant,Eurostat hlth_sha11_hf,2026-11-04,2026-11-24,up
+HE10,"Current health expenditure per inhabitant, Purchasing Power Standards (PPS)",eu27_average,A,2014,2657,Purchasing Power Standards per inhabitant,Eurostat hlth_sha11_hf,2026-11-04,2026-11-24,up
+HE10,"Current health expenditure per inhabitant, Purchasing Power Standards (PPS)",eu27_average,A,2015,2738,Purchasing Power Standards per inhabitant,Eurostat hlth_sha11_hf,2026-11-04,2026-11-24,up
+HE10,"Current health expenditure per inhabitant, Purchasing Power Standards (PPS)",eu27_average,A,2016,2809,Purchasing Power Standards per inhabitant,Eurostat hlth_sha11_hf,2026-11-04,2026-11-24,up
+HE10,"Current health expenditure per inhabitant, Purchasing Power Standards (PPS)",eu27_average,A,2017,2905,Purchasing Power Standards per inhabitant,Eurostat hlth_sha11_hf,2026-11-04,2026-11-24,up
+HE10,"Current health expenditure per inhabitant, Purchasing Power Standards (PPS)",eu27_average,A,2018,2995,Purchasing Power Standards per inhabitant,Eurostat hlth_sha11_hf,2026-11-04,2026-11-24,up
+HE10,"Current health expenditure per inhabitant, Purchasing Power Standards (PPS)",eu27_average,A,2019,3112,Purchasing Power Standards per inhabitant,Eurostat hlth_sha11_hf,2026-11-04,2026-11-24,up
+HE10,"Current health expenditure per inhabitant, Purchasing Power Standards (PPS)",eu27_average,A,2020,3273,Purchasing Power Standards per inhabitant,Eurostat hlth_sha11_hf,2026-11-04,2026-11-24,up
+HE10,"Current health expenditure per inhabitant, Purchasing Power Standards (PPS)",eu27_average,A,2021,3579,Purchasing Power Standards per inhabitant,Eurostat hlth_sha11_hf,2026-11-04,2026-11-24,up
+HE10,"Current health expenditure per inhabitant, Purchasing Power Standards (PPS)",eu27_average,A,2022,3711,Purchasing Power Standards per inhabitant,Eurostat hlth_sha11_hf,2026-11-04,2026-11-24,up
+HE10,"Current health expenditure per inhabitant, Purchasing Power Standards (PPS)",eu27_average,A,2023,3826,Purchasing Power Standards per inhabitant,Eurostat hlth_sha11_hf,2026-11-04,2026-11-24,up
+HE10,"Current health expenditure per inhabitant, Purchasing Power Standards (PPS)",eu27_average,A,2024,4075,Purchasing Power Standards per inhabitant,Eurostat hlth_sha11_hf,2026-11-04,2026-11-24,up

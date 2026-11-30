@@ -1,0 +1,27 @@
+series_id,series_name,variant,frequency,period,value,unit,source,release_date,retrieval_date,good_direction
+HE11,"Household out-of-pocket payments, % of current health expenditure",main,A,2010,43.11,% of current health expenditure,Eurostat hlth_sha11_hf,2026-11-04,2026-11-24,down
+HE11,"Household out-of-pocket payments, % of current health expenditure",main,A,2011,41.37,% of current health expenditure,Eurostat hlth_sha11_hf,2026-11-04,2026-11-24,down
+HE11,"Household out-of-pocket payments, % of current health expenditure",main,A,2012,42.37,% of current health expenditure,Eurostat hlth_sha11_hf,2026-11-04,2026-11-24,down
+HE11,"Household out-of-pocket payments, % of current health expenditure",main,A,2013,42.6,% of current health expenditure,Eurostat hlth_sha11_hf,2026-11-04,2026-11-24,down
+HE11,"Household out-of-pocket payments, % of current health expenditure",main,A,2014,45.11,% of current health expenditure,Eurostat hlth_sha11_hf,2026-11-04,2026-11-24,down
+HE11,"Household out-of-pocket payments, % of current health expenditure",main,A,2015,43.62,% of current health expenditure,Eurostat hlth_sha11_hf,2026-11-04,2026-11-24,down
+HE11,"Household out-of-pocket payments, % of current health expenditure",main,A,2016,44.61,% of current health expenditure,Eurostat hlth_sha11_hf,2026-11-04,2026-11-24,down
+HE11,"Household out-of-pocket payments, % of current health expenditure",main,A,2017,44.76,% of current health expenditure,Eurostat hlth_sha11_hf,2026-11-04,2026-11-24,down
+HE11,"Household out-of-pocket payments, % of current health expenditure",main,A,2018,44.36,% of current health expenditure,Eurostat hlth_sha11_hf,2026-11-04,2026-11-24,down
+HE11,"Household out-of-pocket payments, % of current health expenditure",main,A,2019,33.73,% of current health expenditure,Eurostat hlth_sha11_hf,2026-11-04,2026-11-24,down
+HE11,"Household out-of-pocket payments, % of current health expenditure",main,A,2020,21.37,% of current health expenditure,Eurostat hlth_sha11_hf,2026-11-04,2026-11-24,down
+HE11,"Household out-of-pocket payments, % of current health expenditure",main,A,2021,16.23,% of current health expenditure,Eurostat hlth_sha11_hf,2026-11-04,2026-11-24,down
+HE11,"Household out-of-pocket payments, % of current health expenditure",main,A,2022,16.87,% of current health expenditure,Eurostat hlth_sha11_hf,2026-11-04,2026-11-24,down
+HE11,"Household out-of-pocket payments, % of current health expenditure",main,A,2023,17.44,% of current health expenditure,Eurostat hlth_sha11_hf,2026-11-04,2026-11-24,down
+HE11,"Household out-of-pocket payments, % of current health expenditure",main,A,2024,16.95,% of current health expenditure,Eurostat hlth_sha11_hf,2026-11-04,2026-11-24,down
+HE11,"Household out-of-pocket payments, % of current health expenditure",eu27_average,A,2014,16.39,% of current health expenditure,Eurostat hlth_sha11_hf,2026-11-04,2026-11-24,down
+HE11,"Household out-of-pocket payments, % of current health expenditure",eu27_average,A,2015,16.42,% of current health expenditure,Eurostat hlth_sha11_hf,2026-11-04,2026-11-24,down
+HE11,"Household out-of-pocket payments, % of current health expenditure",eu27_average,A,2016,16.24,% of current health expenditure,Eurostat hlth_sha11_hf,2026-11-04,2026-11-24,down
+HE11,"Household out-of-pocket payments, % of current health expenditure",eu27_average,A,2017,16.27,% of current health expenditure,Eurostat hlth_sha11_hf,2026-11-04,2026-11-24,down
+HE11,"Household out-of-pocket payments, % of current health expenditure",eu27_average,A,2018,16.17,% of current health expenditure,Eurostat hlth_sha11_hf,2026-11-04,2026-11-24,down
+HE11,"Household out-of-pocket payments, % of current health expenditure",eu27_average,A,2019,16.12,% of current health expenditure,Eurostat hlth_sha11_hf,2026-11-04,2026-11-24,down
+HE11,"Household out-of-pocket payments, % of current health expenditure",eu27_average,A,2020,14.78,% of current health expenditure,Eurostat hlth_sha11_hf,2026-11-04,2026-11-24,down
+HE11,"Household out-of-pocket payments, % of current health expenditure",eu27_average,A,2021,14.95,% of current health expenditure,Eurostat hlth_sha11_hf,2026-11-04,2026-11-24,down
+HE11,"Household out-of-pocket payments, % of current health expenditure",eu27_average,A,2022,14.85,% of current health expenditure,Eurostat hlth_sha11_hf,2026-11-04,2026-11-24,down
+HE11,"Household out-of-pocket payments, % of current health expenditure",eu27_average,A,2023,15.2,% of current health expenditure,Eurostat hlth_sha11_hf,2026-11-04,2026-11-24,down
+HE11,"Household out-of-pocket payments, % of current health expenditure",eu27_average,A,2024,15.06,% of current health expenditure,Eurostat hlth_sha11_hf,2026-11-04,2026-11-24,down

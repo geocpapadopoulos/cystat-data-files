@@ -1,0 +1,24 @@
+series_id,series_name,variant,frequency,period,value,unit,source,release_date,retrieval_date,good_direction
+HE12,Preventable mortality (standardised),main,A,2011,108.76,"per 100,000",Eurostat hlth_cd_apr,2026-03-17,2026-11-24,down
+HE12,Preventable mortality (standardised),main,A,2012,112.69,"per 100,000",Eurostat hlth_cd_apr,2026-03-17,2026-11-24,down
+HE12,Preventable mortality (standardised),main,A,2013,108.23,"per 100,000",Eurostat hlth_cd_apr,2026-03-17,2026-11-24,down
+HE12,Preventable mortality (standardised),main,A,2014,108.54,"per 100,000",Eurostat hlth_cd_apr,2026-03-17,2026-11-24,down
+HE12,Preventable mortality (standardised),main,A,2015,110.14,"per 100,000",Eurostat hlth_cd_apr,2026-03-17,2026-11-24,down
+HE12,Preventable mortality (standardised),main,A,2016,99.94,"per 100,000",Eurostat hlth_cd_apr,2026-03-17,2026-11-24,down
+HE12,Preventable mortality (standardised),main,A,2017,111.48,"per 100,000",Eurostat hlth_cd_apr,2026-03-17,2026-11-24,down
+HE12,Preventable mortality (standardised),main,A,2018,103.81,"per 100,000",Eurostat hlth_cd_apr,2026-03-17,2026-11-24,down
+HE12,Preventable mortality (standardised),main,A,2019,99.81,"per 100,000",Eurostat hlth_cd_apr,2026-03-17,2026-11-24,down
+HE12,Preventable mortality (standardised),main,A,2020,112.42,"per 100,000",Eurostat hlth_cd_apr,2026-03-17,2026-11-24,down
+HE12,Preventable mortality (standardised),main,A,2021,139.46,"per 100,000",Eurostat hlth_cd_apr,2026-03-17,2026-11-24,down
+HE12,Preventable mortality (standardised),main,A,2022,123.03,"per 100,000",Eurostat hlth_cd_apr,2026-03-17,2026-11-24,down
+HE12,Preventable mortality (standardised),main,A,2023,89.7,"per 100,000",Eurostat hlth_cd_apr,2026-03-17,2026-11-24,down
+HE12,Preventable mortality (standardised),eu27_average,A,2014,165.82,"per 100,000",Eurostat hlth_cd_apr,2026-03-17,2026-11-24,down
+HE12,Preventable mortality (standardised),eu27_average,A,2015,166.28,"per 100,000",Eurostat hlth_cd_apr,2026-03-17,2026-11-24,down
+HE12,Preventable mortality (standardised),eu27_average,A,2016,162.48,"per 100,000",Eurostat hlth_cd_apr,2026-03-17,2026-11-24,down
+HE12,Preventable mortality (standardised),eu27_average,A,2017,160,"per 100,000",Eurostat hlth_cd_apr,2026-03-17,2026-11-24,down
+HE12,Preventable mortality (standardised),eu27_average,A,2018,158.57,"per 100,000",Eurostat hlth_cd_apr,2026-03-17,2026-11-24,down
+HE12,Preventable mortality (standardised),eu27_average,A,2019,154,"per 100,000",Eurostat hlth_cd_apr,2026-03-17,2026-11-24,down
+HE12,Preventable mortality (standardised),eu27_average,A,2020,179.91,"per 100,000",Eurostat hlth_cd_apr,2026-03-17,2026-11-24,down
+HE12,Preventable mortality (standardised),eu27_average,A,2021,200.83,"per 100,000",Eurostat hlth_cd_apr,2026-03-17,2026-11-24,down
+HE12,Preventable mortality (standardised),eu27_average,A,2022,168.14,"per 100,000",Eurostat hlth_cd_apr,2026-03-17,2026-11-24,down
+HE12,Preventable mortality (standardised),eu27_average,A,2023,150.85,"per 100,000",Eurostat hlth_cd_apr,2026-03-17,2026-11-24,down

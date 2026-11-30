@@ -1,0 +1,23 @@
+series_id,series_name,variant,frequency,period,value,unit,source,release_date,retrieval_date,good_direction
+SC08,People living in households with very low work intensity,main,A,2015,10.4,% of population 0-64,Eurostat ilc_lvhl11n,2026-10-20,2026-11-24,down
+SC08,People living in households with very low work intensity,main,A,2016,10.1,% of population 0-64,Eurostat ilc_lvhl11n,2026-10-20,2026-11-24,down
+SC08,People living in households with very low work intensity,main,A,2017,8.7,% of population 0-64,Eurostat ilc_lvhl11n,2026-10-20,2026-11-24,down
+SC08,People living in households with very low work intensity,main,A,2018,8.1,% of population 0-64,Eurostat ilc_lvhl11n,2026-10-20,2026-11-24,down
+SC08,People living in households with very low work intensity,main,A,2019,6.4,% of population 0-64,Eurostat ilc_lvhl11n,2026-10-20,2026-11-24,down
+SC08,People living in households with very low work intensity,main,A,2020,5.7,% of population 0-64,Eurostat ilc_lvhl11n,2026-10-20,2026-11-24,down
+SC08,People living in households with very low work intensity,main,A,2021,6.4,% of population 0-64,Eurostat ilc_lvhl11n,2026-10-20,2026-11-24,down
+SC08,People living in households with very low work intensity,main,A,2022,5,% of population 0-64,Eurostat ilc_lvhl11n,2026-10-20,2026-11-24,down
+SC08,People living in households with very low work intensity,main,A,2023,4.5,% of population 0-64,Eurostat ilc_lvhl11n,2026-10-20,2026-11-24,down
+SC08,People living in households with very low work intensity,main,A,2024,4.2,% of population 0-64,Eurostat ilc_lvhl11n,2026-10-20,2026-11-24,down
+SC08,People living in households with very low work intensity,main,A,2025,4.2,% of population 0-64,Eurostat ilc_lvhl11n,2026-10-20,2026-11-24,down
+SC08,People living in households with very low work intensity,eu27_average,A,2015,10.1,% of population 0-64,Eurostat ilc_lvhl11n,2026-10-20,2026-11-24,down
+SC08,People living in households with very low work intensity,eu27_average,A,2016,10,% of population 0-64,Eurostat ilc_lvhl11n,2026-10-20,2026-11-24,down
+SC08,People living in households with very low work intensity,eu27_average,A,2017,9.1,% of population 0-64,Eurostat ilc_lvhl11n,2026-10-20,2026-11-24,down
+SC08,People living in households with very low work intensity,eu27_average,A,2018,8.5,% of population 0-64,Eurostat ilc_lvhl11n,2026-10-20,2026-11-24,down
+SC08,People living in households with very low work intensity,eu27_average,A,2019,8,% of population 0-64,Eurostat ilc_lvhl11n,2026-10-20,2026-11-24,down
+SC08,People living in households with very low work intensity,eu27_average,A,2020,8.3,% of population 0-64,Eurostat ilc_lvhl11n,2026-10-20,2026-11-24,down
+SC08,People living in households with very low work intensity,eu27_average,A,2021,9,% of population 0-64,Eurostat ilc_lvhl11n,2026-10-20,2026-11-24,down
+SC08,People living in households with very low work intensity,eu27_average,A,2022,8.3,% of population 0-64,Eurostat ilc_lvhl11n,2026-10-20,2026-11-24,down
+SC08,People living in households with very low work intensity,eu27_average,A,2023,8,% of population 0-64,Eurostat ilc_lvhl11n,2026-10-20,2026-11-24,down
+SC08,People living in households with very low work intensity,eu27_average,A,2024,7.9,% of population 0-64,Eurostat ilc_lvhl11n,2026-10-20,2026-11-24,down
+SC08,People living in households with very low work intensity,eu27_average,A,2025,7.9,% of population 0-64,Eurostat ilc_lvhl11n,2026-10-20,2026-11-24,down

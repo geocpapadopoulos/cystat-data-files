@@ -1,0 +1,27 @@
+series_id,series_name,variant,frequency,period,value,unit,source,release_date,retrieval_date,good_direction
+EN05,Municipal waste generated per capita,main,A,2010,711,kg per capita,Eurostat env_wasmun,2026-10-15,2026-11-24,down
+EN05,Municipal waste generated per capita,main,A,2011,692,kg per capita,Eurostat env_wasmun,2026-10-15,2026-11-24,down
+EN05,Municipal waste generated per capita,main,A,2012,681,kg per capita,Eurostat env_wasmun,2026-10-15,2026-11-24,down
+EN05,Municipal waste generated per capita,main,A,2013,635,kg per capita,Eurostat env_wasmun,2026-10-15,2026-11-24,down
+EN05,Municipal waste generated per capita,main,A,2014,613,kg per capita,Eurostat env_wasmun,2026-10-15,2026-11-24,down
+EN05,Municipal waste generated per capita,main,A,2015,626,kg per capita,Eurostat env_wasmun,2026-10-15,2026-11-24,down
+EN05,Municipal waste generated per capita,main,A,2016,638,kg per capita,Eurostat env_wasmun,2026-10-15,2026-11-24,down
+EN05,Municipal waste generated per capita,main,A,2017,631,kg per capita,Eurostat env_wasmun,2026-10-15,2026-11-24,down
+EN05,Municipal waste generated per capita,main,A,2018,651,kg per capita,Eurostat env_wasmun,2026-10-15,2026-11-24,down
+EN05,Municipal waste generated per capita,main,A,2019,653,kg per capita,Eurostat env_wasmun,2026-10-15,2026-11-24,down
+EN05,Municipal waste generated per capita,main,A,2020,614,kg per capita,Eurostat env_wasmun,2026-10-15,2026-11-24,down
+EN05,Municipal waste generated per capita,main,A,2021,635,kg per capita,Eurostat env_wasmun,2026-10-15,2026-11-24,down
+EN05,Municipal waste generated per capita,main,A,2022,654,kg per capita,Eurostat env_wasmun,2026-10-15,2026-11-24,down
+EN05,Municipal waste generated per capita,main,A,2023,661,kg per capita,Eurostat env_wasmun,2026-10-15,2026-11-24,down
+EN05,Municipal waste generated per capita,main,A,2024,686,kg per capita,Eurostat env_wasmun,2026-10-15,2026-11-24,down
+EN05,Municipal waste generated per capita,eu27_average,A,2014,479,kg per capita,Eurostat env_wasmun,2026-10-15,2026-11-24,down
+EN05,Municipal waste generated per capita,eu27_average,A,2015,481,kg per capita,Eurostat env_wasmun,2026-10-15,2026-11-24,down
+EN05,Municipal waste generated per capita,eu27_average,A,2016,494,kg per capita,Eurostat env_wasmun,2026-10-15,2026-11-24,down
+EN05,Municipal waste generated per capita,eu27_average,A,2017,500,kg per capita,Eurostat env_wasmun,2026-10-15,2026-11-24,down
+EN05,Municipal waste generated per capita,eu27_average,A,2018,501,kg per capita,Eurostat env_wasmun,2026-10-15,2026-11-24,down
+EN05,Municipal waste generated per capita,eu27_average,A,2019,505,kg per capita,Eurostat env_wasmun,2026-10-15,2026-11-24,down
+EN05,Municipal waste generated per capita,eu27_average,A,2020,521,kg per capita,Eurostat env_wasmun,2026-10-15,2026-11-24,down
+EN05,Municipal waste generated per capita,eu27_average,A,2021,534,kg per capita,Eurostat env_wasmun,2026-10-15,2026-11-24,down
+EN05,Municipal waste generated per capita,eu27_average,A,2022,514,kg per capita,Eurostat env_wasmun,2026-10-15,2026-11-24,down
+EN05,Municipal waste generated per capita,eu27_average,A,2023,510,kg per capita,Eurostat env_wasmun,2026-10-15,2026-11-24,down
+EN05,Municipal waste generated per capita,eu27_average,A,2024,513,kg per capita,Eurostat env_wasmun,2026-10-15,2026-11-24,down

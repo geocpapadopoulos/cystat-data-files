@@ -1,0 +1,9 @@
+series_id,series_name,variant,frequency,period,value,unit,source,release_date,retrieval_date,good_direction
+HE07,"Standardised death rate, all causes",main,A,2018,944.02,"per 100,000",Eurostat hlth_cd_asdr2,2026-06-08,2026-11-24,down
+HE07,"Standardised death rate, all causes",main,A,2019,970.38,"per 100,000",Eurostat hlth_cd_asdr2,2026-06-08,2026-11-24,down
+HE07,"Standardised death rate, all causes",main,A,2020,979.82,"per 100,000",Eurostat hlth_cd_asdr2,2026-06-08,2026-11-24,down
+HE07,"Standardised death rate, all causes",main,A,2021,1071,"per 100,000",Eurostat hlth_cd_asdr2,2026-06-08,2026-11-24,down
+HE07,"Standardised death rate, all causes",eu27_average,A,2018,994.75,"per 100,000",Eurostat hlth_cd_asdr2,2026-06-08,2026-11-24,down
+HE07,"Standardised death rate, all causes",eu27_average,A,2019,968.7,"per 100,000",Eurostat hlth_cd_asdr2,2026-06-08,2026-11-24,down
+HE07,"Standardised death rate, all causes",eu27_average,A,2020,1061,"per 100,000",Eurostat hlth_cd_asdr2,2026-06-08,2026-11-24,down
+HE07,"Standardised death rate, all causes",eu27_average,A,2021,1073,"per 100,000",Eurostat hlth_cd_asdr2,2026-06-08,2026-11-24,down

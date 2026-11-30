@@ -1,0 +1,27 @@
+series_id,series_name,variant,frequency,period,value,unit,source,release_date,retrieval_date,good_direction
+EN12,Energy intensity of Gross Domestic Product (GDP),main,A,2010,139.99,"kg of oil equivalent per €1,000, Purchasing Power Standards",Eurostat nrg_ind_ei,2026-04-21,2026-11-24,down
+EN12,Energy intensity of Gross Domestic Product (GDP),main,A,2011,137.39,"kg of oil equivalent per €1,000, Purchasing Power Standards",Eurostat nrg_ind_ei,2026-04-21,2026-11-24,down
+EN12,Energy intensity of Gross Domestic Product (GDP),main,A,2012,134.32,"kg of oil equivalent per €1,000, Purchasing Power Standards",Eurostat nrg_ind_ei,2026-04-21,2026-11-24,down
+EN12,Energy intensity of Gross Domestic Product (GDP),main,A,2013,128.81,"kg of oil equivalent per €1,000, Purchasing Power Standards",Eurostat nrg_ind_ei,2026-04-21,2026-11-24,down
+EN12,Energy intensity of Gross Domestic Product (GDP),main,A,2014,134.37,"kg of oil equivalent per €1,000, Purchasing Power Standards",Eurostat nrg_ind_ei,2026-04-21,2026-11-24,down
+EN12,Energy intensity of Gross Domestic Product (GDP),main,A,2015,130.64,"kg of oil equivalent per €1,000, Purchasing Power Standards",Eurostat nrg_ind_ei,2026-04-21,2026-11-24,down
+EN12,Energy intensity of Gross Domestic Product (GDP),main,A,2016,129.59,"kg of oil equivalent per €1,000, Purchasing Power Standards",Eurostat nrg_ind_ei,2026-04-21,2026-11-24,down
+EN12,Energy intensity of Gross Domestic Product (GDP),main,A,2017,124.64,"kg of oil equivalent per €1,000, Purchasing Power Standards",Eurostat nrg_ind_ei,2026-04-21,2026-11-24,down
+EN12,Energy intensity of Gross Domestic Product (GDP),main,A,2018,120.2,"kg of oil equivalent per €1,000, Purchasing Power Standards",Eurostat nrg_ind_ei,2026-04-21,2026-11-24,down
+EN12,Energy intensity of Gross Domestic Product (GDP),main,A,2019,112.19,"kg of oil equivalent per €1,000, Purchasing Power Standards",Eurostat nrg_ind_ei,2026-04-21,2026-11-24,down
+EN12,Energy intensity of Gross Domestic Product (GDP),main,A,2020,103.57,"kg of oil equivalent per €1,000, Purchasing Power Standards",Eurostat nrg_ind_ei,2026-04-21,2026-11-24,down
+EN12,Energy intensity of Gross Domestic Product (GDP),main,A,2021,95.01,"kg of oil equivalent per €1,000, Purchasing Power Standards",Eurostat nrg_ind_ei,2026-04-21,2026-11-24,down
+EN12,Energy intensity of Gross Domestic Product (GDP),main,A,2022,88.24,"kg of oil equivalent per €1,000, Purchasing Power Standards",Eurostat nrg_ind_ei,2026-04-21,2026-11-24,down
+EN12,Energy intensity of Gross Domestic Product (GDP),main,A,2023,79.42,"kg of oil equivalent per €1,000, Purchasing Power Standards",Eurostat nrg_ind_ei,2026-04-21,2026-11-24,down
+EN12,Energy intensity of Gross Domestic Product (GDP),main,A,2024,76.17,"kg of oil equivalent per €1,000, Purchasing Power Standards",Eurostat nrg_ind_ei,2026-04-21,2026-11-24,down
+EN12,Energy intensity of Gross Domestic Product (GDP),eu27_average,A,2014,123.75,"kg of oil equivalent per €1,000, Purchasing Power Standards",Eurostat nrg_ind_ei,2026-04-21,2026-11-24,down
+EN12,Energy intensity of Gross Domestic Product (GDP),eu27_average,A,2015,120.94,"kg of oil equivalent per €1,000, Purchasing Power Standards",Eurostat nrg_ind_ei,2026-04-21,2026-11-24,down
+EN12,Energy intensity of Gross Domestic Product (GDP),eu27_average,A,2016,118.9,"kg of oil equivalent per €1,000, Purchasing Power Standards",Eurostat nrg_ind_ei,2026-04-21,2026-11-24,down
+EN12,Energy intensity of Gross Domestic Product (GDP),eu27_average,A,2017,116.53,"kg of oil equivalent per €1,000, Purchasing Power Standards",Eurostat nrg_ind_ei,2026-04-21,2026-11-24,down
+EN12,Energy intensity of Gross Domestic Product (GDP),eu27_average,A,2018,111.97,"kg of oil equivalent per €1,000, Purchasing Power Standards",Eurostat nrg_ind_ei,2026-04-21,2026-11-24,down
+EN12,Energy intensity of Gross Domestic Product (GDP),eu27_average,A,2019,106.34,"kg of oil equivalent per €1,000, Purchasing Power Standards",Eurostat nrg_ind_ei,2026-04-21,2026-11-24,down
+EN12,Energy intensity of Gross Domestic Product (GDP),eu27_average,A,2020,101.57,"kg of oil equivalent per €1,000, Purchasing Power Standards",Eurostat nrg_ind_ei,2026-04-21,2026-11-24,down
+EN12,Energy intensity of Gross Domestic Product (GDP),eu27_average,A,2021,98.88,"kg of oil equivalent per €1,000, Purchasing Power Standards",Eurostat nrg_ind_ei,2026-04-21,2026-11-24,down
+EN12,Energy intensity of Gross Domestic Product (GDP),eu27_average,A,2022,86.36,"kg of oil equivalent per €1,000, Purchasing Power Standards",Eurostat nrg_ind_ei,2026-04-21,2026-11-24,down
+EN12,Energy intensity of Gross Domestic Product (GDP),eu27_average,A,2023,77.57,"kg of oil equivalent per €1,000, Purchasing Power Standards",Eurostat nrg_ind_ei,2026-04-21,2026-11-24,down
+EN12,Energy intensity of Gross Domestic Product (GDP),eu27_average,A,2024,73.96,"kg of oil equivalent per €1,000, Purchasing Power Standards",Eurostat nrg_ind_ei,2026-04-21,2026-11-24,down

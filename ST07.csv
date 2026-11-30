@@ -1,0 +1,7 @@
+series_id,series_name,variant,frequency,period,value,unit,source,release_date,retrieval_date,good_direction
+ST07,Individuals with at least basic digital skills,main,A,2021,50.21,% of individuals,Eurostat isoc_sk_dskl_i21,2026-04-17,2026-11-24,up
+ST07,Individuals with at least basic digital skills,main,A,2023,49.46,% of individuals,Eurostat isoc_sk_dskl_i21,2026-04-17,2026-11-24,up
+ST07,Individuals with at least basic digital skills,main,A,2025,55.75,% of individuals,Eurostat isoc_sk_dskl_i21,2026-04-17,2026-11-24,up
+ST07,Individuals with at least basic digital skills,eu27_average,A,2021,53.92,% of individuals,Eurostat isoc_sk_dskl_i21,2026-04-17,2026-11-24,up
+ST07,Individuals with at least basic digital skills,eu27_average,A,2023,55.56,% of individuals,Eurostat isoc_sk_dskl_i21,2026-04-17,2026-11-24,up
+ST07,Individuals with at least basic digital skills,eu27_average,A,2025,60.4,% of individuals,Eurostat isoc_sk_dskl_i21,2026-04-17,2026-11-24,up

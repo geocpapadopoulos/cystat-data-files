@@ -1,0 +1,9 @@
+series_id,series_name,variant,frequency,period,value,unit,source,release_date,retrieval_date,good_direction
+C06,National minimum wage (introduced 1 January 2023),main,S,2023-S1,940,€ per month,Eurostat earn_mw_cur,2026-11-24,2026-11-29,up
+C06,National minimum wage (introduced 1 January 2023),main,S,2023-S2,940,€ per month,Eurostat earn_mw_cur,2026-11-24,2026-11-29,up
+C06,National minimum wage (introduced 1 January 2023),main,S,2024-S1,1000,€ per month,Eurostat earn_mw_cur,2026-11-24,2026-11-29,up
+C06,National minimum wage (introduced 1 January 2023),main,S,2024-S2,1000,€ per month,Eurostat earn_mw_cur,2026-11-24,2026-11-29,up
+C06,National minimum wage (introduced 1 January 2023),main,S,2025-S1,1000,€ per month,Eurostat earn_mw_cur,2026-11-24,2026-11-29,up
+C06,National minimum wage (introduced 1 January 2023),main,S,2025-S2,1000,€ per month,Eurostat earn_mw_cur,2026-11-24,2026-11-29,up
+C06,National minimum wage (introduced 1 January 2023),main,S,2026-S1,1088,€ per month,Eurostat earn_mw_cur,2026-11-24,2026-11-29,up
+C06,National minimum wage (introduced 1 January 2023),main,S,2026-S2,1088,€ per month,Eurostat earn_mw_cur,2026-11-24,2026-11-29,up
