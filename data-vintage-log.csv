@@ -61,6 +61,7 @@ DE02,Crude rate of total population change (natural change plus net migration),E
 TO01,Nights spent by non-residents in tourist accommodation,Eurostat tour_occ_nim,2026-11-16,2026-11-24
 TO02,Tourist arrivals (frontier survey),CYSTAT-DB Tourism/Tourists/Monthly/2021012E.px,2026-11-17,2026-11-24
 TO03,Real revenue from tourism,CYSTAT-DB Tourism/Revenue from Tourism/Annual/2032011E.px,2026-03-02,2026-11-24
+TO04,"Nights spent by non-residents in tourist accommodation, year-on-year rate of change",Eurostat tour_occ_nim,2026-11-16,2026-11-30
 BS01,"Industrial production index (mining, manufacturing, energy)",Eurostat sts_inpr_m,2026-11-19,2026-11-24
 BS02,Construction production index,Eurostat sts_copr_q,2026-11-21,2026-11-24
 BS03,Retail trade volume,Eurostat sts_trtu_m,2026-11-24,2026-11-24
