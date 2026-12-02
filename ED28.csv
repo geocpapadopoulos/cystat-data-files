@@ -1,0 +1,18 @@
+series_id,series_name,variant,frequency,period,value,unit,source,release_date,retrieval_date,good_direction
+ED28,Vocational programmes as a share of upper secondary pupils,main,A,2017,16.7,% of upper secondary pupils,Eurostat educ_uoe_enrs04,2026-11-23,2026-12-02,up
+ED28,Vocational programmes as a share of upper secondary pupils,main,A,2018,16.7,% of upper secondary pupils,Eurostat educ_uoe_enrs04,2026-11-23,2026-12-02,up
+ED28,Vocational programmes as a share of upper secondary pupils,main,A,2019,16.9,% of upper secondary pupils,Eurostat educ_uoe_enrs04,2026-11-23,2026-12-02,up
+ED28,Vocational programmes as a share of upper secondary pupils,main,A,2020,16.8,% of upper secondary pupils,Eurostat educ_uoe_enrs04,2026-11-23,2026-12-02,up
+ED28,Vocational programmes as a share of upper secondary pupils,main,A,2021,17.6,% of upper secondary pupils,Eurostat educ_uoe_enrs04,2026-11-23,2026-12-02,up
+ED28,Vocational programmes as a share of upper secondary pupils,main,A,2022,17.9,% of upper secondary pupils,Eurostat educ_uoe_enrs04,2026-11-23,2026-12-02,up
+ED28,Vocational programmes as a share of upper secondary pupils,main,A,2023,17.9,% of upper secondary pupils,Eurostat educ_uoe_enrs04,2026-11-23,2026-12-02,up
+ED28,Vocational programmes as a share of upper secondary pupils,main,A,2024,18.2,% of upper secondary pupils,Eurostat educ_uoe_enrs04,2026-11-23,2026-12-02,up
+ED28,Vocational programmes as a share of upper secondary pupils,main,A,2025,18.9,% of upper secondary pupils,Eurostat educ_uoe_enrs04,2026-11-23,2026-12-02,up
+ED28,Vocational programmes as a share of upper secondary pupils,eu27_average,A,2017,48.1,% of upper secondary pupils,Eurostat educ_uoe_enrs04,2026-11-23,2026-12-02,up
+ED28,Vocational programmes as a share of upper secondary pupils,eu27_average,A,2018,48.4,% of upper secondary pupils,Eurostat educ_uoe_enrs04,2026-11-23,2026-12-02,up
+ED28,Vocational programmes as a share of upper secondary pupils,eu27_average,A,2019,48.4,% of upper secondary pupils,Eurostat educ_uoe_enrs04,2026-11-23,2026-12-02,up
+ED28,Vocational programmes as a share of upper secondary pupils,eu27_average,A,2020,48.7,% of upper secondary pupils,Eurostat educ_uoe_enrs04,2026-11-23,2026-12-02,up
+ED28,Vocational programmes as a share of upper secondary pupils,eu27_average,A,2021,48.7,% of upper secondary pupils,Eurostat educ_uoe_enrs04,2026-11-23,2026-12-02,up
+ED28,Vocational programmes as a share of upper secondary pupils,eu27_average,A,2022,49,% of upper secondary pupils,Eurostat educ_uoe_enrs04,2026-11-23,2026-12-02,up
+ED28,Vocational programmes as a share of upper secondary pupils,eu27_average,A,2023,49.1,% of upper secondary pupils,Eurostat educ_uoe_enrs04,2026-11-23,2026-12-02,up
+ED28,Vocational programmes as a share of upper secondary pupils,eu27_average,A,2024,49.4,% of upper secondary pupils,Eurostat educ_uoe_enrs04,2026-11-23,2026-12-02,up

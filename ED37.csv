@@ -1,0 +1,5 @@
+series_id,series_name,variant,frequency,period,value,unit,source,release_date,retrieval_date,good_direction
+ED37,Upper age limit for entry to compulsory pre-primary education,main,A,2023,8,months above 4 years of age,https://www.moec.gov.cy/dde/eggrafes_nipiagogeion.html,2026-12-01,2026-12-02,none
+ED37,Upper age limit for entry to compulsory pre-primary education,main,A,2024,6,months above 4 years of age,https://www.moec.gov.cy/dde/eggrafes_nipiagogeion.html,2026-12-01,2026-12-02,none
+ED37,Upper age limit for entry to compulsory pre-primary education,main,A,2025,5,months above 4 years of age,https://www.moec.gov.cy/dde/eggrafes_nipiagogeion.html,2026-12-01,2026-12-02,none
+ED37,Upper age limit for entry to compulsory pre-primary education,main,A,2026,4,months above 4 years of age,https://www.moec.gov.cy/dde/eggrafes_nipiagogeion.html,2026-12-01,2026-12-02,none

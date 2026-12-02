@@ -1,0 +1,5 @@
+series_id,series_name,variant,frequency,period,value,unit,source,release_date,retrieval_date,good_direction
+ED26,Pupils attending optional all-day schools in primary education,main,A,2022,8237,pupils,https://www.diakivernisi.gov.cy/assets/modules/wnp/articles/202603/552/docs/parousiasi.pdf,2026-03-12,2026-12-02,up
+ED26,Pupils attending optional all-day schools in primary education,main,A,2023,9155,pupils,https://www.diakivernisi.gov.cy/assets/modules/wnp/articles/202603/552/docs/parousiasi.pdf,2026-03-12,2026-12-02,up
+ED26,Pupils attending optional all-day schools in primary education,main,A,2024,10917,pupils,https://www.diakivernisi.gov.cy/assets/modules/wnp/articles/202603/552/docs/parousiasi.pdf,2026-03-12,2026-12-02,up
+ED26,Pupils attending optional all-day schools in primary education,main,A,2025,14052,pupils,https://www.diakivernisi.gov.cy/assets/modules/wnp/articles/202603/552/docs/parousiasi.pdf,2026-03-12,2026-12-02,up

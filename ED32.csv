@@ -1,0 +1,4 @@
+series_id,series_name,variant,frequency,period,value,unit,source,release_date,retrieval_date,good_direction
+ED32,Learners in the Evening Schools of Technical and Vocational Education (ΕΣΤΕΕ),main,A,2021,562,learners,https://sch.cy/mc/606/etisia_ekthesi_2024_ell.pdf,2025-10-30,2026-12-02,up
+ED32,Learners in the Evening Schools of Technical and Vocational Education (ΕΣΤΕΕ),main,A,2022,590,learners,https://sch.cy/mc/606/etisia_ekthesi_2024_ell.pdf,2025-10-30,2026-12-02,up
+ED32,Learners in the Evening Schools of Technical and Vocational Education (ΕΣΤΕΕ),main,A,2023,761,learners,https://sch.cy/mc/606/etisia_ekthesi_2024_ell.pdf,2025-10-30,2026-12-02,up
