@@ -11927,3 +11927,255 @@ CR02,"Convicted juvenile persons per 100,000 inhabitants",main,A,2021,153.37,"pe
 CR02,"Convicted juvenile persons per 100,000 inhabitants",main,A,2022,154.11,"per 100,000 inhabitants",Eurostat crim_just_age,2026-04-29,2026-11-30,down
 CR02,"Convicted juvenile persons per 100,000 inhabitants",main,A,2023,101.48,"per 100,000 inhabitants",Eurostat crim_just_age,2026-04-29,2026-11-30,down
 CR02,"Convicted juvenile persons per 100,000 inhabitants",main,A,2024,100.32,"per 100,000 inhabitants",Eurostat crim_just_age,2026-04-29,2026-11-30,down
+RC01,New business registrations – Registrar of Companies data,main,M,2020-01,830,new registrations per month,https://www.companies.gov.cy/en/knowledgebase/statistics,2026-11-13,2026-12-02,up
+RC01,New business registrations – Registrar of Companies data,main,M,2020-02,1137,new registrations per month,https://www.companies.gov.cy/en/knowledgebase/statistics,2026-11-13,2026-12-02,up
+RC01,New business registrations – Registrar of Companies data,main,M,2020-03,929,new registrations per month,https://www.companies.gov.cy/en/knowledgebase/statistics,2026-11-13,2026-12-02,up
+RC01,New business registrations – Registrar of Companies data,main,M,2020-04,663,new registrations per month,https://www.companies.gov.cy/en/knowledgebase/statistics,2026-11-13,2026-12-02,up
+RC01,New business registrations – Registrar of Companies data,main,M,2020-05,891,new registrations per month,https://www.companies.gov.cy/en/knowledgebase/statistics,2026-11-13,2026-12-02,up
+RC01,New business registrations – Registrar of Companies data,main,M,2020-06,1029,new registrations per month,https://www.companies.gov.cy/en/knowledgebase/statistics,2026-11-13,2026-12-02,up
+RC01,New business registrations – Registrar of Companies data,main,M,2020-07,1296,new registrations per month,https://www.companies.gov.cy/en/knowledgebase/statistics,2026-11-13,2026-12-02,up
+RC01,New business registrations – Registrar of Companies data,main,M,2020-08,892,new registrations per month,https://www.companies.gov.cy/en/knowledgebase/statistics,2026-11-13,2026-12-02,up
+RC01,New business registrations – Registrar of Companies data,main,M,2020-09,1162,new registrations per month,https://www.companies.gov.cy/en/knowledgebase/statistics,2026-11-13,2026-12-02,up
+RC01,New business registrations – Registrar of Companies data,main,M,2020-10,1560,new registrations per month,https://www.companies.gov.cy/en/knowledgebase/statistics,2026-11-13,2026-12-02,up
+RC01,New business registrations – Registrar of Companies data,main,M,2020-11,1445,new registrations per month,https://www.companies.gov.cy/en/knowledgebase/statistics,2026-11-13,2026-12-02,up
+RC01,New business registrations – Registrar of Companies data,main,M,2020-12,1389,new registrations per month,https://www.companies.gov.cy/en/knowledgebase/statistics,2026-11-13,2026-12-02,up
+RC01,New business registrations – Registrar of Companies data,main,M,2021-01,721,new registrations per month,https://www.companies.gov.cy/en/knowledgebase/statistics,2026-11-13,2026-12-02,up
+RC01,New business registrations – Registrar of Companies data,main,M,2021-02,1334,new registrations per month,https://www.companies.gov.cy/en/knowledgebase/statistics,2026-11-13,2026-12-02,up
+RC01,New business registrations – Registrar of Companies data,main,M,2021-03,1366,new registrations per month,https://www.companies.gov.cy/en/knowledgebase/statistics,2026-11-13,2026-12-02,up
+RC01,New business registrations – Registrar of Companies data,main,M,2021-04,1327,new registrations per month,https://www.companies.gov.cy/en/knowledgebase/statistics,2026-11-13,2026-12-02,up
+RC01,New business registrations – Registrar of Companies data,main,M,2021-05,1212,new registrations per month,https://www.companies.gov.cy/en/knowledgebase/statistics,2026-11-13,2026-12-02,up
+RC01,New business registrations – Registrar of Companies data,main,M,2021-06,1240,new registrations per month,https://www.companies.gov.cy/en/knowledgebase/statistics,2026-11-13,2026-12-02,up
+RC01,New business registrations – Registrar of Companies data,main,M,2021-07,1132,new registrations per month,https://www.companies.gov.cy/en/knowledgebase/statistics,2026-11-13,2026-12-02,up
+RC01,New business registrations – Registrar of Companies data,main,M,2021-08,997,new registrations per month,https://www.companies.gov.cy/en/knowledgebase/statistics,2026-11-13,2026-12-02,up
+RC01,New business registrations – Registrar of Companies data,main,M,2021-09,1356,new registrations per month,https://www.companies.gov.cy/en/knowledgebase/statistics,2026-11-13,2026-12-02,up
+RC01,New business registrations – Registrar of Companies data,main,M,2021-10,1235,new registrations per month,https://www.companies.gov.cy/en/knowledgebase/statistics,2026-11-13,2026-12-02,up
+RC01,New business registrations – Registrar of Companies data,main,M,2021-11,1336,new registrations per month,https://www.companies.gov.cy/en/knowledgebase/statistics,2026-11-13,2026-12-02,up
+RC01,New business registrations – Registrar of Companies data,main,M,2021-12,1583,new registrations per month,https://www.companies.gov.cy/en/knowledgebase/statistics,2026-11-13,2026-12-02,up
+RC01,New business registrations – Registrar of Companies data,main,M,2022-01,940,new registrations per month,https://www.companies.gov.cy/en/knowledgebase/statistics,2026-11-13,2026-12-02,up
+RC01,New business registrations – Registrar of Companies data,main,M,2022-02,1180,new registrations per month,https://www.companies.gov.cy/en/knowledgebase/statistics,2026-11-13,2026-12-02,up
+RC01,New business registrations – Registrar of Companies data,main,M,2022-03,1325,new registrations per month,https://www.companies.gov.cy/en/knowledgebase/statistics,2026-11-13,2026-12-02,up
+RC01,New business registrations – Registrar of Companies data,main,M,2022-04,1107,new registrations per month,https://www.companies.gov.cy/en/knowledgebase/statistics,2026-11-13,2026-12-02,up
+RC01,New business registrations – Registrar of Companies data,main,M,2022-05,1449,new registrations per month,https://www.companies.gov.cy/en/knowledgebase/statistics,2026-11-13,2026-12-02,up
+RC01,New business registrations – Registrar of Companies data,main,M,2022-06,1245,new registrations per month,https://www.companies.gov.cy/en/knowledgebase/statistics,2026-11-13,2026-12-02,up
+RC01,New business registrations – Registrar of Companies data,main,M,2022-07,1095,new registrations per month,https://www.companies.gov.cy/en/knowledgebase/statistics,2026-11-13,2026-12-02,up
+RC01,New business registrations – Registrar of Companies data,main,M,2022-08,1116,new registrations per month,https://www.companies.gov.cy/en/knowledgebase/statistics,2026-11-13,2026-12-02,up
+RC01,New business registrations – Registrar of Companies data,main,M,2022-09,1117,new registrations per month,https://www.companies.gov.cy/en/knowledgebase/statistics,2026-11-13,2026-12-02,up
+RC01,New business registrations – Registrar of Companies data,main,M,2022-10,1087,new registrations per month,https://www.companies.gov.cy/en/knowledgebase/statistics,2026-11-13,2026-12-02,up
+RC01,New business registrations – Registrar of Companies data,main,M,2022-11,1449,new registrations per month,https://www.companies.gov.cy/en/knowledgebase/statistics,2026-11-13,2026-12-02,up
+RC01,New business registrations – Registrar of Companies data,main,M,2022-12,1546,new registrations per month,https://www.companies.gov.cy/en/knowledgebase/statistics,2026-11-13,2026-12-02,up
+RC01,New business registrations – Registrar of Companies data,main,M,2023-01,884,new registrations per month,https://www.companies.gov.cy/en/knowledgebase/statistics,2026-11-13,2026-12-02,up
+RC01,New business registrations – Registrar of Companies data,main,M,2023-02,1189,new registrations per month,https://www.companies.gov.cy/en/knowledgebase/statistics,2026-11-13,2026-12-02,up
+RC01,New business registrations – Registrar of Companies data,main,M,2023-03,1604,new registrations per month,https://www.companies.gov.cy/en/knowledgebase/statistics,2026-11-13,2026-12-02,up
+RC01,New business registrations – Registrar of Companies data,main,M,2023-04,1095,new registrations per month,https://www.companies.gov.cy/en/knowledgebase/statistics,2026-11-13,2026-12-02,up
+RC01,New business registrations – Registrar of Companies data,main,M,2023-05,1315,new registrations per month,https://www.companies.gov.cy/en/knowledgebase/statistics,2026-11-13,2026-12-02,up
+RC01,New business registrations – Registrar of Companies data,main,M,2023-06,1171,new registrations per month,https://www.companies.gov.cy/en/knowledgebase/statistics,2026-11-13,2026-12-02,up
+RC01,New business registrations – Registrar of Companies data,main,M,2023-07,1331,new registrations per month,https://www.companies.gov.cy/en/knowledgebase/statistics,2026-11-13,2026-12-02,up
+RC01,New business registrations – Registrar of Companies data,main,M,2023-08,1135,new registrations per month,https://www.companies.gov.cy/en/knowledgebase/statistics,2026-11-13,2026-12-02,up
+RC01,New business registrations – Registrar of Companies data,main,M,2023-09,1252,new registrations per month,https://www.companies.gov.cy/en/knowledgebase/statistics,2026-11-13,2026-12-02,up
+RC01,New business registrations – Registrar of Companies data,main,M,2023-10,1490,new registrations per month,https://www.companies.gov.cy/en/knowledgebase/statistics,2026-11-13,2026-12-02,up
+RC01,New business registrations – Registrar of Companies data,main,M,2023-11,1111,new registrations per month,https://www.companies.gov.cy/en/knowledgebase/statistics,2026-11-13,2026-12-02,up
+RC01,New business registrations – Registrar of Companies data,main,M,2023-12,1123,new registrations per month,https://www.companies.gov.cy/en/knowledgebase/statistics,2026-11-13,2026-12-02,up
+RC01,New business registrations – Registrar of Companies data,main,M,2024-01,990,new registrations per month,https://www.companies.gov.cy/en/knowledgebase/statistics,2026-11-13,2026-12-02,up
+RC01,New business registrations – Registrar of Companies data,main,M,2024-02,1097,new registrations per month,https://www.companies.gov.cy/en/knowledgebase/statistics,2026-11-13,2026-12-02,up
+RC01,New business registrations – Registrar of Companies data,main,M,2024-03,1513,new registrations per month,https://www.companies.gov.cy/en/knowledgebase/statistics,2026-11-13,2026-12-02,up
+RC01,New business registrations – Registrar of Companies data,main,M,2024-04,1401,new registrations per month,https://www.companies.gov.cy/en/knowledgebase/statistics,2026-11-13,2026-12-02,up
+RC01,New business registrations – Registrar of Companies data,main,M,2024-05,1490,new registrations per month,https://www.companies.gov.cy/en/knowledgebase/statistics,2026-11-13,2026-12-02,up
+RC01,New business registrations – Registrar of Companies data,main,M,2024-06,1472,new registrations per month,https://www.companies.gov.cy/en/knowledgebase/statistics,2026-11-13,2026-12-02,up
+RC01,New business registrations – Registrar of Companies data,main,M,2024-07,1546,new registrations per month,https://www.companies.gov.cy/en/knowledgebase/statistics,2026-11-13,2026-12-02,up
+RC01,New business registrations – Registrar of Companies data,main,M,2024-08,1264,new registrations per month,https://www.companies.gov.cy/en/knowledgebase/statistics,2026-11-13,2026-12-02,up
+RC01,New business registrations – Registrar of Companies data,main,M,2024-09,1367,new registrations per month,https://www.companies.gov.cy/en/knowledgebase/statistics,2026-11-13,2026-12-02,up
+RC01,New business registrations – Registrar of Companies data,main,M,2024-10,1347,new registrations per month,https://www.companies.gov.cy/en/knowledgebase/statistics,2026-11-13,2026-12-02,up
+RC01,New business registrations – Registrar of Companies data,main,M,2024-11,1472,new registrations per month,https://www.companies.gov.cy/en/knowledgebase/statistics,2026-11-13,2026-12-02,up
+RC01,New business registrations – Registrar of Companies data,main,M,2024-12,1448,new registrations per month,https://www.companies.gov.cy/en/knowledgebase/statistics,2026-11-13,2026-12-02,up
+RC01,New business registrations – Registrar of Companies data,main,M,2025-01,1203,new registrations per month,https://www.companies.gov.cy/en/knowledgebase/statistics,2026-11-13,2026-12-02,up
+RC01,New business registrations – Registrar of Companies data,main,M,2025-02,1439,new registrations per month,https://www.companies.gov.cy/en/knowledgebase/statistics,2026-11-13,2026-12-02,up
+RC01,New business registrations – Registrar of Companies data,main,M,2025-03,1573,new registrations per month,https://www.companies.gov.cy/en/knowledgebase/statistics,2026-11-13,2026-12-02,up
+RC01,New business registrations – Registrar of Companies data,main,M,2025-04,1492,new registrations per month,https://www.companies.gov.cy/en/knowledgebase/statistics,2026-11-13,2026-12-02,up
+RC01,New business registrations – Registrar of Companies data,main,M,2025-05,1521,new registrations per month,https://www.companies.gov.cy/en/knowledgebase/statistics,2026-11-13,2026-12-02,up
+RC01,New business registrations – Registrar of Companies data,main,M,2025-06,1632,new registrations per month,https://www.companies.gov.cy/en/knowledgebase/statistics,2026-11-13,2026-12-02,up
+RC01,New business registrations – Registrar of Companies data,main,M,2025-07,1580,new registrations per month,https://www.companies.gov.cy/en/knowledgebase/statistics,2026-11-13,2026-12-02,up
+RC01,New business registrations – Registrar of Companies data,main,M,2025-08,1354,new registrations per month,https://www.companies.gov.cy/en/knowledgebase/statistics,2026-11-13,2026-12-02,up
+RC01,New business registrations – Registrar of Companies data,main,M,2025-09,1504,new registrations per month,https://www.companies.gov.cy/en/knowledgebase/statistics,2026-11-13,2026-12-02,up
+RC01,New business registrations – Registrar of Companies data,main,M,2025-10,1720,new registrations per month,https://www.companies.gov.cy/en/knowledgebase/statistics,2026-11-13,2026-12-02,up
+RC01,New business registrations – Registrar of Companies data,main,M,2025-11,1781,new registrations per month,https://www.companies.gov.cy/en/knowledgebase/statistics,2026-11-13,2026-12-02,up
+RC01,New business registrations – Registrar of Companies data,main,M,2025-12,2059,new registrations per month,https://www.companies.gov.cy/en/knowledgebase/statistics,2026-11-13,2026-12-02,up
+RC01,New business registrations – Registrar of Companies data,main,M,2026-01,1056,new registrations per month,https://www.companies.gov.cy/en/knowledgebase/statistics,2026-11-13,2026-12-02,up
+RC01,New business registrations – Registrar of Companies data,main,M,2026-02,1589,new registrations per month,https://www.companies.gov.cy/en/knowledgebase/statistics,2026-11-13,2026-12-02,up
+RC01,New business registrations – Registrar of Companies data,main,M,2026-03,1903,new registrations per month,https://www.companies.gov.cy/en/knowledgebase/statistics,2026-11-13,2026-12-02,up
+RC01,New business registrations – Registrar of Companies data,main,M,2026-04,1599,new registrations per month,https://www.companies.gov.cy/en/knowledgebase/statistics,2026-11-13,2026-12-02,up
+RC01,New business registrations – Registrar of Companies data,main,M,2026-05,1631,new registrations per month,https://www.companies.gov.cy/en/knowledgebase/statistics,2026-11-13,2026-12-02,up
+RC01,New business registrations – Registrar of Companies data,main,M,2026-06,1720,new registrations per month,https://www.companies.gov.cy/en/knowledgebase/statistics,2026-11-13,2026-12-02,up
+RC01,New business registrations – Registrar of Companies data,main,M,2026-07,1742,new registrations per month,https://www.companies.gov.cy/en/knowledgebase/statistics,2026-11-13,2026-12-02,up
+RC01,New business registrations – Registrar of Companies data,main,M,2026-08,1310,new registrations per month,https://www.companies.gov.cy/en/knowledgebase/statistics,2026-11-13,2026-12-02,up
+RC01,New business registrations – Registrar of Companies data,main,M,2026-09,1648,new registrations per month,https://www.companies.gov.cy/en/knowledgebase/statistics,2026-11-13,2026-12-02,up
+RC01,New business registrations – Registrar of Companies data,main,M,2026-10,1663,new registrations per month,https://www.companies.gov.cy/en/knowledgebase/statistics,2026-11-13,2026-12-02,up
+RC02,New company registrations – Registrar of Companies data,main,M,2020-01,656,new registrations per month,https://www.companies.gov.cy/en/knowledgebase/statistics,2026-11-13,2026-12-02,up
+RC02,New company registrations – Registrar of Companies data,main,M,2020-02,944,new registrations per month,https://www.companies.gov.cy/en/knowledgebase/statistics,2026-11-13,2026-12-02,up
+RC02,New company registrations – Registrar of Companies data,main,M,2020-03,801,new registrations per month,https://www.companies.gov.cy/en/knowledgebase/statistics,2026-11-13,2026-12-02,up
+RC02,New company registrations – Registrar of Companies data,main,M,2020-04,573,new registrations per month,https://www.companies.gov.cy/en/knowledgebase/statistics,2026-11-13,2026-12-02,up
+RC02,New company registrations – Registrar of Companies data,main,M,2020-05,758,new registrations per month,https://www.companies.gov.cy/en/knowledgebase/statistics,2026-11-13,2026-12-02,up
+RC02,New company registrations – Registrar of Companies data,main,M,2020-06,860,new registrations per month,https://www.companies.gov.cy/en/knowledgebase/statistics,2026-11-13,2026-12-02,up
+RC02,New company registrations – Registrar of Companies data,main,M,2020-07,1054,new registrations per month,https://www.companies.gov.cy/en/knowledgebase/statistics,2026-11-13,2026-12-02,up
+RC02,New company registrations – Registrar of Companies data,main,M,2020-08,737,new registrations per month,https://www.companies.gov.cy/en/knowledgebase/statistics,2026-11-13,2026-12-02,up
+RC02,New company registrations – Registrar of Companies data,main,M,2020-09,942,new registrations per month,https://www.companies.gov.cy/en/knowledgebase/statistics,2026-11-13,2026-12-02,up
+RC02,New company registrations – Registrar of Companies data,main,M,2020-10,1314,new registrations per month,https://www.companies.gov.cy/en/knowledgebase/statistics,2026-11-13,2026-12-02,up
+RC02,New company registrations – Registrar of Companies data,main,M,2020-11,1186,new registrations per month,https://www.companies.gov.cy/en/knowledgebase/statistics,2026-11-13,2026-12-02,up
+RC02,New company registrations – Registrar of Companies data,main,M,2020-12,1228,new registrations per month,https://www.companies.gov.cy/en/knowledgebase/statistics,2026-11-13,2026-12-02,up
+RC02,New company registrations – Registrar of Companies data,main,M,2021-01,563,new registrations per month,https://www.companies.gov.cy/en/knowledgebase/statistics,2026-11-13,2026-12-02,up
+RC02,New company registrations – Registrar of Companies data,main,M,2021-02,1073,new registrations per month,https://www.companies.gov.cy/en/knowledgebase/statistics,2026-11-13,2026-12-02,up
+RC02,New company registrations – Registrar of Companies data,main,M,2021-03,1189,new registrations per month,https://www.companies.gov.cy/en/knowledgebase/statistics,2026-11-13,2026-12-02,up
+RC02,New company registrations – Registrar of Companies data,main,M,2021-04,1069,new registrations per month,https://www.companies.gov.cy/en/knowledgebase/statistics,2026-11-13,2026-12-02,up
+RC02,New company registrations – Registrar of Companies data,main,M,2021-05,1020,new registrations per month,https://www.companies.gov.cy/en/knowledgebase/statistics,2026-11-13,2026-12-02,up
+RC02,New company registrations – Registrar of Companies data,main,M,2021-06,1052,new registrations per month,https://www.companies.gov.cy/en/knowledgebase/statistics,2026-11-13,2026-12-02,up
+RC02,New company registrations – Registrar of Companies data,main,M,2021-07,967,new registrations per month,https://www.companies.gov.cy/en/knowledgebase/statistics,2026-11-13,2026-12-02,up
+RC02,New company registrations – Registrar of Companies data,main,M,2021-08,905,new registrations per month,https://www.companies.gov.cy/en/knowledgebase/statistics,2026-11-13,2026-12-02,up
+RC02,New company registrations – Registrar of Companies data,main,M,2021-09,1151,new registrations per month,https://www.companies.gov.cy/en/knowledgebase/statistics,2026-11-13,2026-12-02,up
+RC02,New company registrations – Registrar of Companies data,main,M,2021-10,1054,new registrations per month,https://www.companies.gov.cy/en/knowledgebase/statistics,2026-11-13,2026-12-02,up
+RC02,New company registrations – Registrar of Companies data,main,M,2021-11,1141,new registrations per month,https://www.companies.gov.cy/en/knowledgebase/statistics,2026-11-13,2026-12-02,up
+RC02,New company registrations – Registrar of Companies data,main,M,2021-12,1420,new registrations per month,https://www.companies.gov.cy/en/knowledgebase/statistics,2026-11-13,2026-12-02,up
+RC02,New company registrations – Registrar of Companies data,main,M,2022-01,793,new registrations per month,https://www.companies.gov.cy/en/knowledgebase/statistics,2026-11-13,2026-12-02,up
+RC02,New company registrations – Registrar of Companies data,main,M,2022-02,990,new registrations per month,https://www.companies.gov.cy/en/knowledgebase/statistics,2026-11-13,2026-12-02,up
+RC02,New company registrations – Registrar of Companies data,main,M,2022-03,1105,new registrations per month,https://www.companies.gov.cy/en/knowledgebase/statistics,2026-11-13,2026-12-02,up
+RC02,New company registrations – Registrar of Companies data,main,M,2022-04,959,new registrations per month,https://www.companies.gov.cy/en/knowledgebase/statistics,2026-11-13,2026-12-02,up
+RC02,New company registrations – Registrar of Companies data,main,M,2022-05,1252,new registrations per month,https://www.companies.gov.cy/en/knowledgebase/statistics,2026-11-13,2026-12-02,up
+RC02,New company registrations – Registrar of Companies data,main,M,2022-06,1043,new registrations per month,https://www.companies.gov.cy/en/knowledgebase/statistics,2026-11-13,2026-12-02,up
+RC02,New company registrations – Registrar of Companies data,main,M,2022-07,949,new registrations per month,https://www.companies.gov.cy/en/knowledgebase/statistics,2026-11-13,2026-12-02,up
+RC02,New company registrations – Registrar of Companies data,main,M,2022-08,964,new registrations per month,https://www.companies.gov.cy/en/knowledgebase/statistics,2026-11-13,2026-12-02,up
+RC02,New company registrations – Registrar of Companies data,main,M,2022-09,959,new registrations per month,https://www.companies.gov.cy/en/knowledgebase/statistics,2026-11-13,2026-12-02,up
+RC02,New company registrations – Registrar of Companies data,main,M,2022-10,909,new registrations per month,https://www.companies.gov.cy/en/knowledgebase/statistics,2026-11-13,2026-12-02,up
+RC02,New company registrations – Registrar of Companies data,main,M,2022-11,1279,new registrations per month,https://www.companies.gov.cy/en/knowledgebase/statistics,2026-11-13,2026-12-02,up
+RC02,New company registrations – Registrar of Companies data,main,M,2022-12,1381,new registrations per month,https://www.companies.gov.cy/en/knowledgebase/statistics,2026-11-13,2026-12-02,up
+RC02,New company registrations – Registrar of Companies data,main,M,2023-01,724,new registrations per month,https://www.companies.gov.cy/en/knowledgebase/statistics,2026-11-13,2026-12-02,up
+RC02,New company registrations – Registrar of Companies data,main,M,2023-02,1053,new registrations per month,https://www.companies.gov.cy/en/knowledgebase/statistics,2026-11-13,2026-12-02,up
+RC02,New company registrations – Registrar of Companies data,main,M,2023-03,1372,new registrations per month,https://www.companies.gov.cy/en/knowledgebase/statistics,2026-11-13,2026-12-02,up
+RC02,New company registrations – Registrar of Companies data,main,M,2023-04,947,new registrations per month,https://www.companies.gov.cy/en/knowledgebase/statistics,2026-11-13,2026-12-02,up
+RC02,New company registrations – Registrar of Companies data,main,M,2023-05,1087,new registrations per month,https://www.companies.gov.cy/en/knowledgebase/statistics,2026-11-13,2026-12-02,up
+RC02,New company registrations – Registrar of Companies data,main,M,2023-06,982,new registrations per month,https://www.companies.gov.cy/en/knowledgebase/statistics,2026-11-13,2026-12-02,up
+RC02,New company registrations – Registrar of Companies data,main,M,2023-07,1191,new registrations per month,https://www.companies.gov.cy/en/knowledgebase/statistics,2026-11-13,2026-12-02,up
+RC02,New company registrations – Registrar of Companies data,main,M,2023-08,1006,new registrations per month,https://www.companies.gov.cy/en/knowledgebase/statistics,2026-11-13,2026-12-02,up
+RC02,New company registrations – Registrar of Companies data,main,M,2023-09,1070,new registrations per month,https://www.companies.gov.cy/en/knowledgebase/statistics,2026-11-13,2026-12-02,up
+RC02,New company registrations – Registrar of Companies data,main,M,2023-10,1298,new registrations per month,https://www.companies.gov.cy/en/knowledgebase/statistics,2026-11-13,2026-12-02,up
+RC02,New company registrations – Registrar of Companies data,main,M,2023-11,961,new registrations per month,https://www.companies.gov.cy/en/knowledgebase/statistics,2026-11-13,2026-12-02,up
+RC02,New company registrations – Registrar of Companies data,main,M,2023-12,983,new registrations per month,https://www.companies.gov.cy/en/knowledgebase/statistics,2026-11-13,2026-12-02,up
+RC02,New company registrations – Registrar of Companies data,main,M,2024-01,817,new registrations per month,https://www.companies.gov.cy/en/knowledgebase/statistics,2026-11-13,2026-12-02,up
+RC02,New company registrations – Registrar of Companies data,main,M,2024-02,976,new registrations per month,https://www.companies.gov.cy/en/knowledgebase/statistics,2026-11-13,2026-12-02,up
+RC02,New company registrations – Registrar of Companies data,main,M,2024-03,1346,new registrations per month,https://www.companies.gov.cy/en/knowledgebase/statistics,2026-11-13,2026-12-02,up
+RC02,New company registrations – Registrar of Companies data,main,M,2024-04,1229,new registrations per month,https://www.companies.gov.cy/en/knowledgebase/statistics,2026-11-13,2026-12-02,up
+RC02,New company registrations – Registrar of Companies data,main,M,2024-05,1301,new registrations per month,https://www.companies.gov.cy/en/knowledgebase/statistics,2026-11-13,2026-12-02,up
+RC02,New company registrations – Registrar of Companies data,main,M,2024-06,1306,new registrations per month,https://www.companies.gov.cy/en/knowledgebase/statistics,2026-11-13,2026-12-02,up
+RC02,New company registrations – Registrar of Companies data,main,M,2024-07,1336,new registrations per month,https://www.companies.gov.cy/en/knowledgebase/statistics,2026-11-13,2026-12-02,up
+RC02,New company registrations – Registrar of Companies data,main,M,2024-08,1131,new registrations per month,https://www.companies.gov.cy/en/knowledgebase/statistics,2026-11-13,2026-12-02,up
+RC02,New company registrations – Registrar of Companies data,main,M,2024-09,1198,new registrations per month,https://www.companies.gov.cy/en/knowledgebase/statistics,2026-11-13,2026-12-02,up
+RC02,New company registrations – Registrar of Companies data,main,M,2024-10,1181,new registrations per month,https://www.companies.gov.cy/en/knowledgebase/statistics,2026-11-13,2026-12-02,up
+RC02,New company registrations – Registrar of Companies data,main,M,2024-11,1301,new registrations per month,https://www.companies.gov.cy/en/knowledgebase/statistics,2026-11-13,2026-12-02,up
+RC02,New company registrations – Registrar of Companies data,main,M,2024-12,1322,new registrations per month,https://www.companies.gov.cy/en/knowledgebase/statistics,2026-11-13,2026-12-02,up
+RC02,New company registrations – Registrar of Companies data,main,M,2025-01,1030,new registrations per month,https://www.companies.gov.cy/en/knowledgebase/statistics,2026-11-13,2026-12-02,up
+RC02,New company registrations – Registrar of Companies data,main,M,2025-02,1252,new registrations per month,https://www.companies.gov.cy/en/knowledgebase/statistics,2026-11-13,2026-12-02,up
+RC02,New company registrations – Registrar of Companies data,main,M,2025-03,1368,new registrations per month,https://www.companies.gov.cy/en/knowledgebase/statistics,2026-11-13,2026-12-02,up
+RC02,New company registrations – Registrar of Companies data,main,M,2025-04,1331,new registrations per month,https://www.companies.gov.cy/en/knowledgebase/statistics,2026-11-13,2026-12-02,up
+RC02,New company registrations – Registrar of Companies data,main,M,2025-05,1325,new registrations per month,https://www.companies.gov.cy/en/knowledgebase/statistics,2026-11-13,2026-12-02,up
+RC02,New company registrations – Registrar of Companies data,main,M,2025-06,1478,new registrations per month,https://www.companies.gov.cy/en/knowledgebase/statistics,2026-11-13,2026-12-02,up
+RC02,New company registrations – Registrar of Companies data,main,M,2025-07,1392,new registrations per month,https://www.companies.gov.cy/en/knowledgebase/statistics,2026-11-13,2026-12-02,up
+RC02,New company registrations – Registrar of Companies data,main,M,2025-08,1235,new registrations per month,https://www.companies.gov.cy/en/knowledgebase/statistics,2026-11-13,2026-12-02,up
+RC02,New company registrations – Registrar of Companies data,main,M,2025-09,1351,new registrations per month,https://www.companies.gov.cy/en/knowledgebase/statistics,2026-11-13,2026-12-02,up
+RC02,New company registrations – Registrar of Companies data,main,M,2025-10,1505,new registrations per month,https://www.companies.gov.cy/en/knowledgebase/statistics,2026-11-13,2026-12-02,up
+RC02,New company registrations – Registrar of Companies data,main,M,2025-11,1593,new registrations per month,https://www.companies.gov.cy/en/knowledgebase/statistics,2026-11-13,2026-12-02,up
+RC02,New company registrations – Registrar of Companies data,main,M,2025-12,1921,new registrations per month,https://www.companies.gov.cy/en/knowledgebase/statistics,2026-11-13,2026-12-02,up
+RC02,New company registrations – Registrar of Companies data,main,M,2026-01,910,new registrations per month,https://www.companies.gov.cy/en/knowledgebase/statistics,2026-11-13,2026-12-02,up
+RC02,New company registrations – Registrar of Companies data,main,M,2026-02,1420,new registrations per month,https://www.companies.gov.cy/en/knowledgebase/statistics,2026-11-13,2026-12-02,up
+RC02,New company registrations – Registrar of Companies data,main,M,2026-03,1745,new registrations per month,https://www.companies.gov.cy/en/knowledgebase/statistics,2026-11-13,2026-12-02,up
+RC02,New company registrations – Registrar of Companies data,main,M,2026-04,1448,new registrations per month,https://www.companies.gov.cy/en/knowledgebase/statistics,2026-11-13,2026-12-02,up
+RC02,New company registrations – Registrar of Companies data,main,M,2026-05,1489,new registrations per month,https://www.companies.gov.cy/en/knowledgebase/statistics,2026-11-13,2026-12-02,up
+RC02,New company registrations – Registrar of Companies data,main,M,2026-06,1527,new registrations per month,https://www.companies.gov.cy/en/knowledgebase/statistics,2026-11-13,2026-12-02,up
+RC02,New company registrations – Registrar of Companies data,main,M,2026-07,1540,new registrations per month,https://www.companies.gov.cy/en/knowledgebase/statistics,2026-11-13,2026-12-02,up
+RC02,New company registrations – Registrar of Companies data,main,M,2026-08,1129,new registrations per month,https://www.companies.gov.cy/en/knowledgebase/statistics,2026-11-13,2026-12-02,up
+RC02,New company registrations – Registrar of Companies data,main,M,2026-09,1500,new registrations per month,https://www.companies.gov.cy/en/knowledgebase/statistics,2026-11-13,2026-12-02,up
+RC02,New company registrations – Registrar of Companies data,main,M,2026-10,1487,new registrations per month,https://www.companies.gov.cy/en/knowledgebase/statistics,2026-11-13,2026-12-02,up
+RC03,New business name registrations – Registrar of Companies data,main,M,2020-01,158,new registrations per month,https://www.companies.gov.cy/en/knowledgebase/statistics,2026-11-13,2026-12-02,up
+RC03,New business name registrations – Registrar of Companies data,main,M,2020-02,160,new registrations per month,https://www.companies.gov.cy/en/knowledgebase/statistics,2026-11-13,2026-12-02,up
+RC03,New business name registrations – Registrar of Companies data,main,M,2020-03,117,new registrations per month,https://www.companies.gov.cy/en/knowledgebase/statistics,2026-11-13,2026-12-02,up
+RC03,New business name registrations – Registrar of Companies data,main,M,2020-04,79,new registrations per month,https://www.companies.gov.cy/en/knowledgebase/statistics,2026-11-13,2026-12-02,up
+RC03,New business name registrations – Registrar of Companies data,main,M,2020-05,109,new registrations per month,https://www.companies.gov.cy/en/knowledgebase/statistics,2026-11-13,2026-12-02,up
+RC03,New business name registrations – Registrar of Companies data,main,M,2020-06,156,new registrations per month,https://www.companies.gov.cy/en/knowledgebase/statistics,2026-11-13,2026-12-02,up
+RC03,New business name registrations – Registrar of Companies data,main,M,2020-07,214,new registrations per month,https://www.companies.gov.cy/en/knowledgebase/statistics,2026-11-13,2026-12-02,up
+RC03,New business name registrations – Registrar of Companies data,main,M,2020-08,146,new registrations per month,https://www.companies.gov.cy/en/knowledgebase/statistics,2026-11-13,2026-12-02,up
+RC03,New business name registrations – Registrar of Companies data,main,M,2020-09,201,new registrations per month,https://www.companies.gov.cy/en/knowledgebase/statistics,2026-11-13,2026-12-02,up
+RC03,New business name registrations – Registrar of Companies data,main,M,2020-10,230,new registrations per month,https://www.companies.gov.cy/en/knowledgebase/statistics,2026-11-13,2026-12-02,up
+RC03,New business name registrations – Registrar of Companies data,main,M,2020-11,239,new registrations per month,https://www.companies.gov.cy/en/knowledgebase/statistics,2026-11-13,2026-12-02,up
+RC03,New business name registrations – Registrar of Companies data,main,M,2020-12,147,new registrations per month,https://www.companies.gov.cy/en/knowledgebase/statistics,2026-11-13,2026-12-02,up
+RC03,New business name registrations – Registrar of Companies data,main,M,2021-01,148,new registrations per month,https://www.companies.gov.cy/en/knowledgebase/statistics,2026-11-13,2026-12-02,up
+RC03,New business name registrations – Registrar of Companies data,main,M,2021-02,232,new registrations per month,https://www.companies.gov.cy/en/knowledgebase/statistics,2026-11-13,2026-12-02,up
+RC03,New business name registrations – Registrar of Companies data,main,M,2021-03,167,new registrations per month,https://www.companies.gov.cy/en/knowledgebase/statistics,2026-11-13,2026-12-02,up
+RC03,New business name registrations – Registrar of Companies data,main,M,2021-04,239,new registrations per month,https://www.companies.gov.cy/en/knowledgebase/statistics,2026-11-13,2026-12-02,up
+RC03,New business name registrations – Registrar of Companies data,main,M,2021-05,174,new registrations per month,https://www.companies.gov.cy/en/knowledgebase/statistics,2026-11-13,2026-12-02,up
+RC03,New business name registrations – Registrar of Companies data,main,M,2021-06,171,new registrations per month,https://www.companies.gov.cy/en/knowledgebase/statistics,2026-11-13,2026-12-02,up
+RC03,New business name registrations – Registrar of Companies data,main,M,2021-07,153,new registrations per month,https://www.companies.gov.cy/en/knowledgebase/statistics,2026-11-13,2026-12-02,up
+RC03,New business name registrations – Registrar of Companies data,main,M,2021-08,82,new registrations per month,https://www.companies.gov.cy/en/knowledgebase/statistics,2026-11-13,2026-12-02,up
+RC03,New business name registrations – Registrar of Companies data,main,M,2021-09,187,new registrations per month,https://www.companies.gov.cy/en/knowledgebase/statistics,2026-11-13,2026-12-02,up
+RC03,New business name registrations – Registrar of Companies data,main,M,2021-10,167,new registrations per month,https://www.companies.gov.cy/en/knowledgebase/statistics,2026-11-13,2026-12-02,up
+RC03,New business name registrations – Registrar of Companies data,main,M,2021-11,183,new registrations per month,https://www.companies.gov.cy/en/knowledgebase/statistics,2026-11-13,2026-12-02,up
+RC03,New business name registrations – Registrar of Companies data,main,M,2021-12,147,new registrations per month,https://www.companies.gov.cy/en/knowledgebase/statistics,2026-11-13,2026-12-02,up
+RC03,New business name registrations – Registrar of Companies data,main,M,2022-01,134,new registrations per month,https://www.companies.gov.cy/en/knowledgebase/statistics,2026-11-13,2026-12-02,up
+RC03,New business name registrations – Registrar of Companies data,main,M,2022-02,173,new registrations per month,https://www.companies.gov.cy/en/knowledgebase/statistics,2026-11-13,2026-12-02,up
+RC03,New business name registrations – Registrar of Companies data,main,M,2022-03,200,new registrations per month,https://www.companies.gov.cy/en/knowledgebase/statistics,2026-11-13,2026-12-02,up
+RC03,New business name registrations – Registrar of Companies data,main,M,2022-04,137,new registrations per month,https://www.companies.gov.cy/en/knowledgebase/statistics,2026-11-13,2026-12-02,up
+RC03,New business name registrations – Registrar of Companies data,main,M,2022-05,176,new registrations per month,https://www.companies.gov.cy/en/knowledgebase/statistics,2026-11-13,2026-12-02,up
+RC03,New business name registrations – Registrar of Companies data,main,M,2022-06,193,new registrations per month,https://www.companies.gov.cy/en/knowledgebase/statistics,2026-11-13,2026-12-02,up
+RC03,New business name registrations – Registrar of Companies data,main,M,2022-07,134,new registrations per month,https://www.companies.gov.cy/en/knowledgebase/statistics,2026-11-13,2026-12-02,up
+RC03,New business name registrations – Registrar of Companies data,main,M,2022-08,130,new registrations per month,https://www.companies.gov.cy/en/knowledgebase/statistics,2026-11-13,2026-12-02,up
+RC03,New business name registrations – Registrar of Companies data,main,M,2022-09,144,new registrations per month,https://www.companies.gov.cy/en/knowledgebase/statistics,2026-11-13,2026-12-02,up
+RC03,New business name registrations – Registrar of Companies data,main,M,2022-10,164,new registrations per month,https://www.companies.gov.cy/en/knowledgebase/statistics,2026-11-13,2026-12-02,up
+RC03,New business name registrations – Registrar of Companies data,main,M,2022-11,155,new registrations per month,https://www.companies.gov.cy/en/knowledgebase/statistics,2026-11-13,2026-12-02,up
+RC03,New business name registrations – Registrar of Companies data,main,M,2022-12,150,new registrations per month,https://www.companies.gov.cy/en/knowledgebase/statistics,2026-11-13,2026-12-02,up
+RC03,New business name registrations – Registrar of Companies data,main,M,2023-01,149,new registrations per month,https://www.companies.gov.cy/en/knowledgebase/statistics,2026-11-13,2026-12-02,up
+RC03,New business name registrations – Registrar of Companies data,main,M,2023-02,127,new registrations per month,https://www.companies.gov.cy/en/knowledgebase/statistics,2026-11-13,2026-12-02,up
+RC03,New business name registrations – Registrar of Companies data,main,M,2023-03,207,new registrations per month,https://www.companies.gov.cy/en/knowledgebase/statistics,2026-11-13,2026-12-02,up
+RC03,New business name registrations – Registrar of Companies data,main,M,2023-04,142,new registrations per month,https://www.companies.gov.cy/en/knowledgebase/statistics,2026-11-13,2026-12-02,up
+RC03,New business name registrations – Registrar of Companies data,main,M,2023-05,209,new registrations per month,https://www.companies.gov.cy/en/knowledgebase/statistics,2026-11-13,2026-12-02,up
+RC03,New business name registrations – Registrar of Companies data,main,M,2023-06,177,new registrations per month,https://www.companies.gov.cy/en/knowledgebase/statistics,2026-11-13,2026-12-02,up
+RC03,New business name registrations – Registrar of Companies data,main,M,2023-07,125,new registrations per month,https://www.companies.gov.cy/en/knowledgebase/statistics,2026-11-13,2026-12-02,up
+RC03,New business name registrations – Registrar of Companies data,main,M,2023-08,116,new registrations per month,https://www.companies.gov.cy/en/knowledgebase/statistics,2026-11-13,2026-12-02,up
+RC03,New business name registrations – Registrar of Companies data,main,M,2023-09,165,new registrations per month,https://www.companies.gov.cy/en/knowledgebase/statistics,2026-11-13,2026-12-02,up
+RC03,New business name registrations – Registrar of Companies data,main,M,2023-10,179,new registrations per month,https://www.companies.gov.cy/en/knowledgebase/statistics,2026-11-13,2026-12-02,up
+RC03,New business name registrations – Registrar of Companies data,main,M,2023-11,142,new registrations per month,https://www.companies.gov.cy/en/knowledgebase/statistics,2026-11-13,2026-12-02,up
+RC03,New business name registrations – Registrar of Companies data,main,M,2023-12,125,new registrations per month,https://www.companies.gov.cy/en/knowledgebase/statistics,2026-11-13,2026-12-02,up
+RC03,New business name registrations – Registrar of Companies data,main,M,2024-01,159,new registrations per month,https://www.companies.gov.cy/en/knowledgebase/statistics,2026-11-13,2026-12-02,up
+RC03,New business name registrations – Registrar of Companies data,main,M,2024-02,114,new registrations per month,https://www.companies.gov.cy/en/knowledgebase/statistics,2026-11-13,2026-12-02,up
+RC03,New business name registrations – Registrar of Companies data,main,M,2024-03,155,new registrations per month,https://www.companies.gov.cy/en/knowledgebase/statistics,2026-11-13,2026-12-02,up
+RC03,New business name registrations – Registrar of Companies data,main,M,2024-04,159,new registrations per month,https://www.companies.gov.cy/en/knowledgebase/statistics,2026-11-13,2026-12-02,up
+RC03,New business name registrations – Registrar of Companies data,main,M,2024-05,175,new registrations per month,https://www.companies.gov.cy/en/knowledgebase/statistics,2026-11-13,2026-12-02,up
+RC03,New business name registrations – Registrar of Companies data,main,M,2024-06,156,new registrations per month,https://www.companies.gov.cy/en/knowledgebase/statistics,2026-11-13,2026-12-02,up
+RC03,New business name registrations – Registrar of Companies data,main,M,2024-07,196,new registrations per month,https://www.companies.gov.cy/en/knowledgebase/statistics,2026-11-13,2026-12-02,up
+RC03,New business name registrations – Registrar of Companies data,main,M,2024-08,125,new registrations per month,https://www.companies.gov.cy/en/knowledgebase/statistics,2026-11-13,2026-12-02,up
+RC03,New business name registrations – Registrar of Companies data,main,M,2024-09,151,new registrations per month,https://www.companies.gov.cy/en/knowledgebase/statistics,2026-11-13,2026-12-02,up
+RC03,New business name registrations – Registrar of Companies data,main,M,2024-10,156,new registrations per month,https://www.companies.gov.cy/en/knowledgebase/statistics,2026-11-13,2026-12-02,up
+RC03,New business name registrations – Registrar of Companies data,main,M,2024-11,165,new registrations per month,https://www.companies.gov.cy/en/knowledgebase/statistics,2026-11-13,2026-12-02,up
+RC03,New business name registrations – Registrar of Companies data,main,M,2024-12,113,new registrations per month,https://www.companies.gov.cy/en/knowledgebase/statistics,2026-11-13,2026-12-02,up
+RC03,New business name registrations – Registrar of Companies data,main,M,2025-01,157,new registrations per month,https://www.companies.gov.cy/en/knowledgebase/statistics,2026-11-13,2026-12-02,up
+RC03,New business name registrations – Registrar of Companies data,main,M,2025-02,177,new registrations per month,https://www.companies.gov.cy/en/knowledgebase/statistics,2026-11-13,2026-12-02,up
+RC03,New business name registrations – Registrar of Companies data,main,M,2025-03,190,new registrations per month,https://www.companies.gov.cy/en/knowledgebase/statistics,2026-11-13,2026-12-02,up
+RC03,New business name registrations – Registrar of Companies data,main,M,2025-04,142,new registrations per month,https://www.companies.gov.cy/en/knowledgebase/statistics,2026-11-13,2026-12-02,up
+RC03,New business name registrations – Registrar of Companies data,main,M,2025-05,182,new registrations per month,https://www.companies.gov.cy/en/knowledgebase/statistics,2026-11-13,2026-12-02,up
+RC03,New business name registrations – Registrar of Companies data,main,M,2025-06,140,new registrations per month,https://www.companies.gov.cy/en/knowledgebase/statistics,2026-11-13,2026-12-02,up
+RC03,New business name registrations – Registrar of Companies data,main,M,2025-07,174,new registrations per month,https://www.companies.gov.cy/en/knowledgebase/statistics,2026-11-13,2026-12-02,up
+RC03,New business name registrations – Registrar of Companies data,main,M,2025-08,112,new registrations per month,https://www.companies.gov.cy/en/knowledgebase/statistics,2026-11-13,2026-12-02,up
+RC03,New business name registrations – Registrar of Companies data,main,M,2025-09,140,new registrations per month,https://www.companies.gov.cy/en/knowledgebase/statistics,2026-11-13,2026-12-02,up
+RC03,New business name registrations – Registrar of Companies data,main,M,2025-10,196,new registrations per month,https://www.companies.gov.cy/en/knowledgebase/statistics,2026-11-13,2026-12-02,up
+RC03,New business name registrations – Registrar of Companies data,main,M,2025-11,178,new registrations per month,https://www.companies.gov.cy/en/knowledgebase/statistics,2026-11-13,2026-12-02,up
+RC03,New business name registrations – Registrar of Companies data,main,M,2025-12,126,new registrations per month,https://www.companies.gov.cy/en/knowledgebase/statistics,2026-11-13,2026-12-02,up
+RC03,New business name registrations – Registrar of Companies data,main,M,2026-01,111,new registrations per month,https://www.companies.gov.cy/en/knowledgebase/statistics,2026-11-13,2026-12-02,up
+RC03,New business name registrations – Registrar of Companies data,main,M,2026-02,157,new registrations per month,https://www.companies.gov.cy/en/knowledgebase/statistics,2026-11-13,2026-12-02,up
+RC03,New business name registrations – Registrar of Companies data,main,M,2026-03,144,new registrations per month,https://www.companies.gov.cy/en/knowledgebase/statistics,2026-11-13,2026-12-02,up
+RC03,New business name registrations – Registrar of Companies data,main,M,2026-04,134,new registrations per month,https://www.companies.gov.cy/en/knowledgebase/statistics,2026-11-13,2026-12-02,up
+RC03,New business name registrations – Registrar of Companies data,main,M,2026-05,130,new registrations per month,https://www.companies.gov.cy/en/knowledgebase/statistics,2026-11-13,2026-12-02,up
+RC03,New business name registrations – Registrar of Companies data,main,M,2026-06,180,new registrations per month,https://www.companies.gov.cy/en/knowledgebase/statistics,2026-11-13,2026-12-02,up
+RC03,New business name registrations – Registrar of Companies data,main,M,2026-07,192,new registrations per month,https://www.companies.gov.cy/en/knowledgebase/statistics,2026-11-13,2026-12-02,up
+RC03,New business name registrations – Registrar of Companies data,main,M,2026-08,169,new registrations per month,https://www.companies.gov.cy/en/knowledgebase/statistics,2026-11-13,2026-12-02,up
+RC03,New business name registrations – Registrar of Companies data,main,M,2026-09,140,new registrations per month,https://www.companies.gov.cy/en/knowledgebase/statistics,2026-11-13,2026-12-02,up
+RC03,New business name registrations – Registrar of Companies data,main,M,2026-10,167,new registrations per month,https://www.companies.gov.cy/en/knowledgebase/statistics,2026-11-13,2026-12-02,up
+RC04,Companies on the register at year-end – Registrar of Companies data,main,A,2019,223282,companies on the register,https://www.companies.gov.cy/en/knowledgebase/statistics,2026-11-13,2026-12-02,none
+RC04,Companies on the register at year-end – Registrar of Companies data,main,A,2020,229735,companies on the register,https://www.companies.gov.cy/en/knowledgebase/statistics,2026-11-13,2026-12-02,none
+RC04,Companies on the register at year-end – Registrar of Companies data,main,A,2021,203545,companies on the register,https://www.companies.gov.cy/en/knowledgebase/statistics,2026-11-13,2026-12-02,none
+RC04,Companies on the register at year-end – Registrar of Companies data,main,A,2022,192469,companies on the register,https://www.companies.gov.cy/en/knowledgebase/statistics,2026-11-13,2026-12-02,none
+RC04,Companies on the register at year-end – Registrar of Companies data,main,A,2024,195188,companies on the register,https://www.companies.gov.cy/en/knowledgebase/statistics,2026-11-13,2026-12-02,none
+RC04,Companies on the register at year-end – Registrar of Companies data,main,A,2025,205258,companies on the register,https://www.companies.gov.cy/en/knowledgebase/statistics,2026-11-13,2026-12-02,none
