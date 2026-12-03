@@ -262,3 +262,7 @@ SI01,Active insured persons – Social Insurance Services data,https://www.mlsi.
 SI02,Pensioners of the Social Insurance Fund in December – Social Insurance Services data,https://www.mlsi.gov.cy/mlsi/sid/sidv2.nsf/page21_gr/page21_gr?OpenDocument,2026-08-04,2026-12-03
 SI03,Social Insurance Fund reserve at year-end – Social Insurance Services data,https://www.mlsi.gov.cy/mlsi/sid/sidv2.nsf/page21_gr/page21_gr?OpenDocument,2026-08-04,2026-12-03
 TM01,Tourist accommodation beds in operation – Deputy Ministry of Tourism data,https://www.gov.cy/tourism/documents/statistika-stoicheia-diamonis/,2026-06-01,2026-12-03
+PA01,Gross weight of goods handled in main ports – Cyprus Ports Authority data,https://ec.europa.eu/eurostat/databrowser/view/mar_go_aa/default/table?lang=en,2026-08-25,2026-12-03
+PA02,Seaborne passengers embarked and disembarked – Cyprus Ports Authority data,https://ec.europa.eu/eurostat/databrowser/view/mar_pa_aa/default/table?lang=en,2026-08-25,2026-12-03
+PA03,Cruise passengers embarked and disembarked – Cyprus Ports Authority data,https://ec.europa.eu/eurostat/databrowser/view/mar_pa_aa/default/table?lang=en,2026-08-25,2026-12-03
+PA04,Vessel arrivals at main ports – Cyprus Ports Authority data,https://ec.europa.eu/eurostat/databrowser/view/mar_tf_qm/default/table?lang=en,2026-08-25,2026-12-03
