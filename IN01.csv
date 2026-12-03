@@ -1,0 +1,11 @@
+series_id,series_name,variant,frequency,period,value,unit,source,release_date,retrieval_date,good_direction
+IN01,Bankruptcy orders – Department of Insolvency data,main,A,2015,80,orders and certificates per year,https://www.insolvency.gov.cy/en/statistika/,2025-06-25,2026-12-03,down
+IN01,Bankruptcy orders – Department of Insolvency data,main,A,2016,48,orders and certificates per year,https://www.insolvency.gov.cy/en/statistika/,2025-06-25,2026-12-03,down
+IN01,Bankruptcy orders – Department of Insolvency data,main,A,2017,37,orders and certificates per year,https://www.insolvency.gov.cy/en/statistika/,2025-06-25,2026-12-03,down
+IN01,Bankruptcy orders – Department of Insolvency data,main,A,2018,34,orders and certificates per year,https://www.insolvency.gov.cy/en/statistika/,2025-06-25,2026-12-03,down
+IN01,Bankruptcy orders – Department of Insolvency data,main,A,2019,38,orders and certificates per year,https://www.insolvency.gov.cy/en/statistika/,2025-06-25,2026-12-03,down
+IN01,Bankruptcy orders – Department of Insolvency data,main,A,2020,31,orders and certificates per year,https://www.insolvency.gov.cy/en/statistika/,2025-06-25,2026-12-03,down
+IN01,Bankruptcy orders – Department of Insolvency data,main,A,2021,31,orders and certificates per year,https://www.insolvency.gov.cy/en/statistika/,2025-06-25,2026-12-03,down
+IN01,Bankruptcy orders – Department of Insolvency data,main,A,2022,43,orders and certificates per year,https://www.insolvency.gov.cy/en/statistika/,2025-06-25,2026-12-03,down
+IN01,Bankruptcy orders – Department of Insolvency data,main,A,2023,27,orders and certificates per year,https://www.insolvency.gov.cy/en/statistika/,2025-06-25,2026-12-03,down
+IN01,Bankruptcy orders – Department of Insolvency data,main,A,2024,29,orders and certificates per year,https://www.insolvency.gov.cy/en/statistika/,2025-06-25,2026-12-03,down
