@@ -1,0 +1,16 @@
+series_id,series_name,variant,frequency,period,value,unit,source,release_date,retrieval_date,good_direction
+RA01,Installed net electricity capacity of solar photovoltaic plants,main,A,2010,7,megawatts,Eurostat nrg_inf_epcrw,2026-10-09,2026-12-03,up
+RA01,Installed net electricity capacity of solar photovoltaic plants,main,A,2011,10,megawatts,Eurostat nrg_inf_epcrw,2026-10-09,2026-12-03,up
+RA01,Installed net electricity capacity of solar photovoltaic plants,main,A,2012,17,megawatts,Eurostat nrg_inf_epcrw,2026-10-09,2026-12-03,up
+RA01,Installed net electricity capacity of solar photovoltaic plants,main,A,2013,35,megawatts,Eurostat nrg_inf_epcrw,2026-10-09,2026-12-03,up
+RA01,Installed net electricity capacity of solar photovoltaic plants,main,A,2014,64,megawatts,Eurostat nrg_inf_epcrw,2026-10-09,2026-12-03,up
+RA01,Installed net electricity capacity of solar photovoltaic plants,main,A,2015,76,megawatts,Eurostat nrg_inf_epcrw,2026-10-09,2026-12-03,up
+RA01,Installed net electricity capacity of solar photovoltaic plants,main,A,2016,84,megawatts,Eurostat nrg_inf_epcrw,2026-10-09,2026-12-03,up
+RA01,Installed net electricity capacity of solar photovoltaic plants,main,A,2017,110.046,megawatts,Eurostat nrg_inf_epcrw,2026-10-09,2026-12-03,up
+RA01,Installed net electricity capacity of solar photovoltaic plants,main,A,2018,118.479,megawatts,Eurostat nrg_inf_epcrw,2026-10-09,2026-12-03,up
+RA01,Installed net electricity capacity of solar photovoltaic plants,main,A,2019,151.261,megawatts,Eurostat nrg_inf_epcrw,2026-10-09,2026-12-03,up
+RA01,Installed net electricity capacity of solar photovoltaic plants,main,A,2020,229.134,megawatts,Eurostat nrg_inf_epcrw,2026-10-09,2026-12-03,up
+RA01,Installed net electricity capacity of solar photovoltaic plants,main,A,2021,314.523,megawatts,Eurostat nrg_inf_epcrw,2026-10-09,2026-12-03,up
+RA01,Installed net electricity capacity of solar photovoltaic plants,main,A,2022,424.093,megawatts,Eurostat nrg_inf_epcrw,2026-10-09,2026-12-03,up
+RA01,Installed net electricity capacity of solar photovoltaic plants,main,A,2023,580.72,megawatts,Eurostat nrg_inf_epcrw,2026-10-09,2026-12-03,up
+RA01,Installed net electricity capacity of solar photovoltaic plants,main,A,2024,751.259,megawatts,Eurostat nrg_inf_epcrw,2026-10-09,2026-12-03,up

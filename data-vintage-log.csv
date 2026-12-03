@@ -266,3 +266,8 @@ PA01,Gross weight of goods handled in main ports – Cyprus Ports Authority data
 PA02,Seaborne passengers embarked and disembarked – Cyprus Ports Authority data,https://ec.europa.eu/eurostat/databrowser/view/mar_pa_aa/default/table?lang=en,2026-08-25,2026-12-03
 PA03,Cruise passengers embarked and disembarked – Cyprus Ports Authority data,https://ec.europa.eu/eurostat/databrowser/view/mar_pa_aa/default/table?lang=en,2026-08-25,2026-12-03
 PA04,Vessel arrivals at main ports – Cyprus Ports Authority data,https://ec.europa.eu/eurostat/databrowser/view/mar_tf_qm/default/table?lang=en,2026-08-25,2026-12-03
+RA01,Installed net electricity capacity of solar photovoltaic plants,Eurostat nrg_inf_epcrw,2026-10-09,2026-12-03
+RT01,New battery-electric passenger car registrations,Eurostat road_eqr_carpda,2026-12-02,2026-12-03
+RT02,Battery-electric share of new passenger car registrations,Eurostat road_eqr_carpda,2026-12-02,2026-12-03
+RT03,New petrol-hybrid passenger car registrations,Eurostat road_eqr_carpda,2026-12-02,2026-12-03
+RT04,Stock of passenger cars,Eurostat road_eqs_carmot,2026-12-02,2026-12-03

@@ -1,0 +1,14 @@
+series_id,series_name,variant,frequency,period,value,unit,source,release_date,retrieval_date,good_direction
+RT04,Stock of passenger cars,main,A,2013,474561,passenger cars,Eurostat road_eqs_carmot,2026-12-02,2026-12-03,none
+RT04,Stock of passenger cars,main,A,2014,478492,passenger cars,Eurostat road_eqs_carmot,2026-12-02,2026-12-03,none
+RT04,Stock of passenger cars,main,A,2015,487692,passenger cars,Eurostat road_eqs_carmot,2026-12-02,2026-12-03,none
+RT04,Stock of passenger cars,main,A,2016,508284,passenger cars,Eurostat road_eqs_carmot,2026-12-02,2026-12-03,none
+RT04,Stock of passenger cars,main,A,2017,526617,passenger cars,Eurostat road_eqs_carmot,2026-12-02,2026-12-03,none
+RT04,Stock of passenger cars,main,A,2018,550695,passenger cars,Eurostat road_eqs_carmot,2026-12-02,2026-12-03,none
+RT04,Stock of passenger cars,main,A,2019,572501,passenger cars,Eurostat road_eqs_carmot,2026-12-02,2026-12-03,none
+RT04,Stock of passenger cars,main,A,2020,578158,passenger cars,Eurostat road_eqs_carmot,2026-12-02,2026-12-03,none
+RT04,Stock of passenger cars,main,A,2021,592156,passenger cars,Eurostat road_eqs_carmot,2026-12-02,2026-12-03,none
+RT04,Stock of passenger cars,main,A,2022,601131,passenger cars,Eurostat road_eqs_carmot,2026-12-02,2026-12-03,none
+RT04,Stock of passenger cars,main,A,2023,625625,passenger cars,Eurostat road_eqs_carmot,2026-12-02,2026-12-03,none
+RT04,Stock of passenger cars,main,A,2024,647327,passenger cars,Eurostat road_eqs_carmot,2026-12-02,2026-12-03,none
+RT04,Stock of passenger cars,main,A,2025,667841,passenger cars,Eurostat road_eqs_carmot,2026-12-02,2026-12-03,none

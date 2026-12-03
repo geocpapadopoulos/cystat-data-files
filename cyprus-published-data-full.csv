@@ -12587,3 +12587,70 @@ PA04,Vessel arrivals at main ports – Cyprus Ports Authority data,main,A,2022,2
 PA04,Vessel arrivals at main ports – Cyprus Ports Authority data,main,A,2023,2275,vessels,https://ec.europa.eu/eurostat/databrowser/view/mar_tf_qm/default/table?lang=en,2026-08-25,2026-12-03,up
 PA04,Vessel arrivals at main ports – Cyprus Ports Authority data,main,A,2024,2147,vessels,https://ec.europa.eu/eurostat/databrowser/view/mar_tf_qm/default/table?lang=en,2026-08-25,2026-12-03,up
 PA04,Vessel arrivals at main ports – Cyprus Ports Authority data,main,A,2025,2466,vessels,https://ec.europa.eu/eurostat/databrowser/view/mar_tf_qm/default/table?lang=en,2026-08-25,2026-12-03,up
+RA01,Installed net electricity capacity of solar photovoltaic plants,main,A,2010,7,megawatts,Eurostat nrg_inf_epcrw,2026-10-09,2026-12-03,up
+RA01,Installed net electricity capacity of solar photovoltaic plants,main,A,2011,10,megawatts,Eurostat nrg_inf_epcrw,2026-10-09,2026-12-03,up
+RA01,Installed net electricity capacity of solar photovoltaic plants,main,A,2012,17,megawatts,Eurostat nrg_inf_epcrw,2026-10-09,2026-12-03,up
+RA01,Installed net electricity capacity of solar photovoltaic plants,main,A,2013,35,megawatts,Eurostat nrg_inf_epcrw,2026-10-09,2026-12-03,up
+RA01,Installed net electricity capacity of solar photovoltaic plants,main,A,2014,64,megawatts,Eurostat nrg_inf_epcrw,2026-10-09,2026-12-03,up
+RA01,Installed net electricity capacity of solar photovoltaic plants,main,A,2015,76,megawatts,Eurostat nrg_inf_epcrw,2026-10-09,2026-12-03,up
+RA01,Installed net electricity capacity of solar photovoltaic plants,main,A,2016,84,megawatts,Eurostat nrg_inf_epcrw,2026-10-09,2026-12-03,up
+RA01,Installed net electricity capacity of solar photovoltaic plants,main,A,2017,110.046,megawatts,Eurostat nrg_inf_epcrw,2026-10-09,2026-12-03,up
+RA01,Installed net electricity capacity of solar photovoltaic plants,main,A,2018,118.479,megawatts,Eurostat nrg_inf_epcrw,2026-10-09,2026-12-03,up
+RA01,Installed net electricity capacity of solar photovoltaic plants,main,A,2019,151.261,megawatts,Eurostat nrg_inf_epcrw,2026-10-09,2026-12-03,up
+RA01,Installed net electricity capacity of solar photovoltaic plants,main,A,2020,229.134,megawatts,Eurostat nrg_inf_epcrw,2026-10-09,2026-12-03,up
+RA01,Installed net electricity capacity of solar photovoltaic plants,main,A,2021,314.523,megawatts,Eurostat nrg_inf_epcrw,2026-10-09,2026-12-03,up
+RA01,Installed net electricity capacity of solar photovoltaic plants,main,A,2022,424.093,megawatts,Eurostat nrg_inf_epcrw,2026-10-09,2026-12-03,up
+RA01,Installed net electricity capacity of solar photovoltaic plants,main,A,2023,580.72,megawatts,Eurostat nrg_inf_epcrw,2026-10-09,2026-12-03,up
+RA01,Installed net electricity capacity of solar photovoltaic plants,main,A,2024,751.259,megawatts,Eurostat nrg_inf_epcrw,2026-10-09,2026-12-03,up
+RT01,New battery-electric passenger car registrations,main,A,2013,8,passenger cars,Eurostat road_eqr_carpda,2026-12-02,2026-12-03,up
+RT01,New battery-electric passenger car registrations,main,A,2014,1,passenger cars,Eurostat road_eqr_carpda,2026-12-02,2026-12-03,up
+RT01,New battery-electric passenger car registrations,main,A,2015,4,passenger cars,Eurostat road_eqr_carpda,2026-12-02,2026-12-03,up
+RT01,New battery-electric passenger car registrations,main,A,2016,7,passenger cars,Eurostat road_eqr_carpda,2026-12-02,2026-12-03,up
+RT01,New battery-electric passenger car registrations,main,A,2017,18,passenger cars,Eurostat road_eqr_carpda,2026-12-02,2026-12-03,up
+RT01,New battery-electric passenger car registrations,main,A,2018,5,passenger cars,Eurostat road_eqr_carpda,2026-12-02,2026-12-03,up
+RT01,New battery-electric passenger car registrations,main,A,2019,58,passenger cars,Eurostat road_eqr_carpda,2026-12-02,2026-12-03,up
+RT01,New battery-electric passenger car registrations,main,A,2020,42,passenger cars,Eurostat road_eqr_carpda,2026-12-02,2026-12-03,up
+RT01,New battery-electric passenger car registrations,main,A,2021,78,passenger cars,Eurostat road_eqr_carpda,2026-12-02,2026-12-03,up
+RT01,New battery-electric passenger car registrations,main,A,2022,401,passenger cars,Eurostat road_eqr_carpda,2026-12-02,2026-12-03,up
+RT01,New battery-electric passenger car registrations,main,A,2023,788,passenger cars,Eurostat road_eqr_carpda,2026-12-02,2026-12-03,up
+RT01,New battery-electric passenger car registrations,main,A,2024,1193,passenger cars,Eurostat road_eqr_carpda,2026-12-02,2026-12-03,up
+RT01,New battery-electric passenger car registrations,main,A,2025,1474,passenger cars,Eurostat road_eqr_carpda,2026-12-02,2026-12-03,up
+RT02,Battery-electric share of new passenger car registrations,main,A,2013,0.1,%,Eurostat road_eqr_carpda,2026-12-02,2026-12-03,up
+RT02,Battery-electric share of new passenger car registrations,main,A,2014,0,%,Eurostat road_eqr_carpda,2026-12-02,2026-12-03,up
+RT02,Battery-electric share of new passenger car registrations,main,A,2015,0,%,Eurostat road_eqr_carpda,2026-12-02,2026-12-03,up
+RT02,Battery-electric share of new passenger car registrations,main,A,2016,0.1,%,Eurostat road_eqr_carpda,2026-12-02,2026-12-03,up
+RT02,Battery-electric share of new passenger car registrations,main,A,2017,0.1,%,Eurostat road_eqr_carpda,2026-12-02,2026-12-03,up
+RT02,Battery-electric share of new passenger car registrations,main,A,2018,0,%,Eurostat road_eqr_carpda,2026-12-02,2026-12-03,up
+RT02,Battery-electric share of new passenger car registrations,main,A,2019,0.5,%,Eurostat road_eqr_carpda,2026-12-02,2026-12-03,up
+RT02,Battery-electric share of new passenger car registrations,main,A,2020,0.4,%,Eurostat road_eqr_carpda,2026-12-02,2026-12-03,up
+RT02,Battery-electric share of new passenger car registrations,main,A,2021,0.7,%,Eurostat road_eqr_carpda,2026-12-02,2026-12-03,up
+RT02,Battery-electric share of new passenger car registrations,main,A,2022,3.5,%,Eurostat road_eqr_carpda,2026-12-02,2026-12-03,up
+RT02,Battery-electric share of new passenger car registrations,main,A,2023,5.4,%,Eurostat road_eqr_carpda,2026-12-02,2026-12-03,up
+RT02,Battery-electric share of new passenger car registrations,main,A,2024,7.9,%,Eurostat road_eqr_carpda,2026-12-02,2026-12-03,up
+RT02,Battery-electric share of new passenger car registrations,main,A,2025,10.1,%,Eurostat road_eqr_carpda,2026-12-02,2026-12-03,up
+RT03,New petrol-hybrid passenger car registrations,main,A,2013,84,passenger cars,Eurostat road_eqr_carpda,2026-12-02,2026-12-03,up
+RT03,New petrol-hybrid passenger car registrations,main,A,2014,108,passenger cars,Eurostat road_eqr_carpda,2026-12-02,2026-12-03,up
+RT03,New petrol-hybrid passenger car registrations,main,A,2015,202,passenger cars,Eurostat road_eqr_carpda,2026-12-02,2026-12-03,up
+RT03,New petrol-hybrid passenger car registrations,main,A,2016,381,passenger cars,Eurostat road_eqr_carpda,2026-12-02,2026-12-03,up
+RT03,New petrol-hybrid passenger car registrations,main,A,2017,759,passenger cars,Eurostat road_eqr_carpda,2026-12-02,2026-12-03,up
+RT03,New petrol-hybrid passenger car registrations,main,A,2018,983,passenger cars,Eurostat road_eqr_carpda,2026-12-02,2026-12-03,up
+RT03,New petrol-hybrid passenger car registrations,main,A,2019,1052,passenger cars,Eurostat road_eqr_carpda,2026-12-02,2026-12-03,up
+RT03,New petrol-hybrid passenger car registrations,main,A,2020,1424,passenger cars,Eurostat road_eqr_carpda,2026-12-02,2026-12-03,up
+RT03,New petrol-hybrid passenger car registrations,main,A,2021,2990,passenger cars,Eurostat road_eqr_carpda,2026-12-02,2026-12-03,up
+RT03,New petrol-hybrid passenger car registrations,main,A,2022,4022,passenger cars,Eurostat road_eqr_carpda,2026-12-02,2026-12-03,up
+RT03,New petrol-hybrid passenger car registrations,main,A,2023,5157,passenger cars,Eurostat road_eqr_carpda,2026-12-02,2026-12-03,up
+RT03,New petrol-hybrid passenger car registrations,main,A,2024,5987,passenger cars,Eurostat road_eqr_carpda,2026-12-02,2026-12-03,up
+RT03,New petrol-hybrid passenger car registrations,main,A,2025,6459,passenger cars,Eurostat road_eqr_carpda,2026-12-02,2026-12-03,up
+RT04,Stock of passenger cars,main,A,2013,474561,passenger cars,Eurostat road_eqs_carmot,2026-12-02,2026-12-03,none
+RT04,Stock of passenger cars,main,A,2014,478492,passenger cars,Eurostat road_eqs_carmot,2026-12-02,2026-12-03,none
+RT04,Stock of passenger cars,main,A,2015,487692,passenger cars,Eurostat road_eqs_carmot,2026-12-02,2026-12-03,none
+RT04,Stock of passenger cars,main,A,2016,508284,passenger cars,Eurostat road_eqs_carmot,2026-12-02,2026-12-03,none
+RT04,Stock of passenger cars,main,A,2017,526617,passenger cars,Eurostat road_eqs_carmot,2026-12-02,2026-12-03,none
+RT04,Stock of passenger cars,main,A,2018,550695,passenger cars,Eurostat road_eqs_carmot,2026-12-02,2026-12-03,none
+RT04,Stock of passenger cars,main,A,2019,572501,passenger cars,Eurostat road_eqs_carmot,2026-12-02,2026-12-03,none
+RT04,Stock of passenger cars,main,A,2020,578158,passenger cars,Eurostat road_eqs_carmot,2026-12-02,2026-12-03,none
+RT04,Stock of passenger cars,main,A,2021,592156,passenger cars,Eurostat road_eqs_carmot,2026-12-02,2026-12-03,none
+RT04,Stock of passenger cars,main,A,2022,601131,passenger cars,Eurostat road_eqs_carmot,2026-12-02,2026-12-03,none
+RT04,Stock of passenger cars,main,A,2023,625625,passenger cars,Eurostat road_eqs_carmot,2026-12-02,2026-12-03,none
+RT04,Stock of passenger cars,main,A,2024,647327,passenger cars,Eurostat road_eqs_carmot,2026-12-02,2026-12-03,none
+RT04,Stock of passenger cars,main,A,2025,667841,passenger cars,Eurostat road_eqs_carmot,2026-12-02,2026-12-03,none
