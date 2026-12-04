@@ -1,0 +1,4 @@
+series_id,series_name,variant,frequency,period,value,unit,source,release_date,retrieval_date,good_direction
+HE31,Light-injury patients served at the Trauma Centre of Nicosia General Hospital,main,A,2023,9476,patients,https://www.diakivernisi.gov.cy/assets/modules/wnp/articles/202605/579/docs/presidency_report_2023-26.pdf,2026-05-15,2026-12-04,none
+HE31,Light-injury patients served at the Trauma Centre of Nicosia General Hospital,main,A,2024,12588,patients,https://www.diakivernisi.gov.cy/assets/modules/wnp/articles/202605/579/docs/presidency_report_2023-26.pdf,2026-05-15,2026-12-04,none
+HE31,Light-injury patients served at the Trauma Centre of Nicosia General Hospital,main,A,2025,16427,patients,https://www.diakivernisi.gov.cy/assets/modules/wnp/articles/202605/579/docs/presidency_report_2023-26.pdf,2026-05-15,2026-12-04,none

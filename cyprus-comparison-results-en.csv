@@ -271,3 +271,30 @@ RT01,New battery-electric passenger car registrations,A,up,yes,improved,3,0.2905
 RT02,Battery-electric share of new passenger car registrations,A,up,yes,no_clear_change,3,3.021402279898854,"Period 2 slope per year, classical SE, n=4",0.3559781171958285,0.03027480013643039,2,0.26757613734936325,0.44438009704229375,not_enough_data,no,inconclusive,inside_band_ned,10.1,2025,3.5,2022,6.6,42.36976772,1952.004637
 RT03,New petrol-hybrid passenger car registrations,A,up,yes,improved,3,0.062343973844114574,"Period 2 slope per year, classical SE, n=4",0.1570321083974026,0.027366721143184072,2,0.07712167727774591,0.23694253951705926,,,improved,up,6459,2025,4022,2022,2437,17.10472164,6.43283829
 RT04,Stock of passenger cars,A,none,yes,descriptive,3,,,,,,,,,,inconclusive,nodir,667841,2025,601131,2022,66710,3.570160899,0.3309592941
+HE16,"Hospitals subsidised for new medical equipment, cumulative since May 2023",A,none,no,not_comparable,1,,,,,,,,,,new_initiative,new,28,2025,,,,,
+HE17,"Hospitals given grants for accreditation, cumulative since June 2023",A,none,no,not_comparable,1,,,,,,,,,,new_initiative,new,44,2025,,,,,
+HE18,Couples and single women who used the revised infertility subsidy scheme,A,none,no,not_comparable,1,,,,,,,,,,new_initiative,new,1113,2025,,,,,
+HE19,"New nursing and midwifery students through the recruitment campaign, 2025-2026",A,none,no,not_comparable,1,,,,,,,,,,new_initiative,new,175,2025,,,,,
+HE20,Crossover transplants through the Cyprus-Israel Memorandum of Cooperation,A,none,no,not_comparable,1,,,,,,,,,,new_initiative,new,8,2025,,,,,
+HE21,"Home visits under the «Μαία στο Σπίτι» (Midwife at home) programme, cumulative since September 2024",A,none,no,not_comparable,1,,,,,,,,,,new_initiative,new,5396,2025,,,,,
+HE22,"Urgent referrals issued in the General Healthcare System, February 2024 to end 2025",A,none,no,not_comparable,1,,,,,,,,,,new_initiative,new,146544,2025,,,,,
+HE23,"Telephone consultations with personal doctors, April 2024 to end 2025",A,none,no,not_comparable,1,,,,,,,,,,new_initiative,new,1246855,2025,,,,,
+HE24,"Telephone consultations as a share of all personal doctor visits, April 2024 to end 2025",A,none,no,not_comparable,1,,,,,,,,,,new_initiative,new,18.87,2025,,,,,
+HE25,"New clinical referral guidelines for adults adopted in the General Healthcare System, 2025",A,none,no,not_comparable,1,,,,,,,,,,new_initiative,new,17,2025,,,,,
+HE26,Innovative medicines with new or revised prescribing protocols since December 2024,A,none,no,not_comparable,1,,,,,,,,,,new_initiative,new,131,2025,,,,,
+HE27,"Children served by the Neurodevelopmental Disorders Centre, cumulative since April 2023",A,none,no,not_comparable,1,,,,,,,,,,new_initiative,new,327,2025,,,,,
+HE28,"Mental health professionals trained at World Health Organization expert seminars, October 2025",A,none,no,not_comparable,1,,,,,,,,,,new_initiative,new,46,2025,,,,,
+HE29,Doctors added to the emergency departments of public hospitals,A,none,no,not_comparable,1,,,,,,,,,,new_initiative,new,31,2025,,,,,
+HE30,"Clinical guidelines and protocols introduced in public hospitals, October 2023 to end 2025",A,none,no,not_comparable,1,,,,,,,,,,new_initiative,new,81,2025,,,,,
+HE31,Light-injury patients served at the Trauma Centre of Nicosia General Hospital,A,none,no,not_comparable,3,,,,,,,,,,inconclusive,nop1,16427,2025,,,,,
+HE32,"Patients served by the new Yeroskipou Health Centre, October 2023 to end 2025",A,none,no,not_comparable,1,,,,,,,,,,new_initiative,new,1202,2025,,,,,
+HE33,"Upgrade works in public hospitals in all districts, programme value to 2027",A,none,no,not_comparable,1,,,,,,,,,,new_initiative,new,145,2024,,,,,
+HE34,"Cost of the Mental Health Centre, Phase A",A,none,no,not_comparable,1,,,,,,,,,,new_initiative,new,10,2024,,,,,
+HE35,"Subsidies granted under the infertility treatment scheme per year, 2016 to 2025",A,up,yes,no_clear_change,3,124.78080781915142,"Period 2 slope per year, classical SE, n=4",24.5,49.70261562533707,2,-120.63092093184395,169.63092093184395,not_enough_data,no,inconclusive,inside_band_ned,2355,2025,2212,2022,143,47.66666667,124.7808078
+HE36,"Public spending on the infertility treatment scheme per year, 2016 to 2025",A,none,yes,descriptive,3,,,,,,,,,,inconclusive,nodir,5752,2025,4415.854,2022,1336.146,445.382,306.8035493
+HE37,"Applications received under the infertility treatment scheme, 2023 to 2025",A,none,no,not_comparable,3,,,,,,,,,,inconclusive,nop1,2235,2025,,,,,
+HE38,Users of the Community Midwifery Service in December 2024,A,none,no,not_comparable,1,,,,,,,,,,new_initiative,new,315,2024,,,,,
+HE39,"Patients served by the fast-track clinics (Ιατρεία Ταχείας Διακίνησης Ασθενών) of public hospitals, to 10 October 2025",A,none,no,not_comparable,1,,,,,,,,,,new_initiative,new,6500,2025,,,,,
+HE40,"Visits to the emergency departments of public hospitals, October 2024 to September 2025",A,none,no,not_comparable,1,,,,,,,,,,inconclusive,nop1,244722,2025,,,,,
+HE41,"Share of personal doctor remuneration linked to quality criteria, from September 2023",A,none,no,not_comparable,1,,,,,,,,,,new_initiative,new,20,2023,,,,,
+HE42,"Maximum increase of hospital base rates for quality criteria in General Healthcare System payment, from 2023",A,none,no,not_comparable,1,,,,,,,,,,new_initiative,new,25,2023,,,,,
